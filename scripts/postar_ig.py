@@ -166,7 +166,9 @@ def preparar(chave, mp4, capa):
 
 def erro_api(r):
     try:
-        e = r.json().get("error", {})
+        e = r.json().get("error")
+        if not e:
+            return f"HTTP {r.status_code}: {r.text[:300]}"
         return f"HTTP {r.status_code}: {e.get('message')} (code {e.get('code')}, subcode {e.get('error_subcode')})"
     except Exception:
         return f"HTTP {r.status_code}: {r.text[:300]}"
@@ -351,7 +353,15 @@ def postar():
         if not container or time.time() - item.get("container_em", 0) > 20 * 3600:
             log(f"{chave}: enviando vídeo...")
             arq, thumb = preparar(chave, mp4, capa)
-            container = api.criar_container(arq, legenda, thumb)
+            for tentativa in range(1, 5):  # o rupload da Meta às vezes recusa tudo por alguns minutos
+                try:
+                    container = api.criar_container(arq, legenda, thumb)
+                    break
+                except RuntimeError as e:
+                    if tentativa == 4 or "ProcessingFailed" not in str(e):
+                        raise
+                    log(f"{chave}: a Meta recusou o envio (tentativa {tentativa}); espero 2 min.")
+                    time.sleep(120)
             item.update(status="enviado", container=container, container_em=time.time())
             reg[chave] = item
             salvar_json(REGISTRO, reg)
