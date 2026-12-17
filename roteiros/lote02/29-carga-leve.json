@@ -1,0 +1,580 @@
+{
+ "nome": "carga-leve",
+ "capa": {
+  "selo": "MITO OU VERDADE",
+  "l1": "PESO LEVE",
+  "l2": "FAZ CRESCER?",
+  "fundo": "coral",
+  "parte": "musculo",
+  "humor": "bravo"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Dizem que sem peso pesado o músculo não cresce. Será?",
+   "top": "SÓ COM MUITO PESO?",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Então nem tente",
+   "bem": "cresce"
+  },
+  {
+   "t": "numero",
+   "n": "Uma revisão comparou carga leve com carga pesada, em séries levadas até o limite.",
+   "top": "Carga leve x pesada",
+   "num": "ATÉ O LIMITE",
+   "txt": "em vários estudos",
+   "fonte": "Schoenfeld e colegas, 2017, revisão de estudos",
+   "em": "limite",
+   "ex": "rosca"
+  },
+  {
+   "t": "numero",
+   "n": "Pra crescer, deu quase empate! Pra ganhar força máxima, a carga pesada ganhou.",
+   "top": "Pra fazer o músculo crescer, deu",
+   "num": "QUASE EMPATE",
+   "txt": "pra força máxima, a pesada foi melhor",
+   "fonte": "Schoenfeld e colegas, 2017",
+   "em": "empate",
+   "parte": "musculo"
+  },
+  {
+   "t": "parte",
+   "n": "Eu não leio o número do halter. Eu sinto o esforço!",
+   "parte": "musculo",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "sinto",
+   "top": "EU SINTO O ESFORÇO",
+   "balao": "Esforço!",
+   "bem": "esforco"
+  },
+  {
+   "t": "ex",
+   "n": "Então, em casa, o segredo é chegar perto do limite, com a postura certa.",
+   "ex": "flexao",
+   "top": "PERTO DO LIMITE",
+   "nota": "postura certa",
+   "em": "postura",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "As últimas duas repetições têm que ser difíceis. Se sobrou muito, aumente ou desça mais devagar.",
+   "ex": "agachamento",
+   "top": "AS 2 ÚLTIMAS",
+   "nota": "têm que ser difíceis",
+   "em": "dificeis"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem só confia em academia e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga",
+   "balao": "Perdi a desculpa"
+  }
+ ],
+ "legenda": "Você sabia que peso leve também faz o músculo crescer? 🪶\n\nUma revisão de estudos de 2017 comparou cargas leves e pesadas em séries levadas até o limite. Pra crescer, foi parecido. Pra força máxima, a carga pesada ganhou.\n\nComo usar em casa: chegue perto do limite com boa postura. As 2 últimas repetições precisam ser difíceis.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#hipertrofia #mitoouverdade #treinoemcasa #musculo #vocesabia",
+ "tags": "#hipertrofia #mitoouverdade #treinoemcasa #musculo #vocesabia",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/29-carga-leve.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.7358959999999115
+  ],
+  [
+   4.185895999999957,
+   9.742312999999967
+  ],
+  [
+   10.192313000000013,
+   15.941564999999855
+  ],
+  [
+   16.3915649999999,
+   19.522085999999717
+  ],
+  [
+   19.972085999999763,
+   24.447323999999753
+  ],
+  [
+   24.89732399999957,
+   31.8925399999996
+  ],
+  [
+   32.342539999999644,
+   35.6216559999998
+  ]
+ ],
+ "total": 1114,
+ "inicios": [
+  0,
+  121,
+  301,
+  487,
+  595,
+  742,
+  966
+ ],
+ "palavras": [
+  [
+   "Dizem",
+   2,
+   10
+  ],
+  [
+   "que",
+   10,
+   13
+  ],
+  [
+   "sem",
+   13,
+   17
+  ],
+  [
+   "peso",
+   17,
+   29
+  ],
+  [
+   "pesado",
+   29,
+   47
+  ],
+  [
+   "o",
+   52,
+   55
+  ],
+  [
+   "músculo",
+   55,
+   65
+  ],
+  [
+   "não",
+   65,
+   70
+  ],
+  [
+   "cresce.",
+   70,
+   87
+  ],
+  [
+   "Será?",
+   95,
+   104
+  ],
+  [
+   "Uma",
+   126,
+   129
+  ],
+  [
+   "revisão",
+   129,
+   143
+  ],
+  [
+   "comparou",
+   143,
+   158
+  ],
+  [
+   "carga",
+   158,
+   165
+  ],
+  [
+   "leve",
+   165,
+   185
+  ],
+  [
+   "com",
+   185,
+   191
+  ],
+  [
+   "carga",
+   191,
+   199
+  ],
+  [
+   "pesada,",
+   199,
+   219
+  ],
+  [
+   "em",
+   227,
+   233
+  ],
+  [
+   "séries",
+   233,
+   240
+  ],
+  [
+   "levadas",
+   240,
+   256
+  ],
+  [
+   "até",
+   256,
+   268
+  ],
+  [
+   "o",
+   268,
+   273
+  ],
+  [
+   "limite.",
+   273,
+   281
+  ],
+  [
+   "Pra",
+   306,
+   309
+  ],
+  [
+   "crescer,",
+   309,
+   325
+  ],
+  [
+   "deu",
+   332,
+   335
+  ],
+  [
+   "quase",
+   335,
+   352
+  ],
+  [
+   "empate!",
+   352,
+   373
+  ],
+  [
+   "Pra",
+   391,
+   395
+  ],
+  [
+   "ganhar",
+   395,
+   401
+  ],
+  [
+   "força",
+   401,
+   411
+  ],
+  [
+   "máxima,",
+   411,
+   430
+  ],
+  [
+   "a",
+   432,
+   433
+  ],
+  [
+   "carga",
+   433,
+   439
+  ],
+  [
+   "pesada",
+   439,
+   456
+  ],
+  [
+   "ganhou.",
+   456,
+   476
+  ],
+  [
+   "Eu",
+   492,
+   494
+  ],
+  [
+   "não",
+   494,
+   498
+  ],
+  [
+   "leio",
+   498,
+   505
+  ],
+  [
+   "o",
+   505,
+   509
+  ],
+  [
+   "número",
+   509,
+   518
+  ],
+  [
+   "do",
+   518,
+   524
+  ],
+  [
+   "halter.",
+   524,
+   536
+  ],
+  [
+   "Eu",
+   541,
+   545
+  ],
+  [
+   "sinto",
+   545,
+   563
+  ],
+  [
+   "o",
+   563,
+   567
+  ],
+  [
+   "esforço!",
+   567,
+   583
+  ],
+  [
+   "Então,",
+   599,
+   605
+  ],
+  [
+   "em",
+   610,
+   611
+  ],
+  [
+   "casa,",
+   611,
+   620
+  ],
+  [
+   "o",
+   632,
+   634
+  ],
+  [
+   "segredo",
+   634,
+   646
+  ],
+  [
+   "é",
+   646,
+   650
+  ],
+  [
+   "chegar",
+   650,
+   658
+  ],
+  [
+   "perto",
+   658,
+   668
+  ],
+  [
+   "do",
+   668,
+   674
+  ],
+  [
+   "limite,",
+   674,
+   686
+  ],
+  [
+   "com",
+   694,
+   701
+  ],
+  [
+   "a",
+   701,
+   704
+  ],
+  [
+   "postura",
+   704,
+   715
+  ],
+  [
+   "certa.",
+   715,
+   728
+  ],
+  [
+   "As",
+   747,
+   751
+  ],
+  [
+   "últimas",
+   751,
+   760
+  ],
+  [
+   "duas",
+   760,
+   772
+  ],
+  [
+   "repetições",
+   772,
+   793
+  ],
+  [
+   "têm",
+   793,
+   811
+  ],
+  [
+   "que",
+   811,
+   815
+  ],
+  [
+   "ser",
+   815,
+   823
+  ],
+  [
+   "difíceis.",
+   823,
+   846
+  ],
+  [
+   "Se",
+   846,
+   859
+  ],
+  [
+   "sobrou",
+   859,
+   871
+  ],
+  [
+   "muito,",
+   871,
+   881
+  ],
+  [
+   "aumente",
+   891,
+   913
+  ],
+  [
+   "ou",
+   913,
+   917
+  ],
+  [
+   "desça",
+   917,
+   926
+  ],
+  [
+   "mais",
+   926,
+   940
+  ],
+  [
+   "devagar.",
+   940,
+   954
+  ],
+  [
+   "Mande",
+   970,
+   976
+  ],
+  [
+   "pra",
+   976,
+   980
+  ],
+  [
+   "quem",
+   980,
+   985
+  ],
+  [
+   "só",
+   985,
+   989
+  ],
+  [
+   "confia",
+   989,
+   1001
+  ],
+  [
+   "em",
+   1001,
+   1004
+  ],
+  [
+   "academia",
+   1004,
+   1018
+  ],
+  [
+   "e",
+   1018,
+   1029
+  ],
+  [
+   "siga",
+   1029,
+   1039
+  ],
+  [
+   "a",
+   1039,
+   1041
+  ],
+  [
+   "Treino",
+   1041,
+   1048
+  ],
+  [
+   "na",
+   1048,
+   1052
+  ],
+  [
+   "Sala!",
+   1052,
+   1063
+  ]
+ ]
+}

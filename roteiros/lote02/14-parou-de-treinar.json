@@ -1,0 +1,598 @@
+{
+ "nome": "parou-de-treinar",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "PAROU DE",
+  "l2": "TREINAR?",
+  "fundo": "azul",
+  "parte": "musculo",
+  "humor": "sono"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Faz meses que você não treina? Calma. Eu ainda me lembro de você!",
+   "parte": "musculo",
+   "humor": "sono",
+   "humor2": "feliz",
+   "em2": "calma",
+   "top": "PAROU DE TREINAR?",
+   "balao": "Voltou!",
+   "bem": "lembro"
+  },
+  {
+   "t": "numero",
+   "n": "Na Finlândia, um grupo treinou dez semanas, parou por dez e voltou a treinar.",
+   "top": "Eles pararam por",
+   "num": "10 SEMANAS",
+   "txt": "no meio do treino",
+   "fonte": "Halonen e colegas, 2024, Finlândia",
+   "em": "parou",
+   "ex": "sentada"
+  },
+  {
+   "t": "parte",
+   "n": "No intervalo, o músculo encolheu um pouco. Mas a força caiu bem menos!",
+   "parte": "musculo",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "mas",
+   "top": "NA PARADA",
+   "sofa": "folgado",
+   "balao": "Boas férias!",
+   "bem": "intervalo"
+  },
+  {
+   "t": "numero",
+   "n": "E em cinco semanas de volta, eles já tinham recuperado o que tinham antes.",
+   "top": "Recuperaram em",
+   "num": "5 SEMANAS",
+   "txt": "chamam isso de memória muscular",
+   "fonte": "Halonen e colegas, 2024",
+   "em": "cinco",
+   "ex": "rosca"
+  },
+  {
+   "t": "ex",
+   "n": "Então volte sem culpa. Na primeira semana, faça metade do que você fazia.",
+   "ex": "agachamento",
+   "top": "VOLTE PELA METADE",
+   "nota": "sem culpa",
+   "em": "culpa",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Na segunda, aumente um pouco. Voltar com tudo no primeiro dia é pedir pra parar de novo.",
+   "ex": "flexaoJoelho",
+   "top": "AUMENTE AOS POUCOS",
+   "sofa": "bravo",
+   "balao": "Vai com tudo!",
+   "bem": "voltar"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem parou e siga a Treino na Sala!",
+   "top": "MANDE PRA QUEM PAROU",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que o músculo tem memória? 🧠💪\n\nNum estudo da Finlândia, pessoas treinaram 10 semanas, pararam por 10 e, em 5 semanas de volta, já tinham recuperado o que tinham antes.\n\nComo voltar: na primeira semana, metade do que você fazia. Depois, aumente aos poucos.\n\nFaz quanto tempo que você parou? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#memoriamuscular #voltaaotreino #treinoemcasa #motivacao #vocesabia",
+ "tags": "#memoriamuscular #voltaaotreino #treinoemcasa #motivacao #vocesabia",
+ "tema": 3,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/14-parou-de-treinar.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   4.679774000000066
+  ],
+  [
+   5.129774000000111,
+   9.907257000000072
+  ],
+  [
+   10.357257000000118,
+   15.650726000000077
+  ],
+  [
+   16.10072600000001,
+   20.464467000000013
+  ],
+  [
+   20.91446700000006,
+   25.632404000000065
+  ],
+  [
+   26.08240400000011,
+   31.492246000000137
+  ],
+  [
+   31.942246000000182,
+   34.47576100000015
+  ]
+ ],
+ "total": 1079,
+ "inicios": [
+  0,
+  149,
+  306,
+  479,
+  623,
+  778,
+  954
+ ],
+ "palavras": [
+  [
+   "Faz",
+   2,
+   7
+  ],
+  [
+   "meses",
+   7,
+   25
+  ],
+  [
+   "que",
+   25,
+   32
+  ],
+  [
+   "você",
+   32,
+   38
+  ],
+  [
+   "não",
+   38,
+   43
+  ],
+  [
+   "treina?",
+   43,
+   56
+  ],
+  [
+   "Calma.",
+   68,
+   86
+  ],
+  [
+   "Eu",
+   97,
+   101
+  ],
+  [
+   "ainda",
+   101,
+   110
+  ],
+  [
+   "me",
+   110,
+   115
+  ],
+  [
+   "lembro",
+   115,
+   122
+  ],
+  [
+   "de",
+   122,
+   125
+  ],
+  [
+   "você!",
+   125,
+   136
+  ],
+  [
+   "Na",
+   154,
+   157
+  ],
+  [
+   "Finlândia,",
+   157,
+   178
+  ],
+  [
+   "um",
+   183,
+   187
+  ],
+  [
+   "grupo",
+   187,
+   191
+  ],
+  [
+   "treinou",
+   191,
+   203
+  ],
+  [
+   "dez",
+   203,
+   215
+  ],
+  [
+   "semanas,",
+   215,
+   231
+  ],
+  [
+   "parou",
+   242,
+   250
+  ],
+  [
+   "por",
+   250,
+   254
+  ],
+  [
+   "dez",
+   254,
+   262
+  ],
+  [
+   "e",
+   262,
+   271
+  ],
+  [
+   "voltou",
+   271,
+   281
+  ],
+  [
+   "a",
+   281,
+   284
+  ],
+  [
+   "treinar.",
+   284,
+   295
+  ],
+  [
+   "No",
+   311,
+   313
+  ],
+  [
+   "intervalo,",
+   313,
+   335
+  ],
+  [
+   "o",
+   344,
+   349
+  ],
+  [
+   "músculo",
+   349,
+   358
+  ],
+  [
+   "encolheu",
+   358,
+   375
+  ],
+  [
+   "um",
+   375,
+   379
+  ],
+  [
+   "pouco.",
+   379,
+   386
+  ],
+  [
+   "Mas",
+   409,
+   415
+  ],
+  [
+   "a",
+   415,
+   418
+  ],
+  [
+   "força",
+   418,
+   425
+  ],
+  [
+   "caiu",
+   425,
+   439
+  ],
+  [
+   "bem",
+   439,
+   448
+  ],
+  [
+   "menos!",
+   448,
+   462
+  ],
+  [
+   "E",
+   483,
+   487
+  ],
+  [
+   "em",
+   487,
+   491
+  ],
+  [
+   "cinco",
+   491,
+   500
+  ],
+  [
+   "semanas",
+   500,
+   512
+  ],
+  [
+   "de",
+   512,
+   520
+  ],
+  [
+   "volta,",
+   520,
+   530
+  ],
+  [
+   "eles",
+   541,
+   547
+  ],
+  [
+   "já",
+   547,
+   553
+  ],
+  [
+   "tinham",
+   553,
+   562
+  ],
+  [
+   "recuperado",
+   562,
+   578
+  ],
+  [
+   "o",
+   578,
+   583
+  ],
+  [
+   "que",
+   583,
+   585
+  ],
+  [
+   "tinham",
+   585,
+   593
+  ],
+  [
+   "antes.",
+   593,
+   606
+  ],
+  [
+   "Então",
+   627,
+   635
+  ],
+  [
+   "volte",
+   636,
+   643
+  ],
+  [
+   "sem",
+   643,
+   648
+  ],
+  [
+   "culpa.",
+   648,
+   661
+  ],
+  [
+   "Na",
+   672,
+   676
+  ],
+  [
+   "primeira",
+   676,
+   685
+  ],
+  [
+   "semana,",
+   685,
+   705
+  ],
+  [
+   "faça",
+   710,
+   719
+  ],
+  [
+   "metade",
+   719,
+   736
+  ],
+  [
+   "do",
+   736,
+   742
+  ],
+  [
+   "que",
+   742,
+   745
+  ],
+  [
+   "você",
+   745,
+   752
+  ],
+  [
+   "fazia.",
+   752,
+   769
+  ],
+  [
+   "Na",
+   782,
+   785
+  ],
+  [
+   "segunda,",
+   785,
+   796
+  ],
+  [
+   "aumente",
+   809,
+   821
+  ],
+  [
+   "um",
+   821,
+   827
+  ],
+  [
+   "pouco.",
+   827,
+   838
+  ],
+  [
+   "Voltar",
+   838,
+   864
+  ],
+  [
+   "com",
+   864,
+   869
+  ],
+  [
+   "tudo",
+   869,
+   878
+  ],
+  [
+   "no",
+   878,
+   883
+  ],
+  [
+   "primeiro",
+   883,
+   891
+  ],
+  [
+   "dia",
+   891,
+   903
+  ],
+  [
+   "é",
+   903,
+   910
+  ],
+  [
+   "pedir",
+   910,
+   916
+  ],
+  [
+   "pra",
+   916,
+   920
+  ],
+  [
+   "parar",
+   920,
+   928
+  ],
+  [
+   "de",
+   928,
+   932
+  ],
+  [
+   "novo.",
+   932,
+   940
+  ],
+  [
+   "Mande",
+   958,
+   965
+  ],
+  [
+   "pra",
+   965,
+   970
+  ],
+  [
+   "quem",
+   970,
+   974
+  ],
+  [
+   "parou",
+   974,
+   989
+  ],
+  [
+   "e",
+   989,
+   994
+  ],
+  [
+   "siga",
+   994,
+   1003
+  ],
+  [
+   "a",
+   1003,
+   1004
+  ],
+  [
+   "Treino",
+   1004,
+   1012
+  ],
+  [
+   "na",
+   1012,
+   1016
+  ],
+  [
+   "Sala!",
+   1016,
+   1028
+  ]
+ ]
+}

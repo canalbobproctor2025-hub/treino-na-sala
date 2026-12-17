@@ -1,0 +1,593 @@
+{
+ "nome": "erros-prancha",
+ "capa": {
+  "selo": "ERRADO x CERTO",
+  "l1": "SUA PRANCHA",
+  "l2": "ESTÁ ERRADA?",
+  "fundo": "petroleo",
+  "ex": "pranchaCaida"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você aguenta dois minutos de prancha? Aposto que tem algum destes erros!",
+   "ex": "pranchaCaida",
+   "top": "2 MINUTOS?",
+   "marca": "erro",
+   "nota": "algo está errado",
+   "em": "erros"
+  },
+  {
+   "t": "duo",
+   "n": "Erro um: o quadril cai e a lombar sofre. Aperte o bumbum e alinhe o corpo.",
+   "a": [
+    "pranchaCaida",
+    "QUADRIL CAI"
+   ],
+   "b": [
+    "prancha",
+    "CORPO RETO"
+   ],
+   "top": "ERRO 1",
+   "em2": "aperte"
+  },
+  {
+   "t": "duo",
+   "n": "Erro dois: o bumbum sobe e fica fácil demais. Desça até virar uma linha reta.",
+   "a": [
+    "pranchaMorro",
+    "BUMBUM SOBE"
+   ],
+   "b": [
+    "prancha",
+    "CORPO RETO"
+   ],
+   "top": "ERRO 2",
+   "em2": "desca"
+  },
+  {
+   "t": "ex",
+   "n": "Erro três: prender a respiração. Solte o ar devagar, como se soprasse uma vela.",
+   "ex": "prancha",
+   "top": "ERRO 3: SEM AR",
+   "nota": "solte o ar devagar",
+   "em": "solte"
+  },
+  {
+   "t": "nina",
+   "n": "Dez segundos bem feitos valem mais do que dois minutos tortos.",
+   "top": "10 s BEM FEITOS",
+   "gesto": "forte",
+   "sofa": "folgado",
+   "balao": "Só dez? Gostei",
+   "bem": "valem"
+  },
+  {
+   "t": "ex",
+   "n": "Faça cinco vezes de dez segundos. Quando ficar fácil, passe pra vinte.",
+   "ex": "prancha",
+   "top": "COMECE ASSIM",
+   "num": "5 x 10 s",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem se gaba da prancha e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que a prancha torta tira o trabalho do abdômen? 🧱\n\n1. Quadril caindo: aperte o bumbum.\n2. Bumbum no alto: desça até ficar reto.\n3. Sem respirar: solte o ar devagar.\n\nComo começar: 5 x 10 segundos bem feitos. Ficou fácil? Passe pra 20.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#prancha #abdomen #errosnotreino #treinoemcasa #core",
+ "tags": "#prancha #abdomen #errosnotreino #treinoemcasa #core",
+ "tema": 0,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/11-erros-prancha.mp3",
+ "falas": [
+  [
+   0.07999999999998408,
+   5.212946999999986
+  ],
+  [
+   5.662947000000031,
+   11.642358000000058
+  ],
+  [
+   12.092358000000104,
+   17.438730000000078
+  ],
+  [
+   17.88873000000001,
+   24.131246999999917
+  ],
+  [
+   24.581246999999962,
+   28.474760999999944
+  ],
+  [
+   28.92476099999999,
+   32.92018099999996
+  ],
+  [
+   33.370181,
+   36.70067999999992
+  ]
+ ],
+ "total": 1146,
+ "inicios": [
+  0,
+  165,
+  358,
+  532,
+  733,
+  863,
+  997
+ ],
+ "palavras": [
+  [
+   "Você",
+   2,
+   6
+  ],
+  [
+   "aguenta",
+   6,
+   16
+  ],
+  [
+   "dois",
+   16,
+   29
+  ],
+  [
+   "minutos",
+   29,
+   43
+  ],
+  [
+   "de",
+   43,
+   50
+  ],
+  [
+   "prancha?",
+   50,
+   65
+  ],
+  [
+   "Aposto",
+   80,
+   103
+  ],
+  [
+   "que",
+   103,
+   107
+  ],
+  [
+   "tem",
+   107,
+   113
+  ],
+  [
+   "algum",
+   113,
+   124
+  ],
+  [
+   "destes",
+   124,
+   137
+  ],
+  [
+   "erros!",
+   137,
+   148
+  ],
+  [
+   "Erro",
+   170,
+   181
+  ],
+  [
+   "um:",
+   181,
+   200
+  ],
+  [
+   "o",
+   200,
+   203
+  ],
+  [
+   "quadril",
+   203,
+   214
+  ],
+  [
+   "cai",
+   214,
+   225
+  ],
+  [
+   "e",
+   225,
+   238
+  ],
+  [
+   "a",
+   238,
+   242
+  ],
+  [
+   "lombar",
+   242,
+   250
+  ],
+  [
+   "sofre.",
+   250,
+   266
+  ],
+  [
+   "Aperte",
+   282,
+   301
+  ],
+  [
+   "o",
+   301,
+   305
+  ],
+  [
+   "bumbum",
+   305,
+   315
+  ],
+  [
+   "e",
+   315,
+   321
+  ],
+  [
+   "alinhe",
+   321,
+   331
+  ],
+  [
+   "o",
+   331,
+   334
+  ],
+  [
+   "corpo.",
+   334,
+   345
+  ],
+  [
+   "Erro",
+   363,
+   368
+  ],
+  [
+   "dois:",
+   368,
+   393
+  ],
+  [
+   "o",
+   393,
+   397
+  ],
+  [
+   "bumbum",
+   397,
+   406
+  ],
+  [
+   "sobe",
+   406,
+   424
+  ],
+  [
+   "e",
+   424,
+   430
+  ],
+  [
+   "fica",
+   430,
+   436
+  ],
+  [
+   "fácil",
+   436,
+   448
+  ],
+  [
+   "demais.",
+   448,
+   460
+  ],
+  [
+   "Desça",
+   460,
+   482
+  ],
+  [
+   "até",
+   482,
+   487
+  ],
+  [
+   "virar",
+   487,
+   494
+  ],
+  [
+   "uma",
+   494,
+   499
+  ],
+  [
+   "linha",
+   499,
+   505
+  ],
+  [
+   "reta.",
+   505,
+   521
+  ],
+  [
+   "Erro",
+   537,
+   544
+  ],
+  [
+   "três:",
+   544,
+   575
+  ],
+  [
+   "prender",
+   575,
+   584
+  ],
+  [
+   "a",
+   584,
+   591
+  ],
+  [
+   "respiração.",
+   591,
+   614
+  ],
+  [
+   "Solte",
+   631,
+   646
+  ],
+  [
+   "o",
+   646,
+   650
+  ],
+  [
+   "ar",
+   650,
+   655
+  ],
+  [
+   "devagar,",
+   655,
+   669
+  ],
+  [
+   "como",
+   676,
+   682
+  ],
+  [
+   "se",
+   682,
+   686
+  ],
+  [
+   "soprasse",
+   686,
+   701
+  ],
+  [
+   "uma",
+   701,
+   707
+  ],
+  [
+   "vela.",
+   707,
+   722
+  ],
+  [
+   "Dez",
+   737,
+   744
+  ],
+  [
+   "segundos",
+   744,
+   757
+  ],
+  [
+   "bem",
+   757,
+   771
+  ],
+  [
+   "feitos",
+   771,
+   786
+  ],
+  [
+   "valem",
+   786,
+   797
+  ],
+  [
+   "mais",
+   797,
+   805
+  ],
+  [
+   "do",
+   805,
+   811
+  ],
+  [
+   "que",
+   811,
+   814
+  ],
+  [
+   "dois",
+   814,
+   823
+  ],
+  [
+   "minutos",
+   823,
+   836
+  ],
+  [
+   "tortos.",
+   836,
+   854
+  ],
+  [
+   "Faça",
+   868,
+   874
+  ],
+  [
+   "cinco",
+   874,
+   883
+  ],
+  [
+   "vezes",
+   883,
+   892
+  ],
+  [
+   "de",
+   892,
+   898
+  ],
+  [
+   "dez",
+   898,
+   904
+  ],
+  [
+   "segundos.",
+   904,
+   916
+  ],
+  [
+   "Quando",
+   925,
+   929
+  ],
+  [
+   "ficar",
+   929,
+   937
+  ],
+  [
+   "fácil,",
+   937,
+   953
+  ],
+  [
+   "passe",
+   956,
+   965
+  ],
+  [
+   "pra",
+   965,
+   972
+  ],
+  [
+   "vinte.",
+   972,
+   985
+  ],
+  [
+   "Mande",
+   1001,
+   1007
+  ],
+  [
+   "pra",
+   1007,
+   1012
+  ],
+  [
+   "quem",
+   1012,
+   1018
+  ],
+  [
+   "se",
+   1018,
+   1024
+  ],
+  [
+   "gaba",
+   1024,
+   1035
+  ],
+  [
+   "da",
+   1035,
+   1039
+  ],
+  [
+   "prancha",
+   1039,
+   1056
+  ],
+  [
+   "e",
+   1056,
+   1061
+  ],
+  [
+   "siga",
+   1061,
+   1071
+  ],
+  [
+   "a",
+   1071,
+   1074
+  ],
+  [
+   "Treino",
+   1074,
+   1081
+  ],
+  [
+   "na",
+   1081,
+   1084
+  ],
+  [
+   "Sala!",
+   1084,
+   1096
+  ]
+ ]
+}

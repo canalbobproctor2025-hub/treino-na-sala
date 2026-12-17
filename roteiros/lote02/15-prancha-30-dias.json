@@ -1,0 +1,632 @@
+{
+ "nome": "prancha-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "PRANCHA",
+  "l2": "ATÉ 1 MINUTO",
+  "fundo": "coral",
+  "ex": "prancha"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "De dez segundos até um minuto de prancha, em trinta dias. Topa?",
+   "ex": "prancha",
+   "top": "TOPA O DESAFIO?",
+   "crono": true
+  },
+  {
+   "t": "parte",
+   "n": "Eu sou o seu abdômen. Meu trabalho não é só aparecer na praia. É segurar o seu tronco!",
+   "parte": "barriga",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "segurar",
+   "top": "MUITO ALÉM DA PRAIA"
+  },
+  {
+   "t": "ex",
+   "n": "Cotovelos embaixo dos ombros, bumbum apertado e olhar no chão.",
+   "ex": "prancha",
+   "top": "A POSIÇÃO",
+   "nota": "bumbum apertado",
+   "em": "bumbum",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: cinco vezes de dez segundos.",
+   "ex": "prancha",
+   "semana": [
+    1,
+    "5 x 10 s"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: quatro vezes de vinte.",
+   "ex": "prancha",
+   "semana": [
+    2,
+    "4 x 20 s"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: três vezes de trinta e cinco.",
+   "ex": "prancha",
+   "semana": [
+    3,
+    "3 x 35 s"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: duas de quarenta e cinco e, no último dia, tente um minuto!",
+   "ex": "prancha",
+   "semana": [
+    4,
+    "ATÉ 1 MIN"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "O quadril caiu? Acabou a série. Descanse e recomece reto.",
+   "ex": "pranchaCaida",
+   "marca": "erro",
+   "top": "QUADRIL CAIU?",
+   "nota": "acabou a série",
+   "em": "acabou"
+  },
+  {
+   "t": "fim",
+   "n": "Salve, marque um amigo pro desafio e siga a Treino na Sala!",
+   "top": "MARQUE UM AMIGO",
+   "em": "marque",
+   "bem": "siga",
+   "balao": "Não me marca!"
+  }
+ ],
+ "legenda": "Você sabia que o abdômen trabalha o dia todo pra segurar o seu tronco? 🧱\n\nDesafio de prancha em 30 dias:\nSemana 1: 5 x 10 segundos\nSemana 2: 4 x 20 segundos\nSemana 3: 3 x 35 segundos\nSemana 4: 2 x 45 e, no último dia, tente 1 minuto\n\nO quadril caiu? A série acabou.\n\nMarca quem vai fazer com você 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#prancha #desafio30dias #abdomen #treinoemcasa #core",
+ "tags": "#prancha #desafio30dias #abdomen #treinoemcasa #core",
+ "tema": 4,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/15-prancha-30-dias.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   4.388707000000068
+  ],
+  [
+   4.838707000000113,
+   10.105192000000102
+  ],
+  [
+   10.555192000000147,
+   14.70954600000016
+  ],
+  [
+   15.159546000000091,
+   18.015306000000123
+  ],
+  [
+   18.46530600000017,
+   20.711338000000183
+  ],
+  [
+   21.161338000000228,
+   23.89657600000021
+  ],
+  [
+   24.346576000000255,
+   30.399251000000277
+  ],
+  [
+   30.84925100000021,
+   34.79160900000022
+  ],
+  [
+   35.24160900000027,
+   38.902040000000284
+  ]
+ ],
+ "total": 1212,
+ "inicios": [
+  0,
+  141,
+  312,
+  450,
+  549,
+  630,
+  726,
+  921,
+  1053
+ ],
+ "palavras": [
+  [
+   "De",
+   2,
+   4
+  ],
+  [
+   "dez",
+   4,
+   10
+  ],
+  [
+   "segundos",
+   10,
+   20
+  ],
+  [
+   "até",
+   20,
+   34
+  ],
+  [
+   "um",
+   34,
+   43
+  ],
+  [
+   "minuto",
+   43,
+   55
+  ],
+  [
+   "de",
+   55,
+   59
+  ],
+  [
+   "prancha,",
+   59,
+   71
+  ],
+  [
+   "em",
+   71,
+   77
+  ],
+  [
+   "trinta",
+   77,
+   89
+  ],
+  [
+   "dias.",
+   89,
+   103
+  ],
+  [
+   "Topa?",
+   114,
+   131
+  ],
+  [
+   "Eu",
+   145,
+   148
+  ],
+  [
+   "sou",
+   148,
+   155
+  ],
+  [
+   "o",
+   155,
+   161
+  ],
+  [
+   "seu",
+   161,
+   162
+  ],
+  [
+   "abdômen.",
+   161,
+   181
+  ],
+  [
+   "Meu",
+   188,
+   192
+  ],
+  [
+   "trabalho",
+   192,
+   202
+  ],
+  [
+   "não",
+   202,
+   208
+  ],
+  [
+   "é",
+   208,
+   216
+  ],
+  [
+   "só",
+   216,
+   220
+  ],
+  [
+   "aparecer",
+   220,
+   229
+  ],
+  [
+   "na",
+   229,
+   237
+  ],
+  [
+   "praia.",
+   237,
+   251
+  ],
+  [
+   "É",
+   257,
+   260
+  ],
+  [
+   "segurar",
+   260,
+   278
+  ],
+  [
+   "o",
+   278,
+   282
+  ],
+  [
+   "seu",
+   282,
+   285
+  ],
+  [
+   "tronco!",
+   285,
+   300
+  ],
+  [
+   "Cotovelos",
+   317,
+   335
+  ],
+  [
+   "embaixo",
+   335,
+   347
+  ],
+  [
+   "dos",
+   347,
+   356
+  ],
+  [
+   "ombros,",
+   356,
+   370
+  ],
+  [
+   "bumbum",
+   382,
+   393
+  ],
+  [
+   "apertado",
+   393,
+   413
+  ],
+  [
+   "e",
+   413,
+   417
+  ],
+  [
+   "olhar",
+   417,
+   424
+  ],
+  [
+   "no",
+   424,
+   430
+  ],
+  [
+   "chão.",
+   430,
+   439
+  ],
+  [
+   "Semana",
+   456,
+   466
+  ],
+  [
+   "um:",
+   466,
+   486
+  ],
+  [
+   "cinco",
+   486,
+   493
+  ],
+  [
+   "vezes",
+   493,
+   503
+  ],
+  [
+   "de",
+   503,
+   510
+  ],
+  [
+   "dez",
+   510,
+   518
+  ],
+  [
+   "segundos.",
+   518,
+   530
+  ],
+  [
+   "Semana",
+   554,
+   564
+  ],
+  [
+   "dois:",
+   564,
+   581
+  ],
+  [
+   "quatro",
+   581,
+   590
+  ],
+  [
+   "vezes",
+   590,
+   599
+  ],
+  [
+   "de",
+   599,
+   607
+  ],
+  [
+   "vinte.",
+   607,
+   618
+  ],
+  [
+   "Semana",
+   635,
+   643
+  ],
+  [
+   "três:",
+   643,
+   664
+  ],
+  [
+   "três",
+   664,
+   671
+  ],
+  [
+   "vezes",
+   671,
+   684
+  ],
+  [
+   "de",
+   684,
+   691
+  ],
+  [
+   "trinta",
+   691,
+   698
+  ],
+  [
+   "e",
+   698,
+   701
+  ],
+  [
+   "cinco.",
+   701,
+   713
+  ],
+  [
+   "Semana",
+   730,
+   742
+  ],
+  [
+   "quatro:",
+   742,
+   772
+  ],
+  [
+   "duas",
+   772,
+   781
+  ],
+  [
+   "de",
+   781,
+   787
+  ],
+  [
+   "quarenta",
+   787,
+   802
+  ],
+  [
+   "e",
+   802,
+   805
+  ],
+  [
+   "cinco",
+   805,
+   819
+  ],
+  [
+   "e,",
+   829,
+   838
+  ],
+  [
+   "no",
+   838,
+   844
+  ],
+  [
+   "último",
+   844,
+   856
+  ],
+  [
+   "dia,",
+   856,
+   871
+  ],
+  [
+   "tente",
+   880,
+   887
+  ],
+  [
+   "um",
+   887,
+   895
+  ],
+  [
+   "minuto!",
+   895,
+   911
+  ],
+  [
+   "O",
+   925,
+   927
+  ],
+  [
+   "quadril",
+   927,
+   936
+  ],
+  [
+   "caiu?",
+   936,
+   950
+  ],
+  [
+   "Acabou",
+   958,
+   971
+  ],
+  [
+   "a",
+   971,
+   976
+  ],
+  [
+   "série.",
+   976,
+   983
+  ],
+  [
+   "Descanse",
+   983,
+   1008
+  ],
+  [
+   "e",
+   1008,
+   1016
+  ],
+  [
+   "recomece",
+   1016,
+   1029
+  ],
+  [
+   "reto.",
+   1029,
+   1042
+  ],
+  [
+   "Salve,",
+   1058,
+   1071
+  ],
+  [
+   "marque",
+   1075,
+   1081
+  ],
+  [
+   "um",
+   1081,
+   1086
+  ],
+  [
+   "amigo",
+   1086,
+   1092
+  ],
+  [
+   "pro",
+   1092,
+   1096
+  ],
+  [
+   "desafio",
+   1096,
+   1116
+  ],
+  [
+   "e",
+   1116,
+   1125
+  ],
+  [
+   "siga",
+   1125,
+   1138
+  ],
+  [
+   "a",
+   1138,
+   1140
+  ],
+  [
+   "Treino",
+   1138,
+   1147
+  ],
+  [
+   "na",
+   1147,
+   1151
+  ],
+  [
+   "Sala!",
+   1151,
+   1162
+  ]
+ ]
+}

@@ -74,3 +74,15 @@ Mais fracos (13 a 32 mil): caminhadas de bicho, 7 minutos de manhã, postura gen
 5. **Circuito rápido**: 3 a 5 exercícios com contador e data (Natal, Ano Novo, Carnaval).
 
 Regras: conferir todo estudo antes de citar; não prometer emagrecimento; não diagnosticar; dor persistente = profissional.
+
+## Segunda busca no Instagram (17/12/2026), base do lote 02
+| Perfil | Reel (tema) | Views |
+|---|---|---|
+| @julimafitness | combinação sem equipamento / dor nas costas | 1,7 mi / 426 mil |
+| @ella_treinos | exercícios em casa / corpo todo em casa | 1 mi / 656 mil |
+| @mario.and.fit | HIIT / 5 exercícios para mulheres 40+ | 619 mil / 194 mil |
+| @prof.amarelo | rosca em escada / bíceps 15 s de descanso / quadríceps protege o joelho / dormir em 2 min | 339 / 184 / 124 / 105 mil |
+| @alloyworkout | "PARE de fazer só flexão" / "Você passa neste teste?" | 178 mil / 91,6 mil |
+
+Ganchos que se repetem: "PARE de...", "Você passa neste teste?", corpo todo em casa, depois dos 40, joelho e costas, 30 dias de um exercício,
+curiosidade com estudo, parte do corpo que fala. O lote 02 usa só a estrutura; textos, personagens e visual são próprios.

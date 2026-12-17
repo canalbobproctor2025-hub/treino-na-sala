@@ -1,0 +1,628 @@
+{
+ "nome": "pare-so-braco",
+ "capa": {
+  "selo": "PARE COM ISSO!",
+  "l1": "VOCÊ ESQUECE",
+  "l2": "AS COSTAS",
+  "fundo": "azul",
+  "ex": "remada"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Pare de treinar só o que aparece no espelho!",
+   "ex": "flexao",
+   "top": "SÓ NO ESPELHO?",
+   "marca": "erro",
+   "nota": "falta metade",
+   "em": "espelho"
+  },
+  {
+   "t": "nina",
+   "n": "Peito, braço, abdômen... e as costas? Você não vê, mas elas sentem a sua falta.",
+   "top": "E AS COSTAS?",
+   "gesto": "forte",
+   "gesto2": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu cuido delas",
+   "bem": "costas"
+  },
+  {
+   "t": "ex",
+   "n": "Em casa, o truque é uma mochila. Coloque livros, incline o tronco e puxe.",
+   "ex": "remada",
+   "top": "REMADA COM MOCHILA",
+   "nota": "coloque livros",
+   "em": "livros"
+  },
+  {
+   "t": "ex",
+   "n": "Puxe com o cotovelo, rente ao corpo, até a mochila chegar na barriga.",
+   "ex": "remada",
+   "top": "COTOVELO RENTE",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de dez. Desça devagar, sem soltar o peso.",
+   "ex": "remada",
+   "top": "DESÇA DEVAGAR",
+   "num": "3 x 10"
+  },
+  {
+   "t": "ex",
+   "n": "Termine com o super-herói: de bruços, levante um pouco o peito e as pernas. Dez vezes.",
+   "ex": "superman",
+   "top": "SUPER-HERÓI",
+   "num": "10 x"
+  },
+  {
+   "t": "nina",
+   "n": "Regra simples: pra cada exercício de empurrar, faça um de puxar.",
+   "top": "EMPURROU? PUXE!",
+   "gesto": "forte",
+   "sofa": "susto",
+   "balao": "Me puxa não!",
+   "bem": "puxar"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem só treina braço e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que muita gente treina em casa e esquece as costas? 🎒\n\nFlexão empurra. Falta alguém pra puxar!\n\nRemada com mochila: 3 x 10, cotovelo rente ao corpo, descendo devagar.\nSuper-herói: 10 repetições.\n\nRegra simples: pra cada exercício de empurrar, faça um de puxar.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#costas #remada #treinoemcasa #mochila #errosnotreino",
+ "tags": "#costas #remada #treinoemcasa #mochila #errosnotreino",
+ "tema": 3,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/19-pare-so-braco.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   2.542925000000082
+  ],
+  [
+   2.9929250000001275,
+   9.120476000000167
+  ],
+  [
+   9.570476000000212,
+   14.873152000000232
+  ],
+  [
+   15.323152000000164,
+   19.70301600000016
+  ],
+  [
+   20.153016000000207,
+   23.642472000000225
+  ],
+  [
+   24.09247200000027,
+   30.180862000000275
+  ],
+  [
+   30.63086200000032,
+   34.911905000000274
+  ],
+  [
+   35.361905000000206,
+   38.85535200000015
+  ]
+ ],
+ "total": 1211,
+ "inicios": [
+  0,
+  85,
+  283,
+  455,
+  600,
+  718,
+  914,
+  1056
+ ],
+ "palavras": [
+  [
+   "Pare",
+   2,
+   9
+  ],
+  [
+   "de",
+   9,
+   14
+  ],
+  [
+   "treinar",
+   14,
+   25
+  ],
+  [
+   "só",
+   25,
+   31
+  ],
+  [
+   "o",
+   31,
+   34
+  ],
+  [
+   "que",
+   34,
+   37
+  ],
+  [
+   "aparece",
+   37,
+   49
+  ],
+  [
+   "no",
+   49,
+   56
+  ],
+  [
+   "espelho!",
+   56,
+   75
+  ],
+  [
+   "Peito,",
+   90,
+   102
+  ],
+  [
+   "braço,",
+   106,
+   119
+  ],
+  [
+   "abdômen...",
+   122,
+   138
+  ],
+  [
+   "e",
+   138,
+   163
+  ],
+  [
+   "as",
+   163,
+   169
+  ],
+  [
+   "costas?",
+   169,
+   189
+  ],
+  [
+   "Você",
+   193,
+   202
+  ],
+  [
+   "não",
+   202,
+   206
+  ],
+  [
+   "vê,",
+   206,
+   214
+  ],
+  [
+   "mas",
+   217,
+   221
+  ],
+  [
+   "elas",
+   221,
+   228
+  ],
+  [
+   "sentem",
+   228,
+   246
+  ],
+  [
+   "a",
+   246,
+   251
+  ],
+  [
+   "sua",
+   251,
+   255
+  ],
+  [
+   "falta.",
+   255,
+   269
+  ],
+  [
+   "Em",
+   287,
+   290
+  ],
+  [
+   "casa,",
+   290,
+   302
+  ],
+  [
+   "o",
+   313,
+   315
+  ],
+  [
+   "truque",
+   315,
+   323
+  ],
+  [
+   "é",
+   323,
+   326
+  ],
+  [
+   "uma",
+   326,
+   329
+  ],
+  [
+   "mochila.",
+   329,
+   344
+  ],
+  [
+   "Coloque",
+   358,
+   369
+  ],
+  [
+   "livros,",
+   369,
+   386
+  ],
+  [
+   "incline",
+   398,
+   405
+  ],
+  [
+   "o",
+   405,
+   410
+  ],
+  [
+   "tronco",
+   410,
+   422
+  ],
+  [
+   "e",
+   422,
+   432
+  ],
+  [
+   "puxe.",
+   432,
+   445
+  ],
+  [
+   "Puxe",
+   460,
+   466
+  ],
+  [
+   "com",
+   466,
+   472
+  ],
+  [
+   "o",
+   472,
+   476
+  ],
+  [
+   "cotovelo,",
+   476,
+   496
+  ],
+  [
+   "rente",
+   496,
+   514
+  ],
+  [
+   "ao",
+   514,
+   518
+  ],
+  [
+   "corpo,",
+   518,
+   531
+  ],
+  [
+   "até",
+   538,
+   548
+  ],
+  [
+   "a",
+   548,
+   553
+  ],
+  [
+   "mochila",
+   553,
+   563
+  ],
+  [
+   "chegar",
+   563,
+   569
+  ],
+  [
+   "na",
+   569,
+   574
+  ],
+  [
+   "barriga.",
+   574,
+   590
+  ],
+  [
+   "Três",
+   605,
+   612
+  ],
+  [
+   "séries",
+   612,
+   625
+  ],
+  [
+   "de",
+   625,
+   630
+  ],
+  [
+   "dez.",
+   630,
+   640
+  ],
+  [
+   "Desça",
+   640,
+   650
+  ],
+  [
+   "devagar,",
+   650,
+   666
+  ],
+  [
+   "sem",
+   674,
+   682
+  ],
+  [
+   "soltar",
+   682,
+   692
+  ],
+  [
+   "o",
+   692,
+   697
+  ],
+  [
+   "peso.",
+   697,
+   706
+  ],
+  [
+   "Termine",
+   723,
+   731
+  ],
+  [
+   "com",
+   731,
+   737
+  ],
+  [
+   "o",
+   737,
+   741
+  ],
+  [
+   "super-herói:",
+   741,
+   769
+  ],
+  [
+   "de",
+   769,
+   775
+  ],
+  [
+   "bruços,",
+   775,
+   799
+  ],
+  [
+   "levante",
+   799,
+   812
+  ],
+  [
+   "um",
+   812,
+   816
+  ],
+  [
+   "pouco",
+   816,
+   821
+  ],
+  [
+   "o",
+   821,
+   828
+  ],
+  [
+   "peito",
+   828,
+   841
+  ],
+  [
+   "e",
+   841,
+   845
+  ],
+  [
+   "as",
+   845,
+   850
+  ],
+  [
+   "pernas.",
+   850,
+   862
+  ],
+  [
+   "Dez",
+   862,
+   886
+  ],
+  [
+   "vezes.",
+   886,
+   898
+  ],
+  [
+   "Regra",
+   919,
+   928
+  ],
+  [
+   "simples:",
+   928,
+   941
+  ],
+  [
+   "pra",
+   941,
+   960
+  ],
+  [
+   "cada",
+   960,
+   967
+  ],
+  [
+   "exercício",
+   967,
+   985
+  ],
+  [
+   "de",
+   985,
+   989
+  ],
+  [
+   "empurrar,",
+   989,
+   1006
+  ],
+  [
+   "faça",
+   1013,
+   1024
+  ],
+  [
+   "um",
+   1024,
+   1030
+  ],
+  [
+   "de",
+   1030,
+   1033
+  ],
+  [
+   "puxar.",
+   1033,
+   1048
+  ],
+  [
+   "Mande",
+   1061,
+   1073
+  ],
+  [
+   "pra",
+   1073,
+   1079
+  ],
+  [
+   "quem",
+   1079,
+   1084
+  ],
+  [
+   "só",
+   1084,
+   1090
+  ],
+  [
+   "treina",
+   1090,
+   1097
+  ],
+  [
+   "braço",
+   1097,
+   1115
+  ],
+  [
+   "e",
+   1115,
+   1121
+  ],
+  [
+   "siga",
+   1121,
+   1135
+  ],
+  [
+   "a",
+   1135,
+   1138
+  ],
+  [
+   "Treino",
+   1138,
+   1144
+  ],
+  [
+   "na",
+   1144,
+   1148
+  ],
+  [
+   "Sala!",
+   1148,
+   1160
+  ]
+ ]
+}

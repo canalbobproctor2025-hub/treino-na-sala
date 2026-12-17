@@ -1,0 +1,651 @@
+{
+ "nome": "erros-agachamento",
+ "capa": {
+  "selo": "ERRADO x CERTO",
+  "l1": "3 ERROS NO",
+  "l2": "AGACHAMENTO",
+  "fundo": "azul",
+  "ex": "errCalcanhar"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Seu agachamento tem um destes três erros? O segundo é muito comum!",
+   "ex": "errCalcanhar",
+   "top": "3 ERROS",
+   "marca": "erro",
+   "sofa": "folgado",
+   "balao": "Todos!",
+   "bem": "erros"
+  },
+  {
+   "t": "duo",
+   "n": "Erro um: o calcanhar sai do chão. Deixe o pé inteiro apoiado, como se fosse empurrar o piso.",
+   "a": [
+    "errCalcanhar",
+    "CALCANHAR SOBE"
+   ],
+   "b": [
+    "agachamento",
+    "PÉ INTEIRO"
+   ],
+   "top": "ERRO 1",
+   "em2": "deixe"
+  },
+  {
+   "t": "duo",
+   "n": "Erro dois: descer só um pouquinho. Desça até onde conseguir com controle e sem dor.",
+   "a": [
+    "agachamentoCurto",
+    "SÓ UM POUCO"
+   ],
+   "b": [
+    "agachamento",
+    "COM CONTROLE"
+   ],
+   "top": "ERRO 2",
+   "em2": "desca"
+  },
+  {
+   "t": "duo",
+   "n": "Erro três: o tronco despenca pra frente. Olhe pra frente e mantenha o peito aberto.",
+   "a": [
+    "errTronco",
+    "TRONCO CAI"
+   ],
+   "b": [
+    "agachamento",
+    "PEITO ABERTO"
+   ],
+   "top": "ERRO 3",
+   "em2": "olhe"
+  },
+  {
+   "t": "ex",
+   "n": "Dica de ouro: use o sofá. Encoste de leve o bumbum no assento e suba.",
+   "ex": "sentarLevantar",
+   "top": "TREINE COM O SOFÁ",
+   "nota": "só encosta e sobe",
+   "em": "encoste",
+   "balao": "Pode sentar...",
+   "bem": "leve"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de dez, dia sim, dia não. Melhor dez bem feitos do que trinta errados.",
+   "ex": "agachamento",
+   "top": "DIA SIM, DIA NÃO",
+   "num": "3 x 10",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Comente qual era o seu erro e siga a Treino na Sala!",
+   "top": "QUAL ERA O SEU ERRO?",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que descer pouquinho é um erro bem comum no agachamento? 👀\n\n1. Calcanhar subindo: apoie o pé inteiro.\n2. Descida curta: desça até onde der com controle e sem dor.\n3. Tronco caindo: olhe pra frente, peito aberto.\n\nComo treinar: 3 séries de 10, encostando de leve no sofá.\n\nQual era o seu erro? Conta aqui 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#agachamento #treinoemcasa #errosnotreino #pernas #exercicioemcasa",
+ "tags": "#agachamento #treinoemcasa #errosnotreino #pernas #exercicioemcasa",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/05-erros-agachamento.mp3",
+ "falas": [
+  [
+   0.0800000000000125,
+   5.263515000000012
+  ],
+  [
+   5.713515000000029,
+   12.14265400000005
+  ],
+  [
+   12.592654000000067,
+   17.878345000000053
+  ],
+  [
+   18.32834500000007,
+   24.059116000000074
+  ],
+  [
+   24.50911600000009,
+   30.539547000000113
+  ],
+  [
+   30.989547000000158,
+   36.40766500000015
+  ],
+  [
+   36.85766500000014,
+   39.55369700000014
+  ]
+ ],
+ "total": 1232,
+ "inicios": [
+  0,
+  167,
+  373,
+  545,
+  731,
+  925,
+  1101
+ ],
+ "palavras": [
+  [
+   "Seu",
+   2,
+   9
+  ],
+  [
+   "agachamento",
+   9,
+   25
+  ],
+  [
+   "tem",
+   25,
+   35
+  ],
+  [
+   "um",
+   35,
+   40
+  ],
+  [
+   "destes",
+   40,
+   46
+  ],
+  [
+   "três",
+   46,
+   56
+  ],
+  [
+   "erros?",
+   56,
+   73
+  ],
+  [
+   "O",
+   86,
+   97
+  ],
+  [
+   "segundo",
+   97,
+   113
+  ],
+  [
+   "é",
+   113,
+   126
+  ],
+  [
+   "muito",
+   126,
+   139
+  ],
+  [
+   "comum!",
+   139,
+   152
+  ],
+  [
+   "Erro",
+   172,
+   183
+  ],
+  [
+   "um:",
+   183,
+   202
+  ],
+  [
+   "o",
+   202,
+   203
+  ],
+  [
+   "calcanhar",
+   203,
+   217
+  ],
+  [
+   "sai",
+   217,
+   224
+  ],
+  [
+   "do",
+   224,
+   229
+  ],
+  [
+   "chão.",
+   229,
+   242
+  ],
+  [
+   "Deixe",
+   259,
+   268
+  ],
+  [
+   "o",
+   268,
+   271
+  ],
+  [
+   "pé",
+   271,
+   279
+  ],
+  [
+   "inteiro",
+   279,
+   293
+  ],
+  [
+   "apoiado,",
+   293,
+   311
+  ],
+  [
+   "como",
+   311,
+   319
+  ],
+  [
+   "se",
+   319,
+   323
+  ],
+  [
+   "fosse",
+   323,
+   330
+  ],
+  [
+   "empurrar",
+   330,
+   346
+  ],
+  [
+   "o",
+   346,
+   350
+  ],
+  [
+   "piso.",
+   350,
+   361
+  ],
+  [
+   "Erro",
+   378,
+   385
+  ],
+  [
+   "dois:",
+   385,
+   407
+  ],
+  [
+   "descer",
+   407,
+   418
+  ],
+  [
+   "só",
+   418,
+   430
+  ],
+  [
+   "um",
+   430,
+   434
+  ],
+  [
+   "pouquinho.",
+   434,
+   446
+  ],
+  [
+   "Desça",
+   457,
+   464
+  ],
+  [
+   "até",
+   464,
+   472
+  ],
+  [
+   "onde",
+   472,
+   477
+  ],
+  [
+   "conseguir",
+   477,
+   490
+  ],
+  [
+   "com",
+   490,
+   497
+  ],
+  [
+   "controle",
+   497,
+   512
+  ],
+  [
+   "e",
+   512,
+   521
+  ],
+  [
+   "sem",
+   521,
+   526
+  ],
+  [
+   "dor.",
+   526,
+   534
+  ],
+  [
+   "Erro",
+   550,
+   557
+  ],
+  [
+   "três:",
+   557,
+   583
+  ],
+  [
+   "o",
+   583,
+   584
+  ],
+  [
+   "tronco",
+   584,
+   593
+  ],
+  [
+   "despenca",
+   593,
+   613
+  ],
+  [
+   "pra",
+   613,
+   619
+  ],
+  [
+   "frente.",
+   619,
+   633
+  ],
+  [
+   "Olhe",
+   652,
+   658
+  ],
+  [
+   "pra",
+   658,
+   662
+  ],
+  [
+   "frente",
+   662,
+   674
+  ],
+  [
+   "e",
+   674,
+   679
+  ],
+  [
+   "mantenha",
+   679,
+   691
+  ],
+  [
+   "o",
+   691,
+   695
+  ],
+  [
+   "peito",
+   695,
+   701
+  ],
+  [
+   "aberto.",
+   701,
+   716
+  ],
+  [
+   "Dica",
+   735,
+   742
+  ],
+  [
+   "de",
+   742,
+   747
+  ],
+  [
+   "ouro:",
+   747,
+   759
+  ],
+  [
+   "use",
+   775,
+   781
+  ],
+  [
+   "o",
+   781,
+   785
+  ],
+  [
+   "sofá.",
+   785,
+   798
+  ],
+  [
+   "Encoste",
+   798,
+   834
+  ],
+  [
+   "de",
+   834,
+   839
+  ],
+  [
+   "leve",
+   839,
+   851
+  ],
+  [
+   "o",
+   851,
+   857
+  ],
+  [
+   "bumbum",
+   857,
+   868
+  ],
+  [
+   "no",
+   868,
+   872
+  ],
+  [
+   "assento",
+   872,
+   889
+  ],
+  [
+   "e",
+   889,
+   900
+  ],
+  [
+   "suba.",
+   900,
+   916
+  ],
+  [
+   "Três",
+   931,
+   937
+  ],
+  [
+   "séries",
+   937,
+   947
+  ],
+  [
+   "de",
+   947,
+   950
+  ],
+  [
+   "dez,",
+   950,
+   969
+  ],
+  [
+   "dia",
+   969,
+   973
+  ],
+  [
+   "sim,",
+   973,
+   983
+  ],
+  [
+   "dia",
+   992,
+   995
+  ],
+  [
+   "não.",
+   995,
+   1003
+  ],
+  [
+   "Melhor",
+   1017,
+   1027
+  ],
+  [
+   "dez",
+   1027,
+   1034
+  ],
+  [
+   "bem",
+   1034,
+   1042
+  ],
+  [
+   "feitos",
+   1042,
+   1057
+  ],
+  [
+   "do",
+   1057,
+   1062
+  ],
+  [
+   "que",
+   1062,
+   1065
+  ],
+  [
+   "trinta",
+   1065,
+   1072
+  ],
+  [
+   "errados.",
+   1072,
+   1087
+  ],
+  [
+   "Comente",
+   1106,
+   1114
+  ],
+  [
+   "qual",
+   1114,
+   1118
+  ],
+  [
+   "era",
+   1118,
+   1122
+  ],
+  [
+   "o",
+   1122,
+   1125
+  ],
+  [
+   "seu",
+   1125,
+   1129
+  ],
+  [
+   "erro",
+   1129,
+   1142
+  ],
+  [
+   "e",
+   1142,
+   1149
+  ],
+  [
+   "siga",
+   1149,
+   1159
+  ],
+  [
+   "a",
+   1159,
+   1161
+  ],
+  [
+   "Treino",
+   1161,
+   1167
+  ],
+  [
+   "na",
+   1167,
+   1171
+  ],
+  [
+   "Sala!",
+   1171,
+   1182
+  ]
+ ]
+}

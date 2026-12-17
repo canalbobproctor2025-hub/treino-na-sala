@@ -1,0 +1,696 @@
+{
+ "nome": "panturrilha-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "SEU SEGUNDO",
+  "l2": "CORAÇÃO",
+  "fundo": "azul",
+  "parte": "panturrilha",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Sabia que me chamam de segundo coração? Muito prazer, sou a sua panturrilha!",
+   "parte": "panturrilha",
+   "humor": "feliz",
+   "top": "SEGUNDO CORAÇÃO",
+   "balao": "Muito prazer!",
+   "bem": "prazer"
+  },
+  {
+   "t": "parte",
+   "n": "A cada passo, eu aperto as veias e ajudo o sangue a subir de volta pro coração.",
+   "parte": "panturrilha",
+   "humor": "feliz",
+   "top": "EU BOMBEIO SANGUE",
+   "sofa": "folgado",
+   "balao": "Que preguiça",
+   "bem": "sangue"
+  },
+  {
+   "t": "ex",
+   "n": "O exercício é simples: suba na ponta dos pés, segure um segundo e desça devagar.",
+   "ex": "panturrilha",
+   "top": "PONTA DO PÉ",
+   "nota": "segure 1 segundo",
+   "em": "segure"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: três séries de dez. Semana dois: três de quinze.",
+   "ex": "panturrilha",
+   "semana": [
+    2,
+    "3 x 15"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: três de vinte, sempre perto de uma parede.",
+   "ex": "panturrilha",
+   "semana": [
+    3,
+    "3 x 20"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: duas séries de oito em cada perna, uma de cada vez.",
+   "ex": "panturrilha",
+   "semana": [
+    4,
+    "2 x 8 CADA"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "Dá pra fazer escovando os dentes ou esperando o café!",
+   "top": "ENQUANTO ESPERA",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Até no café?!",
+   "bem": "cafe"
+  },
+  {
+   "t": "parte",
+   "n": "Uma perna inchada, quente e dolorida, de repente? Procure atendimento médico logo.",
+   "parte": "panturrilha",
+   "humor": "dor",
+   "top": "ATENÇÃO"
+  },
+  {
+   "t": "fim",
+   "n": "Salve o desafio e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que a panturrilha é chamada de segundo coração? 🦵❤️\n\nQuando ela contrai, aperta as veias e ajuda o sangue a voltar.\n\nDesafio de 30 dias:\nSemana 1: 3 x 10\nSemana 2: 3 x 15\nSemana 3: 3 x 20\nSemana 4: 2 x 8 em cada perna\n\nPerna inchada, quente e dolorida de repente? Procure atendimento médico.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#panturrilha #desafio30dias #treinoemcasa #circulacao #vocesabia",
+ "tags": "#panturrilha #desafio30dias #treinoemcasa #circulacao #vocesabia",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/22-panturrilha-30-dias.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.325851000000057
+  ],
+  [
+   5.775851000000102,
+   10.746939999999995
+  ],
+  [
+   11.19694000000004,
+   16.845283999999992
+  ],
+  [
+   17.295284000000038,
+   22.262586000000056
+  ],
+  [
+   22.7125860000001,
+   26.475284999999985
+  ],
+  [
+   26.925284999999803,
+   31.683560999999827
+  ],
+  [
+   32.13356099999987,
+   35.19904899999983
+  ],
+  [
+   35.64904899999988,
+   40.92063599999983
+  ],
+  [
+   41.37063599999988,
+   43.907302999999956
+  ]
+ ],
+ "total": 1362,
+ "inicios": [
+  0,
+  169,
+  331,
+  514,
+  677,
+  803,
+  960,
+  1065,
+  1237
+ ],
+ "palavras": [
+  [
+   "Sabia",
+   2,
+   10
+  ],
+  [
+   "que",
+   10,
+   15
+  ],
+  [
+   "me",
+   15,
+   18
+  ],
+  [
+   "chamam",
+   18,
+   26
+  ],
+  [
+   "de",
+   26,
+   30
+  ],
+  [
+   "segundo",
+   30,
+   46
+  ],
+  [
+   "coração?",
+   46,
+   58
+  ],
+  [
+   "Muito",
+   80,
+   88
+  ],
+  [
+   "prazer,",
+   88,
+   104
+  ],
+  [
+   "sou",
+   115,
+   122
+  ],
+  [
+   "a",
+   122,
+   127
+  ],
+  [
+   "sua",
+   127,
+   137
+  ],
+  [
+   "panturrilha!",
+   137,
+   159
+  ],
+  [
+   "A",
+   173,
+   176
+  ],
+  [
+   "cada",
+   176,
+   181
+  ],
+  [
+   "passo,",
+   181,
+   200
+  ],
+  [
+   "eu",
+   200,
+   210
+  ],
+  [
+   "aperto",
+   210,
+   222
+  ],
+  [
+   "as",
+   222,
+   226
+  ],
+  [
+   "veias",
+   226,
+   239
+  ],
+  [
+   "e",
+   239,
+   248
+  ],
+  [
+   "ajudo",
+   248,
+   258
+  ],
+  [
+   "o",
+   258,
+   263
+  ],
+  [
+   "sangue",
+   263,
+   272
+  ],
+  [
+   "a",
+   272,
+   274
+  ],
+  [
+   "subir",
+   274,
+   283
+  ],
+  [
+   "de",
+   283,
+   290
+  ],
+  [
+   "volta",
+   290,
+   299
+  ],
+  [
+   "pro",
+   299,
+   306
+  ],
+  [
+   "coração.",
+   306,
+   317
+  ],
+  [
+   "O",
+   336,
+   338
+  ],
+  [
+   "exercício",
+   338,
+   359
+  ],
+  [
+   "é",
+   359,
+   364
+  ],
+  [
+   "simples:",
+   364,
+   382
+  ],
+  [
+   "suba",
+   395,
+   402
+  ],
+  [
+   "na",
+   402,
+   404
+  ],
+  [
+   "ponta",
+   404,
+   414
+  ],
+  [
+   "dos",
+   414,
+   419
+  ],
+  [
+   "pés,",
+   419,
+   430
+  ],
+  [
+   "segure",
+   437,
+   447
+  ],
+  [
+   "um",
+   447,
+   451
+  ],
+  [
+   "segundo",
+   451,
+   466
+  ],
+  [
+   "e",
+   466,
+   479
+  ],
+  [
+   "desça",
+   479,
+   491
+  ],
+  [
+   "devagar.",
+   491,
+   503
+  ],
+  [
+   "Semana",
+   519,
+   529
+  ],
+  [
+   "um:",
+   529,
+   546
+  ],
+  [
+   "três",
+   546,
+   556
+  ],
+  [
+   "séries",
+   556,
+   571
+  ],
+  [
+   "de",
+   571,
+   575
+  ],
+  [
+   "dez.",
+   575,
+   604
+  ],
+  [
+   "Semana",
+   604,
+   614
+  ],
+  [
+   "dois:",
+   614,
+   638
+  ],
+  [
+   "três",
+   638,
+   645
+  ],
+  [
+   "de",
+   645,
+   650
+  ],
+  [
+   "quinze.",
+   650,
+   668
+  ],
+  [
+   "Semana",
+   681,
+   691
+  ],
+  [
+   "três:",
+   691,
+   714
+  ],
+  [
+   "três",
+   714,
+   723
+  ],
+  [
+   "de",
+   723,
+   729
+  ],
+  [
+   "vinte,",
+   729,
+   746
+  ],
+  [
+   "sempre",
+   746,
+   757
+  ],
+  [
+   "perto",
+   757,
+   771
+  ],
+  [
+   "de",
+   771,
+   776
+  ],
+  [
+   "uma",
+   776,
+   779
+  ],
+  [
+   "parede.",
+   779,
+   794
+  ],
+  [
+   "Semana",
+   808,
+   823
+  ],
+  [
+   "quatro:",
+   823,
+   838
+  ],
+  [
+   "duas",
+   838,
+   854
+  ],
+  [
+   "séries",
+   854,
+   869
+  ],
+  [
+   "de",
+   869,
+   874
+  ],
+  [
+   "oito",
+   874,
+   883
+  ],
+  [
+   "em",
+   883,
+   889
+  ],
+  [
+   "cada",
+   889,
+   893
+  ],
+  [
+   "perna,",
+   893,
+   910
+  ],
+  [
+   "uma",
+   914,
+   925
+  ],
+  [
+   "de",
+   925,
+   929
+  ],
+  [
+   "cada",
+   929,
+   934
+  ],
+  [
+   "vez.",
+   934,
+   946
+  ],
+  [
+   "Dá",
+   964,
+   967
+  ],
+  [
+   "pra",
+   967,
+   971
+  ],
+  [
+   "fazer",
+   971,
+   980
+  ],
+  [
+   "escovando",
+   980,
+   997
+  ],
+  [
+   "os",
+   997,
+   1001
+  ],
+  [
+   "dentes",
+   1001,
+   1017
+  ],
+  [
+   "ou",
+   1017,
+   1022
+  ],
+  [
+   "esperando",
+   1022,
+   1035
+  ],
+  [
+   "o",
+   1035,
+   1042
+  ],
+  [
+   "café!",
+   1042,
+   1053
+  ],
+  [
+   "Uma",
+   1069,
+   1073
+  ],
+  [
+   "perna",
+   1073,
+   1083
+  ],
+  [
+   "inchada,",
+   1083,
+   1109
+  ],
+  [
+   "quente",
+   1109,
+   1118
+  ],
+  [
+   "e",
+   1118,
+   1121
+  ],
+  [
+   "dolorida,",
+   1121,
+   1138
+  ],
+  [
+   "de",
+   1144,
+   1146
+  ],
+  [
+   "repente?",
+   1146,
+   1159
+  ],
+  [
+   "Procure",
+   1176,
+   1188
+  ],
+  [
+   "atendimento",
+   1188,
+   1201
+  ],
+  [
+   "médico",
+   1201,
+   1212
+  ],
+  [
+   "logo.",
+   1212,
+   1224
+  ],
+  [
+   "Salve",
+   1241,
+   1250
+  ],
+  [
+   "o",
+   1250,
+   1252
+  ],
+  [
+   "desafio",
+   1252,
+   1268
+  ],
+  [
+   "e",
+   1268,
+   1273
+  ],
+  [
+   "siga",
+   1273,
+   1282
+  ],
+  [
+   "a",
+   1282,
+   1286
+  ],
+  [
+   "Treino",
+   1286,
+   1295
+  ],
+  [
+   "na",
+   1295,
+   1299
+  ],
+  [
+   "Sala!",
+   1299,
+   1312
+  ]
+ ]
+}

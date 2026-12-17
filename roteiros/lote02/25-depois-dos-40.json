@@ -1,0 +1,660 @@
+{
+ "nome": "depois-dos-40",
+ "capa": {
+  "selo": "DEPOIS DOS 40",
+  "l1": "5 EXERCÍCIOS",
+  "l2": "ESSENCIAIS",
+  "fundo": "azul",
+  "ex": "dobradica"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Passou dos quarenta? Estes cinco exercícios são pra você!",
+   "top": "DEPOIS DOS 40",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Agora é descansar",
+   "bem": "quarenta"
+  },
+  {
+   "t": "parte",
+   "n": "Depois dos trinta, quem não treina vai perdendo músculo aos poucos. Mas dá pra virar esse jogo!",
+   "parte": "musculo",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "mas",
+   "top": "VIRE O JOGO"
+  },
+  {
+   "t": "ex",
+   "n": "Um: sentar e levantar, pra ter pernas fortes.",
+   "ex": "sentarLevantar",
+   "top": "1. SENTAR E LEVANTAR",
+   "num": "3 x 10"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: terra com mochila, pra treinar o jeito de pegar peso do chão.",
+   "ex": "dobradica",
+   "top": "2. TERRA COM MOCHILA",
+   "num": "3 x 10"
+  },
+  {
+   "t": "ex",
+   "n": "Três: remada, pra fortalecer as costas.",
+   "ex": "remada",
+   "top": "3. REMADA",
+   "num": "3 x 10"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: flexão no sofá, pra peito e braços.",
+   "ex": "flexaoSofa",
+   "top": "4. FLEXÃO NO SOFÁ",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco: equilíbrio num pé só, pra ajudar a evitar quedas lá na frente.",
+   "ex": "equilibrio",
+   "top": "5. EQUILÍBRIO",
+   "num": "30 s CADA"
+  },
+  {
+   "t": "nina",
+   "n": "Duas ou três vezes por semana já bastam pra começar. Tem alguma doença? Fale com seu médico antes.",
+   "top": "2 A 3x POR SEMANA",
+   "gesto": "forte"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem já passou dos quarenta e siga a Treino na Sala!",
+   "top": "MANDE PRA ELES",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que, a partir dos 30, quem não treina perde músculo a cada década? 📉\n\nCinco exercícios pra virar o jogo:\n1. Sentar e levantar: 3 x 10\n2. Terra com mochila: 3 x 10\n3. Remada: 3 x 10\n4. Flexão no sofá: 3 x 8\n5. Um pé só: 30 segundos cada\n\n2 a 3 vezes por semana. Tem alguma doença? Fale com seu médico antes.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#40mais #treinoemcasa #forca #saude #envelhecerbem",
+ "tags": "#40mais #treinoemcasa #forca #saude #envelhecerbem",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/25-depois-dos-40.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.502063999999791
+  ],
+  [
+   3.9520639999998366,
+   10.47929699999986
+  ],
+  [
+   10.929296999999906,
+   13.741722999999865
+  ],
+  [
+   14.19172299999991,
+   18.630973999999924
+  ],
+  [
+   19.08097399999997,
+   21.498955999999907
+  ],
+  [
+   21.948955999999725,
+   25.30179099999964
+  ],
+  [
+   25.751790999999685,
+   31.40183699999966
+  ],
+  [
+   31.851836999999705,
+   38.8931749999997
+  ],
+  [
+   39.343174999999746,
+   42.836371999999756
+  ]
+ ],
+ "total": 1330,
+ "inicios": [
+  0,
+  114,
+  323,
+  421,
+  568,
+  654,
+  768,
+  951,
+  1176
+ ],
+ "palavras": [
+  [
+   "Passou",
+   2,
+   9
+  ],
+  [
+   "dos",
+   9,
+   12
+  ],
+  [
+   "quarenta?",
+   12,
+   31
+  ],
+  [
+   "Estes",
+   47,
+   55
+  ],
+  [
+   "cinco",
+   55,
+   61
+  ],
+  [
+   "exercícios",
+   61,
+   73
+  ],
+  [
+   "são",
+   73,
+   81
+  ],
+  [
+   "pra",
+   81,
+   89
+  ],
+  [
+   "você!",
+   89,
+   102
+  ],
+  [
+   "Depois",
+   119,
+   126
+  ],
+  [
+   "dos",
+   126,
+   132
+  ],
+  [
+   "trinta,",
+   132,
+   147
+  ],
+  [
+   "quem",
+   160,
+   163
+  ],
+  [
+   "não",
+   163,
+   170
+  ],
+  [
+   "treina",
+   170,
+   186
+  ],
+  [
+   "vai",
+   186,
+   194
+  ],
+  [
+   "perdendo",
+   194,
+   204
+  ],
+  [
+   "músculo",
+   208,
+   215
+  ],
+  [
+   "aos",
+   215,
+   221
+  ],
+  [
+   "poucos.",
+   221,
+   237
+  ],
+  [
+   "Mas",
+   258,
+   266
+  ],
+  [
+   "dá",
+   266,
+   277
+  ],
+  [
+   "pra",
+   277,
+   283
+  ],
+  [
+   "virar",
+   283,
+   292
+  ],
+  [
+   "esse",
+   292,
+   299
+  ],
+  [
+   "jogo!",
+   299,
+   310
+  ],
+  [
+   "Um:",
+   333,
+   334
+  ],
+  [
+   "sentar",
+   349,
+   358
+  ],
+  [
+   "e",
+   358,
+   361
+  ],
+  [
+   "levantar,",
+   361,
+   374
+  ],
+  [
+   "pra",
+   374,
+   378
+  ],
+  [
+   "ter",
+   378,
+   383
+  ],
+  [
+   "pernas",
+   383,
+   389
+  ],
+  [
+   "fortes.",
+   389,
+   410
+  ],
+  [
+   "Dois:",
+   426,
+   441
+  ],
+  [
+   "terra",
+   449,
+   460
+  ],
+  [
+   "com",
+   460,
+   472
+  ],
+  [
+   "mochila,",
+   472,
+   490
+  ],
+  [
+   "pra",
+   490,
+   503
+  ],
+  [
+   "treinar",
+   503,
+   512
+  ],
+  [
+   "o",
+   512,
+   517
+  ],
+  [
+   "jeito",
+   517,
+   521
+  ],
+  [
+   "de",
+   521,
+   527
+  ],
+  [
+   "pegar",
+   527,
+   533
+  ],
+  [
+   "peso",
+   533,
+   544
+  ],
+  [
+   "do",
+   544,
+   548
+  ],
+  [
+   "chão.",
+   548,
+   557
+  ],
+  [
+   "Três:",
+   572,
+   582
+  ],
+  [
+   "remada,",
+   588,
+   602
+  ],
+  [
+   "pra",
+   602,
+   607
+  ],
+  [
+   "fortalecer",
+   607,
+   621
+  ],
+  [
+   "as",
+   621,
+   626
+  ],
+  [
+   "costas.",
+   626,
+   640
+  ],
+  [
+   "Quatro:",
+   658,
+   671
+  ],
+  [
+   "flexão",
+   683,
+   696
+  ],
+  [
+   "no",
+   696,
+   699
+  ],
+  [
+   "sofá,",
+   699,
+   713
+  ],
+  [
+   "pra",
+   713,
+   724
+  ],
+  [
+   "peito",
+   724,
+   734
+  ],
+  [
+   "e",
+   734,
+   738
+  ],
+  [
+   "braços.",
+   738,
+   752
+  ],
+  [
+   "Cinco:",
+   773,
+   790
+  ],
+  [
+   "equilíbrio",
+   807,
+   830
+  ],
+  [
+   "num",
+   830,
+   835
+  ],
+  [
+   "pé",
+   835,
+   841
+  ],
+  [
+   "só,",
+   841,
+   850
+  ],
+  [
+   "pra",
+   850,
+   865
+  ],
+  [
+   "ajudar",
+   865,
+   873
+  ],
+  [
+   "a",
+   873,
+   879
+  ],
+  [
+   "evitar",
+   879,
+   887
+  ],
+  [
+   "quedas",
+   887,
+   910
+  ],
+  [
+   "lá",
+   910,
+   918
+  ],
+  [
+   "na",
+   918,
+   923
+  ],
+  [
+   "frente.",
+   923,
+   936
+  ],
+  [
+   "Duas",
+   956,
+   964
+  ],
+  [
+   "ou",
+   964,
+   967
+  ],
+  [
+   "três",
+   967,
+   975
+  ],
+  [
+   "vezes",
+   975,
+   986
+  ],
+  [
+   "por",
+   986,
+   993
+  ],
+  [
+   "semana",
+   993,
+   1005
+  ],
+  [
+   "já",
+   1005,
+   1014
+  ],
+  [
+   "bastam",
+   1014,
+   1031
+  ],
+  [
+   "pra",
+   1031,
+   1036
+  ],
+  [
+   "começar.",
+   1036,
+   1050
+  ],
+  [
+   "Tem",
+   1064,
+   1069
+  ],
+  [
+   "alguma",
+   1069,
+   1078
+  ],
+  [
+   "doença?",
+   1078,
+   1097
+  ],
+  [
+   "Fale",
+   1114,
+   1122
+  ],
+  [
+   "com",
+   1122,
+   1127
+  ],
+  [
+   "seu",
+   1127,
+   1132
+  ],
+  [
+   "médico",
+   1132,
+   1142
+  ],
+  [
+   "antes.",
+   1142,
+   1159
+  ],
+  [
+   "Mande",
+   1180,
+   1189
+  ],
+  [
+   "pra",
+   1189,
+   1194
+  ],
+  [
+   "quem",
+   1194,
+   1199
+  ],
+  [
+   "já",
+   1199,
+   1205
+  ],
+  [
+   "passou",
+   1205,
+   1216
+  ],
+  [
+   "dos",
+   1216,
+   1220
+  ],
+  [
+   "quarenta",
+   1220,
+   1238
+  ],
+  [
+   "e",
+   1238,
+   1242
+  ],
+  [
+   "siga",
+   1242,
+   1250
+  ],
+  [
+   "a",
+   1250,
+   1253
+  ],
+  [
+   "Treino",
+   1253,
+   1263
+  ],
+  [
+   "na",
+   1263,
+   1267
+  ],
+  [
+   "Sala!",
+   1267,
+   1280
+  ]
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "nome": "tres-testes",
+ "capa": {
+  "selo": "VOCÊ PASSA?",
+  "l1": "3 TESTES",
+  "l2": "EM CASA",
+  "fundo": "coral",
+  "ex": "equilibrio"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Três testes rápidos. Se passar em todos, comente: passei!",
+   "top": "3 TESTES",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Duvido!",
+   "bem": "passei"
+  },
+  {
+   "t": "ex",
+   "n": "Teste um: vinte segundos num pé só, sem pular.",
+   "ex": "equilibrio",
+   "top": "1. UM PÉ SÓ",
+   "crono": true
+  },
+  {
+   "t": "ex",
+   "n": "Teste dois: agache e segure vinte segundos, com o calcanhar no chão.",
+   "ex": "agachaSegura",
+   "top": "2. AGACHE E SEGURE",
+   "crono": true,
+   "nota": "calcanhar no chão",
+   "em": "calcanhar"
+  },
+  {
+   "t": "ex",
+   "n": "Teste três: cinco flexões com o corpo reto. De joelhos, vale meio ponto!",
+   "ex": "flexao",
+   "top": "3. CINCO FLEXÕES",
+   "conta": true,
+   "ciclo": 40
+  },
+  {
+   "t": "nina",
+   "n": "Passou em todos? Parabéns! Passou em um? Ótimo, agora você sabe por onde começar.",
+   "top": "E AÍ, PASSOU?",
+   "gesto": "vibra",
+   "sofa": "susto",
+   "balao": "Zero de três",
+   "bem": "um"
+  },
+  {
+   "t": "ex",
+   "n": "Treine o que faltou por duas semanas e repita.",
+   "ex": "marcha",
+   "top": "REPITA EM 2 SEMANAS",
+   "nota": "treine o que faltou",
+   "em": "treine",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Comente quantos você passou e desafie um amigo. Siga a Treino na Sala!",
+   "top": "COMENTE: PASSEI",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que 3 testes simples já mostram por onde começar? 🎯\n\n1. 20 segundos num pé só (equilíbrio)\n2. 20 segundos agachado, calcanhar no chão (pernas)\n3. 5 flexões com o corpo reto (braços e tronco)\n\nFaltou algum? Treine por 2 semanas e repita. Use um apoio por perto se precisar.\n\nPassou em quantos? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#teste #desafio #treinoemcasa #equilibrio #flexao",
+ "tags": "#teste #desafio #treinoemcasa #equilibrio #flexao",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/45-tres-testes.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.700248999999985
+  ],
+  [
+   5.150248999999803,
+   7.881745999999566
+  ],
+  [
+   8.33174599999984,
+   13.15340100000003
+  ],
+  [
+   13.603400999999849,
+   19.145985999999994
+  ],
+  [
+   19.595986000000266,
+   25.363514000000578
+  ],
+  [
+   25.813514000000396,
+   28.529931000000033
+  ],
+  [
+   28.979931000000306,
+   34.14224400000012
+  ]
+ ],
+ "total": 1069,
+ "inicios": [
+  0,
+  150,
+  245,
+  404,
+  583,
+  770,
+  865
+ ],
+ "palavras": [
+  [
+   "Três",
+   2,
+   13
+  ],
+  [
+   "testes",
+   13,
+   28
+  ],
+  [
+   "rápidos.",
+   28,
+   44
+  ],
+  [
+   "Se",
+   49,
+   52
+  ],
+  [
+   "passar",
+   52,
+   59
+  ],
+  [
+   "em",
+   59,
+   67
+  ],
+  [
+   "todos,",
+   67,
+   78
+  ],
+  [
+   "comente:",
+   88,
+   106
+  ],
+  [
+   "passei!",
+   122,
+   141
+  ],
+  [
+   "Teste",
+   155,
+   162
+  ],
+  [
+   "um:",
+   162,
+   167
+  ],
+  [
+   "vinte",
+   167,
+   176
+  ],
+  [
+   "segundos",
+   176,
+   193
+  ],
+  [
+   "num",
+   193,
+   199
+  ],
+  [
+   "pé",
+   199,
+   206
+  ],
+  [
+   "só,",
+   206,
+   215
+  ],
+  [
+   "sem",
+   215,
+   223
+  ],
+  [
+   "pular.",
+   223,
+   233
+  ],
+  [
+   "Teste",
+   250,
+   257
+  ],
+  [
+   "dois:",
+   257,
+   266
+  ],
+  [
+   "agache",
+   285,
+   304
+  ],
+  [
+   "e",
+   304,
+   311
+  ],
+  [
+   "segure",
+   311,
+   323
+  ],
+  [
+   "vinte",
+   323,
+   336
+  ],
+  [
+   "segundos,",
+   336,
+   354
+  ],
+  [
+   "com",
+   354,
+   363
+  ],
+  [
+   "o",
+   363,
+   368
+  ],
+  [
+   "calcanhar",
+   368,
+   379
+  ],
+  [
+   "no",
+   379,
+   384
+  ],
+  [
+   "chão.",
+   384,
+   394
+  ],
+  [
+   "Teste",
+   408,
+   415
+  ],
+  [
+   "três:",
+   415,
+   427
+  ],
+  [
+   "cinco",
+   445,
+   454
+  ],
+  [
+   "flexões",
+   454,
+   473
+  ],
+  [
+   "com",
+   473,
+   480
+  ],
+  [
+   "o",
+   480,
+   484
+  ],
+  [
+   "corpo",
+   484,
+   491
+  ],
+  [
+   "reto.",
+   491,
+   507
+  ],
+  [
+   "De",
+   518,
+   526
+  ],
+  [
+   "joelhos,",
+   526,
+   541
+  ],
+  [
+   "vale",
+   541,
+   548
+  ],
+  [
+   "meio",
+   548,
+   557
+  ],
+  [
+   "ponto!",
+   557,
+   568
+  ],
+  [
+   "Passou",
+   588,
+   595
+  ],
+  [
+   "em",
+   595,
+   599
+  ],
+  [
+   "todos?",
+   599,
+   607
+  ],
+  [
+   "Parabéns!",
+   628,
+   647
+  ],
+  [
+   "Passou",
+   656,
+   665
+  ],
+  [
+   "em",
+   665,
+   668
+  ],
+  [
+   "um?",
+   668,
+   674
+  ],
+  [
+   "Ótimo,",
+   691,
+   710
+  ],
+  [
+   "agora",
+   718,
+   724
+  ],
+  [
+   "você",
+   724,
+   733
+  ],
+  [
+   "sabe",
+   733,
+   738
+  ],
+  [
+   "por",
+   738,
+   743
+  ],
+  [
+   "onde",
+   743,
+   746
+  ],
+  [
+   "começar.",
+   746,
+   757
+  ],
+  [
+   "Treine",
+   774,
+   778
+  ],
+  [
+   "o",
+   778,
+   782
+  ],
+  [
+   "que",
+   782,
+   787
+  ],
+  [
+   "faltou",
+   787,
+   797
+  ],
+  [
+   "por",
+   797,
+   803
+  ],
+  [
+   "duas",
+   803,
+   813
+  ],
+  [
+   "semanas",
+   813,
+   829
+  ],
+  [
+   "e",
+   829,
+   837
+  ],
+  [
+   "repita.",
+   837,
+   852
+  ],
+  [
+   "Comente",
+   869,
+   880
+  ],
+  [
+   "quantos",
+   880,
+   892
+  ],
+  [
+   "você",
+   892,
+   909
+  ],
+  [
+   "passou",
+   909,
+   925
+  ],
+  [
+   "e",
+   925,
+   936
+  ],
+  [
+   "desafie",
+   936,
+   949
+  ],
+  [
+   "um",
+   949,
+   952
+  ],
+  [
+   "amigo.",
+   952,
+   962
+  ],
+  [
+   "Siga",
+   981,
+   990
+  ],
+  [
+   "a",
+   990,
+   994
+  ],
+  [
+   "Treino",
+   994,
+   1001
+  ],
+  [
+   "na",
+   1001,
+   1006
+  ],
+  [
+   "Sala!",
+   1006,
+   1019
+  ]
+ ]
+}

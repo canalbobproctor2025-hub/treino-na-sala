@@ -1,0 +1,665 @@
+{
+ "nome": "treine-um-braco",
+ "capa": {
+  "selo": "PARECE MENTIRA",
+  "l1": "TREINE SÓ",
+  "l2": "UM BRAÇO",
+  "fundo": "petroleo",
+  "parte": "cerebro",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Se você treinar só um braço, o outro também fica mais forte. Parece mentira!",
+   "ex": "rosca",
+   "top": "SÓ UM BRAÇO?",
+   "nota": "os dois ganham",
+   "em": "outro"
+  },
+  {
+   "t": "numero",
+   "n": "Uma revisão de estudos mediu: o lado que ficou parado ganhou uns oito por cento de força.",
+   "top": "O lado parado ganhou",
+   "num": "+8%",
+   "txt": "de força, em média",
+   "fonte": "Munn e colegas, 2004, revisão de estudos",
+   "em": "oito",
+   "parte": "musculo"
+  },
+  {
+   "t": "parte",
+   "n": "Boa parte da explicação sou eu, o cérebro! Aprendo a mandar no movimento e uso isso dos dois lados.",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "top": "É O CÉREBRO!",
+   "balao": "Fui eu!",
+   "bem": "cerebro"
+  },
+  {
+   "t": "nina",
+   "n": "Isso interessa a quem está com um braço ou uma perna imobilizada, sempre com orientação do fisioterapeuta.",
+   "top": "E NA LESÃO?",
+   "gesto": "cintura",
+   "sofa": "susto",
+   "balao": "Nem assim para?",
+   "bem": "sempre"
+  },
+  {
+   "t": "ex",
+   "n": "E serve pra você: treine um lado de cada vez e descubra qual é o mais fraco.",
+   "ex": "ponteUni",
+   "top": "QUAL É O FRACO?",
+   "nota": "um lado de cada vez",
+   "em": "lado"
+  },
+  {
+   "t": "ex",
+   "n": "Comece sempre pelo lado fraco. Depois, faça o mesmo número no lado forte.",
+   "ex": "afundoTras",
+   "top": "COMECE PELO FRACO",
+   "marca": "certo",
+   "nota": "mesmo número nos dois",
+   "em": "mesmo"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem não vai acreditar e siga a Treino na Sala!",
+   "top": "MANDE PRA ALGUÉM",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que treinar só um braço também fortalece o outro? 🤯\n\nUma revisão de estudos encontrou um ganho médio de uns 8% de força no lado que ficou parado. O nome é educação cruzada, e boa parte vem do cérebro.\n\nComo usar: treine um lado de cada vez, comece pelo mais fraco e faça o mesmo número nos dois.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#curiosidades #cerebro #treinoemcasa #forca #vocesabia",
+ "tags": "#curiosidades #cerebro #treinoemcasa #forca #vocesabia",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/23-treine-um-braco.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.458276999999953
+  ],
+  [
+   4.908276999999998,
+   10.483470000000125
+  ],
+  [
+   10.93347000000017,
+   17.842812000000322
+  ],
+  [
+   18.292812000000367,
+   25.200636000000486
+  ],
+  [
+   25.65063600000053,
+   30.60231400000066
+  ],
+  [
+   31.05231400000048,
+   36.51353900000049
+  ],
+  [
+   36.96353900000054,
+   40.10206500000049
+  ]
+ ],
+ "total": 1248,
+ "inicios": [
+  0,
+  143,
+  324,
+  544,
+  765,
+  927,
+  1104
+ ],
+ "palavras": [
+  [
+   "Se",
+   2,
+   4
+  ],
+  [
+   "você",
+   4,
+   9
+  ],
+  [
+   "treinar",
+   9,
+   19
+  ],
+  [
+   "só",
+   19,
+   26
+  ],
+  [
+   "um",
+   26,
+   31
+  ],
+  [
+   "braço,",
+   31,
+   47
+  ],
+  [
+   "o",
+   53,
+   59
+  ],
+  [
+   "outro",
+   59,
+   64
+  ],
+  [
+   "também",
+   64,
+   71
+  ],
+  [
+   "fica",
+   71,
+   77
+  ],
+  [
+   "mais",
+   77,
+   83
+  ],
+  [
+   "forte.",
+   83,
+   94
+  ],
+  [
+   "Parece",
+   101,
+   110
+  ],
+  [
+   "mentira!",
+   110,
+   130
+  ],
+  [
+   "Uma",
+   147,
+   151
+  ],
+  [
+   "revisão",
+   151,
+   164
+  ],
+  [
+   "de",
+   164,
+   169
+  ],
+  [
+   "estudos",
+   169,
+   182
+  ],
+  [
+   "mediu:",
+   182,
+   219
+  ],
+  [
+   "o",
+   219,
+   224
+  ],
+  [
+   "lado",
+   224,
+   227
+  ],
+  [
+   "que",
+   227,
+   233
+  ],
+  [
+   "ficou",
+   233,
+   239
+  ],
+  [
+   "parado",
+   239,
+   253
+  ],
+  [
+   "ganhou",
+   253,
+   263
+  ],
+  [
+   "uns",
+   263,
+   270
+  ],
+  [
+   "oito",
+   270,
+   277
+  ],
+  [
+   "por",
+   277,
+   283
+  ],
+  [
+   "cento",
+   283,
+   290
+  ],
+  [
+   "de",
+   290,
+   298
+  ],
+  [
+   "força.",
+   298,
+   310
+  ],
+  [
+   "Boa",
+   328,
+   334
+  ],
+  [
+   "parte",
+   334,
+   342
+  ],
+  [
+   "da",
+   342,
+   346
+  ],
+  [
+   "explicação",
+   346,
+   362
+  ],
+  [
+   "sou",
+   362,
+   373
+  ],
+  [
+   "eu,",
+   373,
+   385
+  ],
+  [
+   "o",
+   395,
+   397
+  ],
+  [
+   "cérebro!",
+   397,
+   415
+  ],
+  [
+   "Aprendo",
+   430,
+   448
+  ],
+  [
+   "a",
+   448,
+   450
+  ],
+  [
+   "mandar",
+   450,
+   457
+  ],
+  [
+   "no",
+   457,
+   464
+  ],
+  [
+   "movimento",
+   464,
+   475
+  ],
+  [
+   "e",
+   475,
+   490
+  ],
+  [
+   "uso",
+   490,
+   497
+  ],
+  [
+   "isso",
+   497,
+   505
+  ],
+  [
+   "dos",
+   505,
+   512
+  ],
+  [
+   "dois",
+   512,
+   518
+  ],
+  [
+   "lados.",
+   518,
+   529
+  ],
+  [
+   "Isso",
+   549,
+   553
+  ],
+  [
+   "interessa",
+   553,
+   568
+  ],
+  [
+   "a",
+   568,
+   573
+  ],
+  [
+   "quem",
+   573,
+   581
+  ],
+  [
+   "está",
+   581,
+   593
+  ],
+  [
+   "com",
+   593,
+   599
+  ],
+  [
+   "um",
+   599,
+   603
+  ],
+  [
+   "braço",
+   603,
+   615
+  ],
+  [
+   "ou",
+   615,
+   623
+  ],
+  [
+   "uma",
+   623,
+   629
+  ],
+  [
+   "perna",
+   629,
+   643
+  ],
+  [
+   "imobilizada,",
+   643,
+   662
+  ],
+  [
+   "sempre",
+   679,
+   691
+  ],
+  [
+   "com",
+   691,
+   698
+  ],
+  [
+   "orientação",
+   698,
+   715
+  ],
+  [
+   "do",
+   715,
+   721
+  ],
+  [
+   "fisioterapeuta.",
+   721,
+   753
+  ],
+  [
+   "E",
+   770,
+   772
+  ],
+  [
+   "serve",
+   772,
+   783
+  ],
+  [
+   "pra",
+   783,
+   789
+  ],
+  [
+   "você:",
+   789,
+   800
+  ],
+  [
+   "treine",
+   819,
+   827
+  ],
+  [
+   "um",
+   827,
+   831
+  ],
+  [
+   "lado",
+   831,
+   838
+  ],
+  [
+   "de",
+   838,
+   842
+  ],
+  [
+   "cada",
+   842,
+   848
+  ],
+  [
+   "vez",
+   848,
+   859
+  ],
+  [
+   "e",
+   859,
+   868
+  ],
+  [
+   "descubra",
+   868,
+   881
+  ],
+  [
+   "qual",
+   881,
+   885
+  ],
+  [
+   "é",
+   885,
+   891
+  ],
+  [
+   "o",
+   891,
+   893
+  ],
+  [
+   "mais",
+   893,
+   900
+  ],
+  [
+   "fraco.",
+   900,
+   916
+  ],
+  [
+   "Comece",
+   932,
+   941
+  ],
+  [
+   "sempre",
+   941,
+   951
+  ],
+  [
+   "pelo",
+   951,
+   959
+  ],
+  [
+   "lado",
+   959,
+   967
+  ],
+  [
+   "fraco.",
+   967,
+   984
+  ],
+  [
+   "Depois,",
+   995,
+   1009
+  ],
+  [
+   "faça",
+   1021,
+   1033
+  ],
+  [
+   "o",
+   1033,
+   1037
+  ],
+  [
+   "mesmo",
+   1037,
+   1045
+  ],
+  [
+   "número",
+   1045,
+   1063
+  ],
+  [
+   "no",
+   1063,
+   1066
+  ],
+  [
+   "lado",
+   1066,
+   1075
+  ],
+  [
+   "forte.",
+   1075,
+   1093
+  ],
+  [
+   "Mande",
+   1109,
+   1116
+  ],
+  [
+   "pra",
+   1116,
+   1121
+  ],
+  [
+   "quem",
+   1121,
+   1126
+  ],
+  [
+   "não",
+   1126,
+   1134
+  ],
+  [
+   "vai",
+   1134,
+   1140
+  ],
+  [
+   "acreditar",
+   1140,
+   1156
+  ],
+  [
+   "e",
+   1156,
+   1160
+  ],
+  [
+   "siga",
+   1160,
+   1169
+  ],
+  [
+   "a",
+   1169,
+   1171
+  ],
+  [
+   "Treino",
+   1171,
+   1178
+  ],
+  [
+   "na",
+   1178,
+   1183
+  ],
+  [
+   "Sala!",
+   1183,
+   1195
+  ]
+ ]
+}

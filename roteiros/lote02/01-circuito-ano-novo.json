@@ -1,0 +1,584 @@
+{
+ "nome": "circuito-ano-novo",
+ "capa": {
+  "selo": "ATÉ O ANO-NOVO",
+  "l1": "10 MINUTOS",
+  "l2": "4 EXERCÍCIOS",
+  "fundo": "coral",
+  "ex": "agachamento"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Faltam poucos dias pro Ano-Novo. Dá tempo de começar hoje!",
+   "top": "FALTAM POUCOS DIAS",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Deixa pra janeiro...",
+   "bem": "tempo"
+  },
+  {
+   "t": "ex",
+   "n": "São quatro exercícios, dez minutos e nenhum aparelho.",
+   "ex": "marcha",
+   "top": "4 EXERCÍCIOS",
+   "num": "10 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Primeiro, agachamento. Doze repetições, com o calcanhar no chão.",
+   "ex": "agachamento",
+   "top": "1. AGACHAMENTO",
+   "num": "12 x",
+   "nota": "calcanhar no chão",
+   "em": "calcanhar"
+  },
+  {
+   "t": "ex",
+   "n": "Segundo, flexão com as mãos no sofá. Dez repetições, corpo reto.",
+   "ex": "flexaoSofa",
+   "top": "2. FLEXÃO NO SOFÁ",
+   "num": "10 x",
+   "balao": "De novo eu?",
+   "bem": "sofa"
+  },
+  {
+   "t": "ex",
+   "n": "Terceiro, ponte de glúteo. Quinze repetições, apertando lá em cima.",
+   "ex": "ponte",
+   "top": "3. PONTE DE GLÚTEO",
+   "num": "15 x",
+   "nota": "aperta lá em cima",
+   "em": "apertando"
+  },
+  {
+   "t": "ex",
+   "n": "E quarto, prancha. Vinte segundos, respirando normalmente.",
+   "ex": "prancha",
+   "top": "4. PRANCHA",
+   "crono": true
+  },
+  {
+   "t": "lista",
+   "n": "Descanse um minuto e repita tudo três vezes. Faça dia sim, dia não, até a virada.",
+   "top": "O PLANO",
+   "itens": [
+    "4 exercícios em sequência",
+    "1 minuto de descanso",
+    "Repita 3 vezes",
+    "Dia sim, dia não"
+   ],
+   "ems": [
+    "descanse",
+    "minuto",
+    "repita",
+    "faca"
+   ],
+   "sofa": "susto"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra não perder e siga a Treino na Sala. No Ano-Novo, você já vai estar no ritmo!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "E agora?"
+  }
+ ],
+ "legenda": "Você sabia que dá pra treinar o corpo todo em 10 minutos, sem sair da sala? ⏱️\n\nO circuito:\n1. Agachamento: 12 repetições\n2. Flexão com as mãos no sofá: 10\n3. Ponte de glúteo: 15\n4. Prancha: 20 segundos\nDescanse 1 minuto e repita 3 vezes, dia sim, dia não.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#treinoemcasa #anonovo #circuito #treinorapido #exercicioemcasa",
+ "tags": "#treinoemcasa #anonovo #circuito #treinorapido #exercicioemcasa",
+ "tema": 0,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/01-circuito-ano-novo.mp3",
+ "falas": [
+  [
+   0.0,
+   3.617392
+  ],
+  [
+   4.067392000000001,
+   7.583175
+  ],
+  [
+   8.033175000000002,
+   12.814421999999999
+  ],
+  [
+   13.264421999999996,
+   18.327799999999996
+  ],
+  [
+   18.777799999999996,
+   23.847345999999998
+  ],
+  [
+   24.29734599999999,
+   28.456596999999995
+  ],
+  [
+   28.90659699999999,
+   34.47396699999999
+  ],
+  [
+   34.92396699999999,
+   39.93995299999999
+  ]
+ ],
+ "total": 1243,
+ "inicios": [
+  0,
+  118,
+  236,
+  393,
+  559,
+  724,
+  863,
+  1043
+ ],
+ "palavras": [
+  [
+   "Faltam",
+   0,
+   11
+  ],
+  [
+   "poucos",
+   11,
+   26
+  ],
+  [
+   "dias",
+   26,
+   34
+  ],
+  [
+   "pro",
+   34,
+   40
+  ],
+  [
+   "Ano-Novo.",
+   40,
+   66
+  ],
+  [
+   "Dá",
+   66,
+   71
+  ],
+  [
+   "tempo",
+   71,
+   80
+  ],
+  [
+   "de",
+   80,
+   83
+  ],
+  [
+   "começar",
+   83,
+   92
+  ],
+  [
+   "hoje!",
+   92,
+   105
+  ],
+  [
+   "São",
+   122,
+   128
+  ],
+  [
+   "quatro",
+   128,
+   139
+  ],
+  [
+   "exercícios,",
+   139,
+   161
+  ],
+  [
+   "dez",
+   172,
+   177
+  ],
+  [
+   "minutos",
+   177,
+   190
+  ],
+  [
+   "e",
+   190,
+   203
+  ],
+  [
+   "nenhum",
+   203,
+   211
+  ],
+  [
+   "aparelho.",
+   211,
+   227
+  ],
+  [
+   "Primeiro,",
+   241,
+   256
+  ],
+  [
+   "agachamento.",
+   257,
+   277
+  ],
+  [
+   "Doze",
+   305,
+   314
+  ],
+  [
+   "repetições,",
+   314,
+   336
+  ],
+  [
+   "com",
+   336,
+   349
+  ],
+  [
+   "o",
+   349,
+   354
+  ],
+  [
+   "calcanhar",
+   354,
+   367
+  ],
+  [
+   "no",
+   367,
+   373
+  ],
+  [
+   "chão.",
+   373,
+   382
+  ],
+  [
+   "Segundo,",
+   398,
+   418
+  ],
+  [
+   "flexão",
+   431,
+   445
+  ],
+  [
+   "com",
+   445,
+   449
+  ],
+  [
+   "as",
+   449,
+   454
+  ],
+  [
+   "mãos",
+   454,
+   461
+  ],
+  [
+   "no",
+   461,
+   464
+  ],
+  [
+   "sofá.",
+   464,
+   476
+  ],
+  [
+   "Dez",
+   489,
+   494
+  ],
+  [
+   "repetições,",
+   494,
+   512
+  ],
+  [
+   "corpo",
+   524,
+   531
+  ],
+  [
+   "reto.",
+   531,
+   548
+  ],
+  [
+   "Terceiro,",
+   563,
+   580
+  ],
+  [
+   "ponte",
+   591,
+   598
+  ],
+  [
+   "de",
+   598,
+   603
+  ],
+  [
+   "glúteo.",
+   603,
+   617
+  ],
+  [
+   "Quinze",
+   635,
+   645
+  ],
+  [
+   "repetições,",
+   645,
+   663
+  ],
+  [
+   "apertando",
+   663,
+   689
+  ],
+  [
+   "lá",
+   689,
+   697
+  ],
+  [
+   "em",
+   697,
+   701
+  ],
+  [
+   "cima.",
+   701,
+   713
+  ],
+  [
+   "E",
+   730,
+   732
+  ],
+  [
+   "quarto,",
+   732,
+   746
+  ],
+  [
+   "prancha.",
+   755,
+   767
+  ],
+  [
+   "Vinte",
+   781,
+   787
+  ],
+  [
+   "segundos,",
+   787,
+   799
+  ],
+  [
+   "respirando",
+   799,
+   821
+  ],
+  [
+   "normalmente.",
+   821,
+   844
+  ],
+  [
+   "Descanse",
+   867,
+   880
+  ],
+  [
+   "um",
+   880,
+   886
+  ],
+  [
+   "minuto",
+   886,
+   896
+  ],
+  [
+   "e",
+   896,
+   899
+  ],
+  [
+   "repita",
+   899,
+   908
+  ],
+  [
+   "tudo",
+   908,
+   914
+  ],
+  [
+   "três",
+   914,
+   925
+  ],
+  [
+   "vezes.",
+   925,
+   938
+  ],
+  [
+   "Faça",
+   946,
+   952
+  ],
+  [
+   "dia",
+   952,
+   960
+  ],
+  [
+   "sim,",
+   960,
+   970
+  ],
+  [
+   "dia",
+   980,
+   991
+  ],
+  [
+   "não,",
+   991,
+   1000
+  ],
+  [
+   "até",
+   1010,
+   1016
+  ],
+  [
+   "a",
+   1016,
+   1019
+  ],
+  [
+   "virada.",
+   1019,
+   1032
+  ],
+  [
+   "Salve",
+   1048,
+   1059
+  ],
+  [
+   "pra",
+   1059,
+   1064
+  ],
+  [
+   "não",
+   1064,
+   1067
+  ],
+  [
+   "perder",
+   1067,
+   1076
+  ],
+  [
+   "e",
+   1076,
+   1090
+  ],
+  [
+   "siga",
+   1090,
+   1104
+  ],
+  [
+   "a",
+   1104,
+   1106
+  ],
+  [
+   "Treino",
+   1106,
+   1112
+  ],
+  [
+   "na",
+   1112,
+   1117
+  ],
+  [
+   "Sala.",
+   1117,
+   1127
+  ],
+  [
+   "No",
+   1133,
+   1139
+  ],
+  [
+   "Ano-Novo,",
+   1139,
+   1156
+  ],
+  [
+   "você",
+   1156,
+   1161
+  ],
+  [
+   "já",
+   1161,
+   1168
+  ],
+  [
+   "vai",
+   1168,
+   1172
+  ],
+  [
+   "estar",
+   1172,
+   1179
+  ],
+  [
+   "no",
+   1179,
+   1184
+  ],
+  [
+   "ritmo!",
+   1184,
+   1196
+  ]
+ ]
+}

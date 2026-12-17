@@ -1,0 +1,457 @@
+{
+ "nome": "plano-da-semana",
+ "capa": {
+  "selo": "SALVE ISTO",
+  "l1": "SEU TREINO",
+  "l2": "DA SEMANA",
+  "fundo": "coral",
+  "ex": "afundo"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Não sabe o que treinar em cada dia? Está pronto. É só salvar!",
+   "top": "SEMANA PRONTA",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Sofá todo dia",
+   "bem": "salvar"
+  },
+  {
+   "t": "ex",
+   "n": "Segunda: pernas. Agachamento, afundo e ponte.",
+   "ex": "agachamento",
+   "top": "SEGUNDA: PERNAS",
+   "num": "3 x 10"
+  },
+  {
+   "t": "ex",
+   "n": "Terça: caminhada de vinte minutos.",
+   "ex": "caminhar",
+   "top": "TERÇA: CAMINHADA",
+   "num": "20 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Quarta: flexão, remada com mochila e prancha.",
+   "ex": "flexaoJoelho",
+   "top": "QUARTA: BRAÇO E TRONCO",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Quinta: descanso, ou um alongamento leve.",
+   "ex": "crianca",
+   "top": "QUINTA: DESCANSO",
+   "sofa": "folgado",
+   "balao": "Amo quinta!",
+   "bem": "descanso"
+  },
+  {
+   "t": "ex",
+   "n": "Sexta: corpo todo. Agachamento, flexão e escalador.",
+   "ex": "escalador",
+   "top": "SEXTA: CORPO TODO",
+   "num": "3 VOLTAS"
+  },
+  {
+   "t": "lista",
+   "n": "Sábado, algo divertido: dança, bola, bicicleta. Domingo, descanse sem culpa.",
+   "top": "FIM DE SEMANA",
+   "itens": [
+    "Sábado: dança, bola, bicicleta",
+    "Domingo: descanso sem culpa"
+   ],
+   "ems": [
+    "sabado",
+    "domingo"
+   ],
+   "sofa": "folgado"
+  },
+  {
+   "t": "fim",
+   "n": "Salve agora, comece na segunda e siga a Treino na Sala!",
+   "top": "SALVE AGORA",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "E eu, quando?"
+  }
+ ],
+ "legenda": "Você sabia que uma semana organizada facilita não faltar? 🗓️\n\nSegunda: agachamento, afundo e ponte, 3 x 10\nTerça: caminhada de 20 minutos\nQuarta: flexão, remada com mochila e prancha, 3 x 8\nQuinta: descanso ou alongamento\nSexta: agachamento, flexão e escalador, 3 voltas\nSábado: algo divertido\nDomingo: descanso\n\nAdapte ao seu nível.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#planodetreino #treinoemcasa #semana #rotina #exercicioemcasa",
+ "tags": "#planodetreino #treinoemcasa #semana #rotina #exercicioemcasa",
+ "tema": 4,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/50-plano-da-semana.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.075237999999899
+  ],
+  [
+   4.525237999999717,
+   7.9226300000000265
+  ],
+  [
+   8.3726300000003,
+   10.640135999999984
+  ],
+  [
+   11.090135999999802,
+   14.625055999999859
+  ],
+  [
+   15.075056000000131,
+   17.98623600000019
+  ],
+  [
+   18.436236000000008,
+   22.72523799999999
+  ],
+  [
+   23.175238000000263,
+   29.2362590000007
+  ],
+  [
+   29.68625900000052,
+   33.45981900000061
+  ]
+ ],
+ "total": 1049,
+ "inicios": [
+  0,
+  131,
+  247,
+  328,
+  448,
+  549,
+  691,
+  886
+ ],
+ "palavras": [
+  [
+   "Não",
+   2,
+   5
+  ],
+  [
+   "sabe",
+   5,
+   15
+  ],
+  [
+   "o",
+   15,
+   19
+  ],
+  [
+   "que",
+   19,
+   20
+  ],
+  [
+   "treinar",
+   20,
+   27
+  ],
+  [
+   "em",
+   27,
+   33
+  ],
+  [
+   "cada",
+   33,
+   40
+  ],
+  [
+   "dia?",
+   40,
+   52
+  ],
+  [
+   "Está",
+   65,
+   71
+  ],
+  [
+   "pronto.",
+   71,
+   85
+  ],
+  [
+   "É",
+   95,
+   100
+  ],
+  [
+   "só",
+   100,
+   106
+  ],
+  [
+   "salvar!",
+   106,
+   116
+  ],
+  [
+   "Segunda:",
+   141,
+   149
+  ],
+  [
+   "pernas.",
+   155,
+   167
+  ],
+  [
+   "Agachamento,",
+   180,
+   200
+  ],
+  [
+   "afundo",
+   200,
+   215
+  ],
+  [
+   "e",
+   215,
+   221
+  ],
+  [
+   "ponte.",
+   221,
+   233
+  ],
+  [
+   "Terça:",
+   251,
+   263
+  ],
+  [
+   "caminhada",
+   271,
+   281
+  ],
+  [
+   "de",
+   281,
+   288
+  ],
+  [
+   "vinte",
+   288,
+   298
+  ],
+  [
+   "minutos.",
+   298,
+   310
+  ],
+  [
+   "Quarta:",
+   333,
+   346
+  ],
+  [
+   "flexão,",
+   359,
+   380
+  ],
+  [
+   "remada",
+   388,
+   401
+  ],
+  [
+   "com",
+   401,
+   407
+  ],
+  [
+   "mochila",
+   407,
+   419
+  ],
+  [
+   "e",
+   419,
+   422
+  ],
+  [
+   "prancha.",
+   422,
+   436
+  ],
+  [
+   "Quinta:",
+   453,
+   463
+  ],
+  [
+   "descanso,",
+   476,
+   499
+  ],
+  [
+   "ou",
+   499,
+   510
+  ],
+  [
+   "um",
+   510,
+   513
+  ],
+  [
+   "alongamento",
+   513,
+   527
+  ],
+  [
+   "leve.",
+   527,
+   536
+  ],
+  [
+   "Sexta:",
+   553,
+   568
+  ],
+  [
+   "corpo",
+   580,
+   587
+  ],
+  [
+   "todo.",
+   587,
+   603
+  ],
+  [
+   "Agachamento,",
+   616,
+   634
+  ],
+  [
+   "flexão",
+   643,
+   661
+  ],
+  [
+   "e",
+   661,
+   664
+  ],
+  [
+   "escalador.",
+   664,
+   678
+  ],
+  [
+   "Sábado,",
+   695,
+   712
+  ],
+  [
+   "algo",
+   719,
+   725
+  ],
+  [
+   "divertido:",
+   725,
+   754
+  ],
+  [
+   "dança,",
+   763,
+   778
+  ],
+  [
+   "bola,",
+   782,
+   788
+  ],
+  [
+   "bicicleta.",
+   794,
+   813
+  ],
+  [
+   "Domingo,",
+   824,
+   837
+  ],
+  [
+   "descanse",
+   840,
+   853
+  ],
+  [
+   "sem",
+   853,
+   859
+  ],
+  [
+   "culpa.",
+   859,
+   869
+  ],
+  [
+   "Salve",
+   891,
+   900
+  ],
+  [
+   "agora,",
+   900,
+   910
+  ],
+  [
+   "comece",
+   917,
+   926
+  ],
+  [
+   "na",
+   926,
+   929
+  ],
+  [
+   "segunda",
+   929,
+   943
+  ],
+  [
+   "e",
+   943,
+   951
+  ],
+  [
+   "siga",
+   951,
+   962
+  ],
+  [
+   "a",
+   962,
+   964
+  ],
+  [
+   "Treino",
+   964,
+   972
+  ],
+  [
+   "na",
+   972,
+   976
+  ],
+  [
+   "Sala!",
+   976,
+   988
+  ]
+ ]
+}

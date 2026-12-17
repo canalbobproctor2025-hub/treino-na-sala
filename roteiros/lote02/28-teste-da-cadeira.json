@@ -1,0 +1,632 @@
+{
+ "nome": "teste-da-cadeira",
+ "capa": {
+  "selo": "TESTE DE 30 SEGUNDOS",
+  "l1": "QUANTAS VEZES",
+  "l2": "VOCÊ LEVANTA?",
+  "fundo": "petroleo",
+  "ex": "sentarLevantar"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Quantas vezes você consegue sentar e levantar em trinta segundos?",
+   "ex": "sentarLevantar",
+   "top": "30 SEGUNDOS",
+   "conta": true,
+   "ciclo": 40
+  },
+  {
+   "t": "nina",
+   "n": "Esse teste é usado por profissionais de saúde pra ver como anda a força das pernas.",
+   "top": "TESTE DE VERDADE",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Teste comigo?!",
+   "bem": "teste"
+  },
+  {
+   "t": "ex",
+   "n": "Use uma cadeira firme, encostada na parede. Braços cruzados no peito.",
+   "ex": "sentarLevantar",
+   "top": "CADEIRA FIRME",
+   "nota": "encostada na parede",
+   "em": "encostada"
+  },
+  {
+   "t": "ex",
+   "n": "Levante até ficar bem em pé e sente de novo. Conte só as completas.",
+   "ex": "sentarLevantar",
+   "top": "SÓ AS COMPLETAS",
+   "conta": true,
+   "ciclo": 40
+  },
+  {
+   "t": "ex",
+   "n": "O número foi baixo? Faça três séries de oito, três vezes por semana.",
+   "ex": "agachamento",
+   "top": "FOI BAIXO?",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Anote hoje e repita daqui a trinta dias. A disputa é com você mesmo!",
+   "ex": "sentarLevantar",
+   "top": "REPITA EM 30 DIAS",
+   "nota": "anote o número",
+   "em": "anote",
+   "marca": "certo"
+  },
+  {
+   "t": "nina",
+   "n": "Se tiver tontura ou risco de queda, só faça com alguém do lado.",
+   "top": "TONTURA? CUIDADO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Comente o seu número e siga a Treino na Sala!",
+   "top": "COMENTE SEU NÚMERO",
+   "em": "comente",
+   "bem": "siga",
+   "balao": "Prefiro sentado"
+  }
+ ],
+ "legenda": "Você sabia que sentar e levantar por 30 segundos é um teste de força das pernas? 🪑\n\nComo fazer: cadeira firme encostada na parede, braços cruzados, e conte só as vezes completas.\n\nFoi baixo? Treine 3 x 8, 3 vezes por semana, e repita o teste em 30 dias.\n\nTem tontura ou risco de queda? Faça com alguém do lado.\n\nQual foi o seu número? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#teste #pernas #treinoemcasa #saude #desafio",
+ "tags": "#teste #pernas #treinoemcasa #saude #desafio",
+ "tema": 2,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/28-teste-da-cadeira.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.4598869999999806
+  ],
+  [
+   3.909887000000026,
+   8.460159000000203
+  ],
+  [
+   8.910159000000249,
+   13.548617000000377
+  ],
+  [
+   13.998617000000422,
+   18.581270000000586
+  ],
+  [
+   19.03127000000063,
+   24.075556000000688
+  ],
+  [
+   24.525556000000506,
+   29.79587300000071
+  ],
+  [
+   30.245873000000756,
+   34.01351500000078
+  ],
+  [
+   34.463515000000825,
+   36.89741500000082
+  ]
+ ],
+ "total": 1152,
+ "inicios": [
+  0,
+  113,
+  263,
+  415,
+  566,
+  731,
+  903,
+  1029
+ ],
+ "palavras": [
+  [
+   "Quantas",
+   2,
+   9
+  ],
+  [
+   "vezes",
+   9,
+   16
+  ],
+  [
+   "você",
+   16,
+   24
+  ],
+  [
+   "consegue",
+   24,
+   35
+  ],
+  [
+   "sentar",
+   35,
+   46
+  ],
+  [
+   "e",
+   46,
+   49
+  ],
+  [
+   "levantar",
+   49,
+   61
+  ],
+  [
+   "em",
+   61,
+   65
+  ],
+  [
+   "trinta",
+   65,
+   77
+  ],
+  [
+   "segundos?",
+   77,
+   94
+  ],
+  [
+   "Esse",
+   117,
+   122
+  ],
+  [
+   "teste",
+   122,
+   129
+  ],
+  [
+   "é",
+   129,
+   135
+  ],
+  [
+   "usado",
+   135,
+   143
+  ],
+  [
+   "por",
+   143,
+   149
+  ],
+  [
+   "profissionais",
+   149,
+   167
+  ],
+  [
+   "de",
+   167,
+   172
+  ],
+  [
+   "saúde",
+   172,
+   185
+  ],
+  [
+   "pra",
+   185,
+   194
+  ],
+  [
+   "ver",
+   194,
+   200
+  ],
+  [
+   "como",
+   200,
+   207
+  ],
+  [
+   "anda",
+   207,
+   214
+  ],
+  [
+   "a",
+   214,
+   218
+  ],
+  [
+   "força",
+   218,
+   229
+  ],
+  [
+   "das",
+   229,
+   235
+  ],
+  [
+   "pernas.",
+   235,
+   249
+  ],
+  [
+   "Use",
+   267,
+   271
+  ],
+  [
+   "uma",
+   271,
+   277
+  ],
+  [
+   "cadeira",
+   277,
+   289
+  ],
+  [
+   "firme,",
+   289,
+   306
+  ],
+  [
+   "encostada",
+   313,
+   328
+  ],
+  [
+   "na",
+   328,
+   333
+  ],
+  [
+   "parede.",
+   333,
+   349
+  ],
+  [
+   "Braços",
+   356,
+   368
+  ],
+  [
+   "cruzados",
+   368,
+   385
+  ],
+  [
+   "no",
+   385,
+   391
+  ],
+  [
+   "peito.",
+   391,
+   404
+  ],
+  [
+   "Levante",
+   420,
+   429
+  ],
+  [
+   "até",
+   429,
+   434
+  ],
+  [
+   "ficar",
+   434,
+   444
+  ],
+  [
+   "bem",
+   444,
+   458
+  ],
+  [
+   "em",
+   458,
+   463
+  ],
+  [
+   "pé",
+   463,
+   470
+  ],
+  [
+   "e",
+   470,
+   481
+  ],
+  [
+   "sente",
+   481,
+   490
+  ],
+  [
+   "de",
+   490,
+   495
+  ],
+  [
+   "novo.",
+   495,
+   503
+  ],
+  [
+   "Conte",
+   516,
+   524
+  ],
+  [
+   "só",
+   524,
+   532
+  ],
+  [
+   "as",
+   532,
+   535
+  ],
+  [
+   "completas.",
+   535,
+   554
+  ],
+  [
+   "O",
+   571,
+   573
+  ],
+  [
+   "número",
+   573,
+   578
+  ],
+  [
+   "foi",
+   578,
+   585
+  ],
+  [
+   "baixo?",
+   585,
+   599
+  ],
+  [
+   "Faça",
+   612,
+   621
+  ],
+  [
+   "três",
+   621,
+   635
+  ],
+  [
+   "séries",
+   635,
+   648
+  ],
+  [
+   "de",
+   648,
+   654
+  ],
+  [
+   "oito,",
+   654,
+   671
+  ],
+  [
+   "três",
+   671,
+   688
+  ],
+  [
+   "vezes",
+   688,
+   697
+  ],
+  [
+   "por",
+   697,
+   704
+  ],
+  [
+   "semana.",
+   704,
+   718
+  ],
+  [
+   "Anote",
+   736,
+   747
+  ],
+  [
+   "hoje",
+   747,
+   759
+  ],
+  [
+   "e",
+   759,
+   766
+  ],
+  [
+   "repita",
+   766,
+   776
+  ],
+  [
+   "daqui",
+   776,
+   783
+  ],
+  [
+   "a",
+   783,
+   787
+  ],
+  [
+   "trinta",
+   787,
+   795
+  ],
+  [
+   "dias.",
+   795,
+   808
+  ],
+  [
+   "A",
+   808,
+   825
+  ],
+  [
+   "disputa",
+   825,
+   847
+  ],
+  [
+   "é",
+   847,
+   852
+  ],
+  [
+   "com",
+   852,
+   862
+  ],
+  [
+   "você",
+   862,
+   875
+  ],
+  [
+   "mesmo!",
+   875,
+   889
+  ],
+  [
+   "Se",
+   907,
+   911
+  ],
+  [
+   "tiver",
+   911,
+   919
+  ],
+  [
+   "tontura",
+   919,
+   937
+  ],
+  [
+   "ou",
+   937,
+   940
+  ],
+  [
+   "risco",
+   940,
+   952
+  ],
+  [
+   "de",
+   952,
+   955
+  ],
+  [
+   "queda,",
+   955,
+   965
+  ],
+  [
+   "só",
+   974,
+   977
+  ],
+  [
+   "faça",
+   977,
+   992
+  ],
+  [
+   "com",
+   992,
+   997
+  ],
+  [
+   "alguém",
+   997,
+   1004
+  ],
+  [
+   "do",
+   1004,
+   1008
+  ],
+  [
+   "lado.",
+   1008,
+   1018
+  ],
+  [
+   "Comente",
+   1034,
+   1045
+  ],
+  [
+   "o",
+   1045,
+   1049
+  ],
+  [
+   "seu",
+   1049,
+   1052
+  ],
+  [
+   "número",
+   1052,
+   1063
+  ],
+  [
+   "e",
+   1063,
+   1069
+  ],
+  [
+   "siga",
+   1069,
+   1077
+  ],
+  [
+   "a",
+   1077,
+   1079
+  ],
+  [
+   "Treino",
+   1079,
+   1087
+  ],
+  [
+   "na",
+   1087,
+   1091
+  ],
+  [
+   "Sala!",
+   1091,
+   1103
+  ]
+ ]
+}

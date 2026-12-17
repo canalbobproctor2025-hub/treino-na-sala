@@ -1,0 +1,642 @@
+{
+ "nome": "pare-so-abdominal",
+ "capa": {
+  "selo": "PARE COM ISSO!",
+  "l1": "SÓ ABDOMINAL",
+  "l2": "NÃO SECA",
+  "fundo": "coral",
+  "ex": "abdominal"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Pare de fazer cem abdominais por dia pra secar a barriga!",
+   "ex": "abdominal",
+   "top": "100 POR DIA?",
+   "marca": "erro",
+   "nota": "não é assim",
+   "em": "secar",
+   "ciclo": 26
+  },
+  {
+   "t": "numero",
+   "n": "Num estudo, um grupo fez sete exercícios de abdômen, cinco dias por semana, por seis semanas.",
+   "top": "7 exercícios de abdômen por",
+   "num": "6 SEMANAS",
+   "txt": "5 dias por semana",
+   "fonte": "Vispute e colegas, 2011 (24 pessoas)",
+   "em": "seis",
+   "ex": "abdominal"
+  },
+  {
+   "t": "numero",
+   "n": "O abdômen ficou mais resistente. Mas a gordura da barriga não mudou!",
+   "top": "Gordura da barriga",
+   "num": "NÃO MUDOU",
+   "txt": "mas o abdômen ficou mais resistente",
+   "fonte": "Vispute e colegas, 2011",
+   "em": "mas",
+   "parte": "barriga",
+   "humor": "triste"
+  },
+  {
+   "t": "parte",
+   "n": "É que o corpo não queima gordura só do lugar que você mexe. Infelizmente, eu não mando nisso!",
+   "parte": "barriga",
+   "humor": "triste",
+   "top": "NÃO DÁ PRA ESCOLHER",
+   "balao": "Não sou eu!",
+   "bem": "infelizmente"
+  },
+  {
+   "t": "nina",
+   "n": "Então abdominal é inútil? Claro que não! Ele deixa o tronco forte pra tudo o que você faz.",
+   "top": "É INÚTIL? NÃO!",
+   "gesto": "forte",
+   "sofa": "folgado",
+   "balao": "Era minha desculpa",
+   "bem": "claro"
+  },
+  {
+   "t": "lista",
+   "n": "O melhor é juntar tudo: treino do corpo todo, caminhada, comida de verdade e sono.",
+   "top": "JUNTE TUDO",
+   "itens": [
+    "Treino do corpo todo",
+    "Caminhada",
+    "Comida de verdade",
+    "Sono"
+   ],
+   "ems": [
+    "treino",
+    "caminhada",
+    "comida",
+    "sono"
+   ]
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem faz mil abdominais e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que fazer só abdominal não seca a barriga? 🤯\n\nNum estudo com 24 pessoas, 6 semanas de exercícios de abdômen deixaram o músculo mais resistente, mas a gordura da região não mudou. O corpo não escolhe queimar só onde você mexe.\n\nO que ajuda: treino do corpo todo, caminhada, comida de verdade e sono. E o abdominal continua valendo pra fortalecer o tronco.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#abdominal #barriga #mitoouverdade #treinoemcasa #saude",
+ "tags": "#abdominal #barriga #mitoouverdade #treinoemcasa #saude",
+ "tema": 2,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/08-pare-so-abdominal.mp3",
+ "falas": [
+  [
+   0.07999999999998408,
+   3.089318999999989
+  ],
+  [
+   3.5393189999999777,
+   9.654851999999948
+  ],
+  [
+   10.10485199999988,
+   14.732788999999912
+  ],
+  [
+   15.1827889999999,
+   20.350702999999896
+  ],
+  [
+   20.800702999999828,
+   26.455101999999783
+  ],
+  [
+   26.905101999999772,
+   32.71755099999973
+  ],
+  [
+   33.16755099999966,
+   36.56968199999966
+  ]
+ ],
+ "total": 1142,
+ "inicios": [
+  0,
+  102,
+  299,
+  451,
+  620,
+  803,
+  991
+ ],
+ "palavras": [
+  [
+   "Pare",
+   2,
+   7
+  ],
+  [
+   "de",
+   7,
+   10
+  ],
+  [
+   "fazer",
+   10,
+   16
+  ],
+  [
+   "cem",
+   16,
+   25
+  ],
+  [
+   "abdominais",
+   25,
+   41
+  ],
+  [
+   "por",
+   41,
+   46
+  ],
+  [
+   "dia",
+   46,
+   52
+  ],
+  [
+   "pra",
+   52,
+   57
+  ],
+  [
+   "secar",
+   57,
+   66
+  ],
+  [
+   "a",
+   66,
+   70
+  ],
+  [
+   "barriga!",
+   70,
+   90
+  ],
+  [
+   "Num",
+   106,
+   110
+  ],
+  [
+   "estudo,",
+   110,
+   125
+  ],
+  [
+   "um",
+   132,
+   137
+  ],
+  [
+   "grupo",
+   137,
+   143
+  ],
+  [
+   "fez",
+   143,
+   151
+  ],
+  [
+   "sete",
+   151,
+   163
+  ],
+  [
+   "exercícios",
+   163,
+   179
+  ],
+  [
+   "de",
+   179,
+   183
+  ],
+  [
+   "abdômen,",
+   183,
+   199
+  ],
+  [
+   "cinco",
+   199,
+   217
+  ],
+  [
+   "dias",
+   217,
+   226
+  ],
+  [
+   "por",
+   226,
+   232
+  ],
+  [
+   "semana,",
+   232,
+   247
+  ],
+  [
+   "por",
+   253,
+   257
+  ],
+  [
+   "seis",
+   257,
+   266
+  ],
+  [
+   "semanas.",
+   266,
+   283
+  ],
+  [
+   "O",
+   303,
+   305
+  ],
+  [
+   "abdômen",
+   305,
+   325
+  ],
+  [
+   "ficou",
+   325,
+   335
+  ],
+  [
+   "mais",
+   335,
+   345
+  ],
+  [
+   "resistente.",
+   345,
+   367
+  ],
+  [
+   "Mas",
+   380,
+   385
+  ],
+  [
+   "a",
+   385,
+   390
+  ],
+  [
+   "gordura",
+   390,
+   405
+  ],
+  [
+   "da",
+   405,
+   410
+  ],
+  [
+   "barriga",
+   410,
+   423
+  ],
+  [
+   "não",
+   423,
+   428
+  ],
+  [
+   "mudou!",
+   428,
+   439
+  ],
+  [
+   "É",
+   455,
+   458
+  ],
+  [
+   "que",
+   458,
+   461
+  ],
+  [
+   "o",
+   461,
+   464
+  ],
+  [
+   "corpo",
+   464,
+   470
+  ],
+  [
+   "não",
+   470,
+   476
+  ],
+  [
+   "queima",
+   476,
+   487
+  ],
+  [
+   "gordura",
+   487,
+   499
+  ],
+  [
+   "só",
+   499,
+   505
+  ],
+  [
+   "do",
+   505,
+   509
+  ],
+  [
+   "lugar",
+   509,
+   515
+  ],
+  [
+   "que",
+   515,
+   519
+  ],
+  [
+   "você",
+   519,
+   525
+  ],
+  [
+   "mexe.",
+   525,
+   541
+  ],
+  [
+   "Infelizmente,",
+   559,
+   573
+  ],
+  [
+   "eu",
+   575,
+   578
+  ],
+  [
+   "não",
+   578,
+   581
+  ],
+  [
+   "mando",
+   581,
+   590
+  ],
+  [
+   "nisso!",
+   590,
+   606
+  ],
+  [
+   "Então",
+   624,
+   629
+  ],
+  [
+   "abdominal",
+   629,
+   648
+  ],
+  [
+   "é",
+   648,
+   652
+  ],
+  [
+   "inútil?",
+   652,
+   668
+  ],
+  [
+   "Claro",
+   680,
+   687
+  ],
+  [
+   "que",
+   687,
+   694
+  ],
+  [
+   "não!",
+   694,
+   700
+  ],
+  [
+   "Ele",
+   712,
+   716
+  ],
+  [
+   "deixa",
+   716,
+   723
+  ],
+  [
+   "o",
+   723,
+   727
+  ],
+  [
+   "tronco",
+   727,
+   734
+  ],
+  [
+   "forte",
+   734,
+   748
+  ],
+  [
+   "pra",
+   748,
+   754
+  ],
+  [
+   "tudo",
+   754,
+   759
+  ],
+  [
+   "o",
+   759,
+   763
+  ],
+  [
+   "que",
+   763,
+   766
+  ],
+  [
+   "você",
+   766,
+   775
+  ],
+  [
+   "faz.",
+   775,
+   787
+  ],
+  [
+   "O",
+   807,
+   809
+  ],
+  [
+   "melhor",
+   809,
+   814
+  ],
+  [
+   "é",
+   814,
+   818
+  ],
+  [
+   "juntar",
+   818,
+   827
+  ],
+  [
+   "tudo:",
+   827,
+   842
+  ],
+  [
+   "treino",
+   860,
+   869
+  ],
+  [
+   "do",
+   869,
+   873
+  ],
+  [
+   "corpo",
+   873,
+   883
+  ],
+  [
+   "todo,",
+   883,
+   899
+  ],
+  [
+   "caminhada,",
+   907,
+   925
+  ],
+  [
+   "comida",
+   931,
+   940
+  ],
+  [
+   "de",
+   940,
+   946
+  ],
+  [
+   "verdade",
+   946,
+   956
+  ],
+  [
+   "e",
+   956,
+   965
+  ],
+  [
+   "sono.",
+   965,
+   977
+  ],
+  [
+   "Mande",
+   995,
+   999
+  ],
+  [
+   "pra",
+   999,
+   1004
+  ],
+  [
+   "quem",
+   1004,
+   1010
+  ],
+  [
+   "faz",
+   1010,
+   1018
+  ],
+  [
+   "mil",
+   1018,
+   1029
+  ],
+  [
+   "abdominais",
+   1029,
+   1052
+  ],
+  [
+   "e",
+   1052,
+   1055
+  ],
+  [
+   "siga",
+   1055,
+   1065
+  ],
+  [
+   "a",
+   1065,
+   1067
+  ],
+  [
+   "Treino",
+   1067,
+   1075
+  ],
+  [
+   "na",
+   1075,
+   1079
+  ],
+  [
+   "Sala!",
+   1079,
+   1091
+  ]
+ ]
+}

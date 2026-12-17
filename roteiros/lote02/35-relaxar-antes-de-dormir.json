@@ -1,0 +1,597 @@
+{
+ "nome": "relaxar-antes-de-dormir",
+ "capa": {
+  "selo": "ANTES DE DORMIR",
+  "l1": "3 MINUTOS",
+  "l2": "PRA RELAXAR",
+  "fundo": "azul",
+  "ex": "crianca"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "O dia foi longo? Três minutos antes de dormir e o corpo desacelera.",
+   "top": "DIA LONGO?",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Dorme aqui",
+   "bem": "dormir",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Primeiro, a postura da criança. Sente nos calcanhares, estique os braços e respire fundo.",
+   "ex": "crianca",
+   "top": "1. POSTURA DA CRIANÇA",
+   "num": "1 MINUTO",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Depois, alongue o quadril: um joelho no chão e o corpo um pouco à frente.",
+   "ex": "flexorQuadril",
+   "top": "2. QUADRIL",
+   "num": "30 s CADA",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Por fim, deite e solte o ar bem devagar, mais devagar do que você puxou.",
+   "ex": "deitada",
+   "top": "3. SOLTE O AR",
+   "nota": "bem devagar",
+   "em": "devagar",
+   "noite": true
+  },
+  {
+   "t": "parte",
+   "n": "Puxe contando até quatro. Solte contando até seis. Eu adoro esse ritmo!",
+   "parte": "pulmao",
+   "humor": "feliz",
+   "top": "4 PRA DENTRO",
+   "nota": "6 pra fora",
+   "em": "solte",
+   "noite": true
+  },
+  {
+   "t": "parte",
+   "n": "E nada de celular na cama! Eu ainda acho que é dia.",
+   "parte": "cerebro",
+   "humor": "bravo",
+   "humor2": "sono",
+   "em2": "dia",
+   "top": "SEM CELULAR",
+   "noite": true
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra fazer hoje à noite e siga a Treino na Sala. Bons sonhos!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Zzz...",
+   "noite": true
+  }
+ ],
+ "legenda": "Você sabia que soltar o ar mais devagar ajuda o corpo a desacelerar? 🌙\n\nRotina de 3 minutos:\nPostura da criança: 1 minuto\nAlongar o quadril: 30 segundos de cada lado\nDeitado: puxe o ar em 4 tempos e solte em 6, por 1 minuto\n\nSe alguma posição doer, pule. E deixe o celular longe da cama.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#dormirbem #relaxar #alongamento #treinoemcasa #respiracao",
+ "tags": "#dormirbem #relaxar #alongamento #treinoemcasa #respiracao",
+ "tema": 4,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/35-relaxar-antes-de-dormir.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.679116000000022
+  ],
+  [
+   5.129116000000067,
+   11.689886999999999
+  ],
+  [
+   12.139887000000044,
+   17.304830999999922
+  ],
+  [
+   17.754830999999967,
+   23.12222399999996
+  ],
+  [
+   23.572224000000006,
+   29.8929720000001
+  ],
+  [
+   30.342971999999918,
+   33.503787999999986
+  ],
+  [
+   33.95378800000003,
+   38.387302999999974
+  ]
+ ],
+ "total": 1197,
+ "inicios": [
+  0,
+  149,
+  360,
+  528,
+  703,
+  906,
+  1014
+ ],
+ "palavras": [
+  [
+   "O",
+   2,
+   5
+  ],
+  [
+   "dia",
+   5,
+   8
+  ],
+  [
+   "foi",
+   8,
+   13
+  ],
+  [
+   "longo?",
+   13,
+   23
+  ],
+  [
+   "Três",
+   44,
+   54
+  ],
+  [
+   "minutos",
+   54,
+   64
+  ],
+  [
+   "antes",
+   64,
+   74
+  ],
+  [
+   "de",
+   74,
+   79
+  ],
+  [
+   "dormir",
+   79,
+   88
+  ],
+  [
+   "e",
+   88,
+   99
+  ],
+  [
+   "o",
+   99,
+   103
+  ],
+  [
+   "corpo",
+   103,
+   109
+  ],
+  [
+   "desacelera.",
+   109,
+   137
+  ],
+  [
+   "Primeiro,",
+   154,
+   172
+  ],
+  [
+   "a",
+   180,
+   181
+  ],
+  [
+   "postura",
+   181,
+   194
+  ],
+  [
+   "da",
+   194,
+   197
+  ],
+  [
+   "criança.",
+   197,
+   214
+  ],
+  [
+   "Sente",
+   231,
+   244
+  ],
+  [
+   "nos",
+   244,
+   252
+  ],
+  [
+   "calcanhares,",
+   252,
+   276
+  ],
+  [
+   "estique",
+   286,
+   298
+  ],
+  [
+   "os",
+   298,
+   302
+  ],
+  [
+   "braços",
+   302,
+   314
+  ],
+  [
+   "e",
+   314,
+   321
+  ],
+  [
+   "respire",
+   321,
+   333
+  ],
+  [
+   "fundo.",
+   333,
+   345
+  ],
+  [
+   "Depois,",
+   364,
+   376
+  ],
+  [
+   "alongue",
+   386,
+   399
+  ],
+  [
+   "o",
+   399,
+   401
+  ],
+  [
+   "quadril:",
+   401,
+   413
+  ],
+  [
+   "um",
+   433,
+   438
+  ],
+  [
+   "joelho",
+   438,
+   450
+  ],
+  [
+   "no",
+   450,
+   454
+  ],
+  [
+   "chão",
+   454,
+   467
+  ],
+  [
+   "e",
+   467,
+   475
+  ],
+  [
+   "o",
+   475,
+   479
+  ],
+  [
+   "corpo",
+   479,
+   485
+  ],
+  [
+   "um",
+   485,
+   492
+  ],
+  [
+   "pouco",
+   492,
+   498
+  ],
+  [
+   "à",
+   498,
+   503
+  ],
+  [
+   "frente.",
+   503,
+   511
+  ],
+  [
+   "Por",
+   533,
+   536
+  ],
+  [
+   "fim,",
+   536,
+   548
+  ],
+  [
+   "deite",
+   548,
+   565
+  ],
+  [
+   "e",
+   565,
+   576
+  ],
+  [
+   "solte",
+   576,
+   592
+  ],
+  [
+   "o",
+   592,
+   597
+  ],
+  [
+   "ar",
+   597,
+   601
+  ],
+  [
+   "bem",
+   601,
+   612
+  ],
+  [
+   "devagar,",
+   612,
+   626
+  ],
+  [
+   "mais",
+   639,
+   649
+  ],
+  [
+   "devagar",
+   649,
+   662
+  ],
+  [
+   "do",
+   662,
+   668
+  ],
+  [
+   "que",
+   668,
+   671
+  ],
+  [
+   "você",
+   671,
+   679
+  ],
+  [
+   "puxou.",
+   679,
+   692
+  ],
+  [
+   "Puxe",
+   707,
+   715
+  ],
+  [
+   "contando",
+   715,
+   728
+  ],
+  [
+   "até",
+   728,
+   735
+  ],
+  [
+   "quatro.",
+   735,
+   748
+  ],
+  [
+   "Solte",
+   774,
+   791
+  ],
+  [
+   "contando",
+   791,
+   809
+  ],
+  [
+   "até",
+   809,
+   815
+  ],
+  [
+   "seis.",
+   815,
+   829
+  ],
+  [
+   "Eu",
+   851,
+   856
+  ],
+  [
+   "adoro",
+   856,
+   872
+  ],
+  [
+   "esse",
+   872,
+   877
+  ],
+  [
+   "ritmo!",
+   877,
+   896
+  ],
+  [
+   "E",
+   911,
+   913
+  ],
+  [
+   "nada",
+   913,
+   923
+  ],
+  [
+   "de",
+   923,
+   929
+  ],
+  [
+   "celular",
+   929,
+   938
+  ],
+  [
+   "na",
+   938,
+   945
+  ],
+  [
+   "cama!",
+   945,
+   956
+  ],
+  [
+   "Eu",
+   964,
+   970
+  ],
+  [
+   "ainda",
+   970,
+   977
+  ],
+  [
+   "acho",
+   977,
+   986
+  ],
+  [
+   "que",
+   986,
+   990
+  ],
+  [
+   "é",
+   990,
+   992
+  ],
+  [
+   "dia.",
+   992,
+   1000
+  ],
+  [
+   "Salve",
+   1019,
+   1028
+  ],
+  [
+   "pra",
+   1028,
+   1033
+  ],
+  [
+   "fazer",
+   1033,
+   1042
+  ],
+  [
+   "hoje",
+   1042,
+   1051
+  ],
+  [
+   "à",
+   1051,
+   1055
+  ],
+  [
+   "noite",
+   1055,
+   1063
+  ],
+  [
+   "e",
+   1063,
+   1072
+  ],
+  [
+   "siga",
+   1072,
+   1084
+  ],
+  [
+   "a",
+   1084,
+   1087
+  ],
+  [
+   "Treino",
+   1087,
+   1093
+  ],
+  [
+   "na",
+   1093,
+   1098
+  ],
+  [
+   "Sala.",
+   1098,
+   1109
+  ],
+  [
+   "Bons",
+   1123,
+   1129
+  ],
+  [
+   "sonhos!",
+   1129,
+   1143
+  ]
+ ]
+}

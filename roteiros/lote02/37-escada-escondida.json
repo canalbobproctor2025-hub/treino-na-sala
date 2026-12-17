@@ -1,0 +1,658 @@
+{
+ "nome": "escada-escondida",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "A ACADEMIA",
+  "l2": "ESCONDIDA",
+  "fundo": "petroleo",
+  "ex": "joelhoAlto"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Tem uma academia escondida no seu prédio. E ela é de graça!",
+   "top": "ACADEMIA DE GRAÇA",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Onde? Onde?",
+   "bem": "graca"
+  },
+  {
+   "t": "ex",
+   "n": "É a escada! Num estudo, pessoas paradas subiam escada rápido, em três momentos do dia.",
+   "ex": "joelhoAlto",
+   "top": "É A ESCADA!",
+   "nota": "3 vezes no dia",
+   "em": "tres"
+  },
+  {
+   "t": "numero",
+   "n": "Faziam isso três dias por semana, durante seis semanas. E o fôlego melhorou!",
+   "top": "Em 6 semanas, o fôlego",
+   "num": "MELHOROU",
+   "txt": "um ganho pequeno, mas real",
+   "fonte": "Jenkins e colegas, 2019",
+   "em": "folego",
+   "parte": "pulmao"
+  },
+  {
+   "t": "parte",
+   "n": "Foi um ganho modesto. Mas com menos de um minuto por vez? Eu topo!",
+   "parte": "pulmao",
+   "humor": "feliz",
+   "top": "SEU FÔLEGO",
+   "balao": "Eu topo!",
+   "bem": "topo"
+  },
+  {
+   "t": "ex",
+   "n": "Comece subindo um andar, no seu ritmo, segurando o corrimão.",
+   "ex": "joelhoAlto",
+   "top": "COMECE COM 1 ANDAR",
+   "nota": "use o corrimão",
+   "em": "segurando",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Mora em casa térrea? Faça trinta segundos de joelho alto, três vezes no dia.",
+   "ex": "joelhoAlto",
+   "top": "SEM ESCADA?",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "parte",
+   "n": "Problema no coração, no joelho ou falta de ar? Fale com um médico antes.",
+   "parte": "coracao",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "fale",
+   "top": "ANTES DE COMEÇAR"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem só usa o elevador e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga",
+   "balao": "Elevador é vida"
+  }
+ ],
+ "legenda": "Você sabia que subir escada em doses curtas já melhora o fôlego? 🪜\n\nNum estudo de 2019, pessoas sedentárias subiram escada rápido, 3 vezes no dia, 3 dias por semana. Em 6 semanas, o condicionamento melhorou um pouco.\n\nComo começar: 1 andar no seu ritmo, com a mão no corrimão. Sem escada? 30 segundos de joelho alto.\n\nProblema no coração ou falta de ar? Fale com um médico antes.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#escada #condicionamento #treinoemcasa #vocesabia #saude",
+ "tags": "#escada #condicionamento #treinoemcasa #vocesabia #saude",
+ "tema": 1,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/37-escada-escondida.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.8125169999998434
+  ],
+  [
+   4.262516999999889,
+   10.14995399999998
+  ],
+  [
+   10.599954000000025,
+   15.760226000000102
+  ],
+  [
+   16.210226000000148,
+   20.969704999999976
+  ],
+  [
+   21.41970500000002,
+   24.988299000000097
+  ],
+  [
+   25.438298999999915,
+   30.780249999999796
+  ],
+  [
+   31.23024999999984,
+   36.67646300000001
+  ],
+  [
+   37.12646300000006,
+   40.265714000000116
+  ]
+ ],
+ "total": 1253,
+ "inicios": [
+  0,
+  123,
+  313,
+  482,
+  638,
+  759,
+  932,
+  1109
+ ],
+ "palavras": [
+  [
+   "Tem",
+   2,
+   5
+  ],
+  [
+   "uma",
+   5,
+   11
+  ],
+  [
+   "academia",
+   11,
+   22
+  ],
+  [
+   "escondida",
+   22,
+   41
+  ],
+  [
+   "no",
+   41,
+   45
+  ],
+  [
+   "seu",
+   45,
+   49
+  ],
+  [
+   "prédio.",
+   49,
+   65
+  ],
+  [
+   "E",
+   73,
+   79
+  ],
+  [
+   "ela",
+   79,
+   83
+  ],
+  [
+   "é",
+   83,
+   87
+  ],
+  [
+   "de",
+   87,
+   89
+  ],
+  [
+   "graça!",
+   89,
+   110
+  ],
+  [
+   "É",
+   128,
+   132
+  ],
+  [
+   "a",
+   132,
+   136
+  ],
+  [
+   "escada!",
+   136,
+   153
+  ],
+  [
+   "Num",
+   175,
+   181
+  ],
+  [
+   "estudo,",
+   181,
+   194
+  ],
+  [
+   "pessoas",
+   196,
+   202
+  ],
+  [
+   "paradas",
+   202,
+   217
+  ],
+  [
+   "subiam",
+   217,
+   230
+  ],
+  [
+   "escada",
+   233,
+   241
+  ],
+  [
+   "rápido,",
+   241,
+   255
+  ],
+  [
+   "em",
+   260,
+   266
+  ],
+  [
+   "três",
+   266,
+   274
+  ],
+  [
+   "momentos",
+   274,
+   286
+  ],
+  [
+   "do",
+   286,
+   292
+  ],
+  [
+   "dia.",
+   292,
+   302
+  ],
+  [
+   "Faziam",
+   318,
+   327
+  ],
+  [
+   "isso",
+   327,
+   334
+  ],
+  [
+   "três",
+   334,
+   343
+  ],
+  [
+   "dias",
+   343,
+   351
+  ],
+  [
+   "por",
+   351,
+   357
+  ],
+  [
+   "semana,",
+   357,
+   370
+  ],
+  [
+   "durante",
+   374,
+   383
+  ],
+  [
+   "seis",
+   383,
+   398
+  ],
+  [
+   "semanas.",
+   398,
+   415
+  ],
+  [
+   "E",
+   430,
+   436
+  ],
+  [
+   "o",
+   436,
+   439
+  ],
+  [
+   "fôlego",
+   439,
+   450
+  ],
+  [
+   "melhorou!",
+   450,
+   472
+  ],
+  [
+   "Foi",
+   486,
+   490
+  ],
+  [
+   "um",
+   490,
+   493
+  ],
+  [
+   "ganho",
+   493,
+   500
+  ],
+  [
+   "modesto.",
+   500,
+   517
+  ],
+  [
+   "Mas",
+   533,
+   539
+  ],
+  [
+   "com",
+   539,
+   545
+  ],
+  [
+   "menos",
+   545,
+   553
+  ],
+  [
+   "de",
+   553,
+   560
+  ],
+  [
+   "um",
+   560,
+   564
+  ],
+  [
+   "minuto",
+   564,
+   575
+  ],
+  [
+   "por",
+   575,
+   580
+  ],
+  [
+   "vez?",
+   580,
+   589
+  ],
+  [
+   "Eu",
+   603,
+   609
+  ],
+  [
+   "topo!",
+   609,
+   630
+  ],
+  [
+   "Comece",
+   643,
+   652
+  ],
+  [
+   "subindo",
+   652,
+   668
+  ],
+  [
+   "um",
+   668,
+   673
+  ],
+  [
+   "andar,",
+   673,
+   682
+  ],
+  [
+   "no",
+   682,
+   696
+  ],
+  [
+   "seu",
+   696,
+   701
+  ],
+  [
+   "ritmo,",
+   701,
+   718
+  ],
+  [
+   "segurando",
+   721,
+   732
+  ],
+  [
+   "o",
+   732,
+   736
+  ],
+  [
+   "corrimão.",
+   736,
+   748
+  ],
+  [
+   "Mora",
+   763,
+   767
+  ],
+  [
+   "em",
+   767,
+   772
+  ],
+  [
+   "casa",
+   772,
+   776
+  ],
+  [
+   "térrea?",
+   776,
+   810
+  ],
+  [
+   "Faça",
+   810,
+   820
+  ],
+  [
+   "trinta",
+   820,
+   838
+  ],
+  [
+   "segundos",
+   838,
+   849
+  ],
+  [
+   "de",
+   849,
+   857
+  ],
+  [
+   "joelho",
+   857,
+   867
+  ],
+  [
+   "alto,",
+   867,
+   877
+  ],
+  [
+   "três",
+   877,
+   890
+  ],
+  [
+   "vezes",
+   890,
+   904
+  ],
+  [
+   "no",
+   904,
+   911
+  ],
+  [
+   "dia.",
+   911,
+   920
+  ],
+  [
+   "Problema",
+   937,
+   949
+  ],
+  [
+   "no",
+   949,
+   952
+  ],
+  [
+   "coração,",
+   952,
+   968
+  ],
+  [
+   "no",
+   982,
+   985
+  ],
+  [
+   "joelho",
+   985,
+   1003
+  ],
+  [
+   "ou",
+   1003,
+   1010
+  ],
+  [
+   "falta",
+   1010,
+   1017
+  ],
+  [
+   "de",
+   1017,
+   1025
+  ],
+  [
+   "ar?",
+   1025,
+   1031
+  ],
+  [
+   "Fale",
+   1048,
+   1057
+  ],
+  [
+   "com",
+   1057,
+   1063
+  ],
+  [
+   "um",
+   1063,
+   1067
+  ],
+  [
+   "médico",
+   1067,
+   1077
+  ],
+  [
+   "antes.",
+   1077,
+   1093
+  ],
+  [
+   "Mande",
+   1114,
+   1122
+  ],
+  [
+   "pra",
+   1122,
+   1127
+  ],
+  [
+   "quem",
+   1127,
+   1133
+  ],
+  [
+   "só",
+   1133,
+   1139
+  ],
+  [
+   "usa",
+   1139,
+   1145
+  ],
+  [
+   "o",
+   1145,
+   1147
+  ],
+  [
+   "elevador",
+   1147,
+   1162
+  ],
+  [
+   "e",
+   1162,
+   1167
+  ],
+  [
+   "siga",
+   1167,
+   1177
+  ],
+  [
+   "a",
+   1177,
+   1178
+  ],
+  [
+   "Treino",
+   1178,
+   1185
+  ],
+  [
+   "na",
+   1185,
+   1189
+  ],
+  [
+   "Sala!",
+   1189,
+   1202
+  ]
+ ]
+}

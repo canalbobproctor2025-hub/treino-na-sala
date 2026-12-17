@@ -1,0 +1,584 @@
+{
+ "nome": "musculo-dorme",
+ "capa": {
+  "selo": "O MÚSCULO FALA",
+  "l1": "EU CRESÇO",
+  "l2": "DORMINDO",
+  "fundo": "coral",
+  "parte": "musculo",
+  "humor": "sono"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Shhh! Fale baixo. Eu estou crescendo!",
+   "parte": "musculo",
+   "humor": "sono",
+   "top": "SILÊNCIO!",
+   "balao": "Zzz...",
+   "bem": "crescendo",
+   "noite": true
+  },
+  {
+   "t": "parte",
+   "n": "É isso mesmo. O treino é só o recado. A obra acontece no descanso.",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "A OBRA É NO DESCANSO",
+   "noite": true
+  },
+  {
+   "t": "numero",
+   "n": "Num estudo, pessoas de dieta dormiram cinco horas e meia ou oito horas e meia por noite.",
+   "top": "Duas semanas de dieta",
+   "num": "5h30 x 8h30",
+   "txt": "na cama por noite",
+   "fonte": "Nedeltcheva e colegas, 2010 (10 pessoas)",
+   "em": "cinco",
+   "parte": "cerebro",
+   "humor": "sono"
+  },
+  {
+   "t": "numero",
+   "n": "Dormindo pouco, elas perderam mais massa magra e menos gordura.",
+   "top": "Dormindo pouco, perderam",
+   "num": "MAIS MASSA MAGRA",
+   "txt": "e menos gordura",
+   "fonte": "Nedeltcheva e colegas, 2010",
+   "em": "mais",
+   "parte": "musculo",
+   "humor": "triste"
+  },
+  {
+   "t": "nina",
+   "n": "Então, dormir também faz parte do treino. A recomendação pra adultos é de pelo menos sete horas.",
+   "top": "PELO MENOS 7 HORAS",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Finalmente!",
+   "bem": "dormir"
+  },
+  {
+   "t": "lista",
+   "n": "Deixe o quarto escuro, largue o celular mais cedo e durma sempre no mesmo horário.",
+   "top": "DURMA MELHOR",
+   "itens": [
+    "Quarto escuro",
+    "Celular longe",
+    "Mesmo horário"
+   ],
+   "ems": [
+    "deixe",
+    "largue",
+    "durma"
+   ],
+   "sofa": "folgado"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem dorme tarde e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga",
+   "balao": "Essa eu apoio!",
+   "sofa": "folgado"
+  }
+ ],
+ "legenda": "Você sabia que o músculo se recupera e cresce no descanso? 😴\n\nNum estudo pequeno, com 10 pessoas de dieta, dormir menos fez perder mais massa magra e menos gordura.\n\nComo ajudar: pelo menos 7 horas por noite, quarto escuro, celular longe e horário regular.\n\nQue horas você dormiu ontem? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#sono #musculo #descanso #treinoemcasa #vocesabia",
+ "tags": "#sono #musculo #descanso #treinoemcasa #vocesabia",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/42-musculo-dorme.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   2.7766659999999774
+  ],
+  [
+   3.226666000000023,
+   8.220929999999953
+  ],
+  [
+   8.670929999999771,
+   15.181768999999804
+  ],
+  [
+   15.631769000000077,
+   19.67977400000018
+  ],
+  [
+   20.129773999999998,
+   25.867846999999983
+  ],
+  [
+   26.317847000000256,
+   31.322881000000507
+  ],
+  [
+   31.772881000000325,
+   34.884128000000146
+  ]
+ ],
+ "total": 1092,
+ "inicios": [
+  0,
+  92,
+  256,
+  464,
+  599,
+  785,
+  949
+ ],
+ "palavras": [
+  [
+   "Shhh!",
+   2,
+   17
+  ],
+  [
+   "Fale",
+   19,
+   29
+  ],
+  [
+   "baixo.",
+   29,
+   43
+  ],
+  [
+   "Eu",
+   51,
+   53
+  ],
+  [
+   "estou",
+   53,
+   59
+  ],
+  [
+   "crescendo!",
+   59,
+   79
+  ],
+  [
+   "É",
+   97,
+   100
+  ],
+  [
+   "isso",
+   100,
+   105
+  ],
+  [
+   "mesmo.",
+   105,
+   116
+  ],
+  [
+   "O",
+   130,
+   134
+  ],
+  [
+   "treino",
+   134,
+   141
+  ],
+  [
+   "é",
+   141,
+   144
+  ],
+  [
+   "só",
+   144,
+   152
+  ],
+  [
+   "o",
+   152,
+   155
+  ],
+  [
+   "recado.",
+   155,
+   172
+  ],
+  [
+   "A",
+   187,
+   192
+  ],
+  [
+   "obra",
+   192,
+   200
+  ],
+  [
+   "acontece",
+   200,
+   216
+  ],
+  [
+   "no",
+   216,
+   226
+  ],
+  [
+   "descanso.",
+   226,
+   245
+  ],
+  [
+   "Num",
+   260,
+   264
+  ],
+  [
+   "estudo,",
+   264,
+   280
+  ],
+  [
+   "pessoas",
+   288,
+   300
+  ],
+  [
+   "de",
+   300,
+   306
+  ],
+  [
+   "dieta",
+   306,
+   318
+  ],
+  [
+   "dormiram",
+   318,
+   334
+  ],
+  [
+   "cinco",
+   334,
+   353
+  ],
+  [
+   "horas",
+   353,
+   365
+  ],
+  [
+   "e",
+   365,
+   371
+  ],
+  [
+   "meia",
+   371,
+   382
+  ],
+  [
+   "ou",
+   393,
+   401
+  ],
+  [
+   "oito",
+   401,
+   412
+  ],
+  [
+   "horas",
+   412,
+   421
+  ],
+  [
+   "e",
+   421,
+   428
+  ],
+  [
+   "meia",
+   428,
+   436
+  ],
+  [
+   "por",
+   436,
+   441
+  ],
+  [
+   "noite.",
+   441,
+   451
+  ],
+  [
+   "Dormindo",
+   469,
+   478
+  ],
+  [
+   "pouco,",
+   478,
+   492
+  ],
+  [
+   "elas",
+   502,
+   508
+  ],
+  [
+   "perderam",
+   508,
+   521
+  ],
+  [
+   "mais",
+   521,
+   532
+  ],
+  [
+   "massa",
+   532,
+   541
+  ],
+  [
+   "magra",
+   541,
+   557
+  ],
+  [
+   "e",
+   557,
+   565
+  ],
+  [
+   "menos",
+   565,
+   572
+  ],
+  [
+   "gordura.",
+   572,
+   587
+  ],
+  [
+   "Então,",
+   604,
+   610
+  ],
+  [
+   "dormir",
+   610,
+   623
+  ],
+  [
+   "também",
+   623,
+   634
+  ],
+  [
+   "faz",
+   634,
+   646
+  ],
+  [
+   "parte",
+   646,
+   654
+  ],
+  [
+   "do",
+   654,
+   659
+  ],
+  [
+   "treino.",
+   659,
+   671
+  ],
+  [
+   "A",
+   683,
+   686
+  ],
+  [
+   "recomendação",
+   686,
+   703
+  ],
+  [
+   "pra",
+   703,
+   709
+  ],
+  [
+   "adultos",
+   709,
+   722
+  ],
+  [
+   "é",
+   722,
+   726
+  ],
+  [
+   "de",
+   726,
+   728
+  ],
+  [
+   "pelo",
+   728,
+   733
+  ],
+  [
+   "menos",
+   733,
+   741
+  ],
+  [
+   "sete",
+   741,
+   755
+  ],
+  [
+   "horas.",
+   755,
+   769
+  ],
+  [
+   "Deixe",
+   790,
+   797
+  ],
+  [
+   "o",
+   797,
+   801
+  ],
+  [
+   "quarto",
+   801,
+   807
+  ],
+  [
+   "escuro,",
+   807,
+   824
+  ],
+  [
+   "largue",
+   835,
+   845
+  ],
+  [
+   "o",
+   845,
+   846
+  ],
+  [
+   "celular",
+   846,
+   857
+  ],
+  [
+   "mais",
+   857,
+   866
+  ],
+  [
+   "cedo",
+   866,
+   880
+  ],
+  [
+   "e",
+   880,
+   887
+  ],
+  [
+   "durma",
+   887,
+   896
+  ],
+  [
+   "sempre",
+   896,
+   907
+  ],
+  [
+   "no",
+   907,
+   913
+  ],
+  [
+   "mesmo",
+   913,
+   920
+  ],
+  [
+   "horário.",
+   920,
+   938
+  ],
+  [
+   "Mande",
+   953,
+   959
+  ],
+  [
+   "pra",
+   959,
+   964
+  ],
+  [
+   "quem",
+   964,
+   970
+  ],
+  [
+   "dorme",
+   970,
+   980
+  ],
+  [
+   "tarde",
+   980,
+   992
+  ],
+  [
+   "e",
+   992,
+   1004
+  ],
+  [
+   "siga",
+   1004,
+   1018
+  ],
+  [
+   "a",
+   1018,
+   1020
+  ],
+  [
+   "Treino",
+   1020,
+   1026
+  ],
+  [
+   "na",
+   1026,
+   1030
+  ],
+  [
+   "Sala!",
+   1030,
+   1040
+  ]
+ ]
+}

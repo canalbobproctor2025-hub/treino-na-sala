@@ -1,0 +1,642 @@
+{
+ "nome": "teste-equilibrio",
+ "capa": {
+  "selo": "TESTE DE 10 SEGUNDOS",
+  "l1": "VOCÊ PASSA?",
+  "l2": "UM PÉ SÓ",
+  "fundo": "azul",
+  "ex": "equilibrio"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Fique num pé só por dez segundos. Parece fácil? Então tente agora!",
+   "ex": "equilibrio",
+   "top": "10 SEGUNDOS",
+   "crono": true
+  },
+  {
+   "t": "numero",
+   "n": "Um estudo fez esse teste com mil e setecentas pessoas, de cinquenta e um a setenta e cinco anos.",
+   "top": "Testaram",
+   "num": "1.700",
+   "txt": "pessoas de 51 a 75 anos",
+   "fonte": "Araújo e colegas, British Journal of Sports Medicine, 2022",
+   "em": "mil",
+   "ex": "caminhar"
+  },
+  {
+   "t": "ex",
+   "n": "Quem não conseguia teve, em média, mais risco de morrer nos anos seguintes.",
+   "ex": "equilibrio",
+   "top": "MAIS RISCO",
+   "nota": "nos anos seguintes",
+   "em": "anos",
+   "humor": "susto"
+  },
+  {
+   "t": "nina",
+   "n": "Não é uma sentença! O teste não causa nada. Ele só mostra que o corpo está pedindo treino.",
+   "top": "NÃO É SENTENÇA",
+   "gesto": "cintura",
+   "sofa": "susto",
+   "balao": "Que susto!",
+   "bem": "sentenca"
+  },
+  {
+   "t": "ex",
+   "n": "Treine assim: trinta segundos em cada perna, perto de uma parede, pra se segurar se precisar.",
+   "ex": "equilibrio",
+   "top": "30 s CADA PERNA",
+   "nota": "perto da parede",
+   "em": "parede"
+  },
+  {
+   "t": "ex",
+   "n": "E fortaleça a panturrilha: suba na ponta dos pés quinze vezes.",
+   "ex": "panturrilha",
+   "top": "PONTA DO PÉ",
+   "num": "15 x"
+  },
+  {
+   "t": "fim",
+   "n": "Faça o teste com a sua família e comente quem passou. Siga a Treino na Sala!",
+   "top": "QUEM PASSOU?",
+   "em": "comente",
+   "bem": "siga",
+   "balao": "Eu tenho 4 pés"
+  }
+ ],
+ "legenda": "Você sabia que ficar 10 segundos num pé só é um teste usado em pesquisa? 🦩\n\nEm 1.702 pessoas de 51 a 75 anos, quem não conseguia teve mais risco de morrer nos anos seguintes, mesmo considerando idade e doenças. É uma ligação, não uma sentença.\n\nComo treinar: 30 segundos em cada perna, perto da parede, e 15 subidas na ponta do pé.\n\nQuem passou aí na sua casa? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#equilibrio #teste #saude #treinoemcasa #longevidade",
+ "tags": "#equilibrio #teste #saude #treinoemcasa #longevidade",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/09-teste-equilibrio.mp3",
+ "falas": [
+  [
+   0.07999999999998408,
+   3.960974999999962
+  ],
+  [
+   4.410974999999951,
+   11.065623999999957
+  ],
+  [
+   11.515623999999889,
+   15.74342399999989
+  ],
+  [
+   16.19342399999988,
+   22.4737649999999
+  ],
+  [
+   22.923764999999833,
+   29.374921999999856
+  ],
+  [
+   29.824921999999845,
+   33.86782499999981
+  ],
+  [
+   34.31782499999974,
+   39.33265499999976
+  ]
+ ],
+ "total": 1225,
+ "inicios": [
+  0,
+  128,
+  341,
+  481,
+  683,
+  890,
+  1025
+ ],
+ "palavras": [
+  [
+   "Fique",
+   2,
+   4
+  ],
+  [
+   "num",
+   4,
+   10
+  ],
+  [
+   "pé",
+   10,
+   16
+  ],
+  [
+   "só",
+   16,
+   21
+  ],
+  [
+   "por",
+   21,
+   27
+  ],
+  [
+   "dez",
+   27,
+   32
+  ],
+  [
+   "segundos.",
+   32,
+   46
+  ],
+  [
+   "Parece",
+   49,
+   57
+  ],
+  [
+   "fácil?",
+   57,
+   76
+  ],
+  [
+   "Então",
+   86,
+   94
+  ],
+  [
+   "tente",
+   94,
+   102
+  ],
+  [
+   "agora!",
+   102,
+   113
+  ],
+  [
+   "Um",
+   132,
+   135
+  ],
+  [
+   "estudo",
+   135,
+   145
+  ],
+  [
+   "fez",
+   145,
+   154
+  ],
+  [
+   "esse",
+   154,
+   160
+  ],
+  [
+   "teste",
+   160,
+   171
+  ],
+  [
+   "com",
+   171,
+   181
+  ],
+  [
+   "mil",
+   181,
+   189
+  ],
+  [
+   "e",
+   189,
+   198
+  ],
+  [
+   "setecentas",
+   198,
+   206
+  ],
+  [
+   "pessoas,",
+   206,
+   232
+  ],
+  [
+   "de",
+   232,
+   248
+  ],
+  [
+   "cinquenta",
+   248,
+   263
+  ],
+  [
+   "e",
+   263,
+   280
+  ],
+  [
+   "um",
+   280,
+   287
+  ],
+  [
+   "a",
+   287,
+   291
+  ],
+  [
+   "setenta",
+   291,
+   295
+  ],
+  [
+   "e",
+   295,
+   299
+  ],
+  [
+   "cinco",
+   299,
+   304
+  ],
+  [
+   "anos.",
+   304,
+   326
+  ],
+  [
+   "Quem",
+   345,
+   349
+  ],
+  [
+   "não",
+   349,
+   353
+  ],
+  [
+   "conseguia",
+   353,
+   373
+  ],
+  [
+   "teve,",
+   373,
+   385
+  ],
+  [
+   "em",
+   385,
+   395
+  ],
+  [
+   "média,",
+   395,
+   409
+  ],
+  [
+   "mais",
+   409,
+   417
+  ],
+  [
+   "risco",
+   417,
+   428
+  ],
+  [
+   "de",
+   428,
+   431
+  ],
+  [
+   "morrer",
+   431,
+   440
+  ],
+  [
+   "nos",
+   440,
+   446
+  ],
+  [
+   "anos",
+   446,
+   451
+  ],
+  [
+   "seguintes.",
+   451,
+   472
+  ],
+  [
+   "Não",
+   486,
+   488
+  ],
+  [
+   "é",
+   488,
+   493
+  ],
+  [
+   "uma",
+   493,
+   497
+  ],
+  [
+   "sentença!",
+   497,
+   517
+  ],
+  [
+   "O",
+   537,
+   542
+  ],
+  [
+   "teste",
+   542,
+   547
+  ],
+  [
+   "não",
+   547,
+   554
+  ],
+  [
+   "causa",
+   554,
+   560
+  ],
+  [
+   "nada.",
+   560,
+   577
+  ],
+  [
+   "Ele",
+   599,
+   605
+  ],
+  [
+   "só",
+   605,
+   613
+  ],
+  [
+   "mostra",
+   613,
+   627
+  ],
+  [
+   "que",
+   627,
+   635
+  ],
+  [
+   "o",
+   635,
+   637
+  ],
+  [
+   "corpo",
+   637,
+   644
+  ],
+  [
+   "está",
+   644,
+   650
+  ],
+  [
+   "pedindo",
+   650,
+   659
+  ],
+  [
+   "treino.",
+   659,
+   672
+  ],
+  [
+   "Treine",
+   688,
+   697
+  ],
+  [
+   "assim:",
+   697,
+   709
+  ],
+  [
+   "trinta",
+   709,
+   740
+  ],
+  [
+   "segundos",
+   740,
+   755
+  ],
+  [
+   "em",
+   755,
+   764
+  ],
+  [
+   "cada",
+   764,
+   770
+  ],
+  [
+   "perna,",
+   770,
+   788
+  ],
+  [
+   "perto",
+   797,
+   806
+  ],
+  [
+   "de",
+   806,
+   811
+  ],
+  [
+   "uma",
+   811,
+   815
+  ],
+  [
+   "parede,",
+   815,
+   829
+  ],
+  [
+   "pra",
+   829,
+   836
+  ],
+  [
+   "se",
+   836,
+   842
+  ],
+  [
+   "segurar",
+   842,
+   859
+  ],
+  [
+   "se",
+   859,
+   865
+  ],
+  [
+   "precisar.",
+   865,
+   881
+  ],
+  [
+   "E",
+   895,
+   896
+  ],
+  [
+   "fortaleça",
+   896,
+   911
+  ],
+  [
+   "a",
+   911,
+   914
+  ],
+  [
+   "panturrilha:",
+   914,
+   952
+  ],
+  [
+   "suba",
+   952,
+   960
+  ],
+  [
+   "na",
+   960,
+   961
+  ],
+  [
+   "ponta",
+   961,
+   970
+  ],
+  [
+   "dos",
+   970,
+   973
+  ],
+  [
+   "pés",
+   973,
+   983
+  ],
+  [
+   "quinze",
+   983,
+   991
+  ],
+  [
+   "vezes.",
+   991,
+   1009
+  ],
+  [
+   "Faça",
+   1030,
+   1037
+  ],
+  [
+   "o",
+   1037,
+   1040
+  ],
+  [
+   "teste",
+   1040,
+   1046
+  ],
+  [
+   "com",
+   1046,
+   1054
+  ],
+  [
+   "a",
+   1054,
+   1058
+  ],
+  [
+   "sua",
+   1058,
+   1061
+  ],
+  [
+   "família",
+   1061,
+   1076
+  ],
+  [
+   "e",
+   1076,
+   1084
+  ],
+  [
+   "comente",
+   1084,
+   1099
+  ],
+  [
+   "quem",
+   1099,
+   1108
+  ],
+  [
+   "passou.",
+   1108,
+   1123
+  ],
+  [
+   "Siga",
+   1138,
+   1145
+  ],
+  [
+   "a",
+   1145,
+   1147
+  ],
+  [
+   "Treino",
+   1147,
+   1157
+  ],
+  [
+   "na",
+   1157,
+   1162
+  ],
+  [
+   "Sala!",
+   1162,
+   1174
+  ]
+ ]
+}

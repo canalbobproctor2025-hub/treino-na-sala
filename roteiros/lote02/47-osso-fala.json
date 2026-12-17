@@ -1,0 +1,679 @@
+{
+ "nome": "osso-fala",
+ "capa": {
+  "selo": "O OSSO FALA",
+  "l1": "EU TAMBÉM",
+  "l2": "FICO FORTE",
+  "fundo": "petroleo",
+  "parte": "osso",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Todo mundo fala de músculo. E eu? Sou o seu osso, e também quero treinar!",
+   "parte": "osso",
+   "humor": "triste",
+   "humor2": "bravo",
+   "em2": "tambem",
+   "top": "E O OSSO?",
+   "balao": "Eu existo!",
+   "bem": "sou"
+  },
+  {
+   "t": "parte",
+   "n": "Eu não sou uma pedra. Eu me renovo a vida inteira e respondo ao esforço.",
+   "parte": "osso",
+   "humor": "feliz",
+   "top": "EU SOU VIVO",
+   "sofa": "folgado",
+   "balao": "Eu sou espuma",
+   "bem": "pedra"
+  },
+  {
+   "t": "numero",
+   "n": "Um estudo acompanhou cento e uma mulheres depois da menopausa, com ossos mais fracos, por oito meses.",
+   "top": "Participaram",
+   "num": "101 MULHERES",
+   "txt": "depois da menopausa, por 8 meses",
+   "fonte": "Watson e colegas (LIFTMOR), 2018",
+   "em": "cento",
+   "ex": "dobradica"
+  },
+  {
+   "t": "numero",
+   "n": "O treino de força, supervisionado, duas vezes por semana, melhorou a densidade dos ossos.",
+   "top": "A densidade dos ossos",
+   "num": "MELHOROU",
+   "txt": "com treino de força supervisionado",
+   "fonte": "Watson e colegas (LIFTMOR), 2018",
+   "em": "melhorou",
+   "parte": "osso"
+  },
+  {
+   "t": "ex",
+   "n": "Em casa, comece com o básico: sentar e levantar, dez vezes.",
+   "ex": "sentarLevantar",
+   "top": "COMECE COM O BÁSICO",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "E ponta do pé, quinze vezes, com apoio. Aumente a carga aos poucos.",
+   "ex": "panturrilha",
+   "top": "PONTA DO PÉ",
+   "num": "15 x"
+  },
+  {
+   "t": "parte",
+   "n": "Já tem osteoporose ou já quebrou um osso à toa? Treine com orientação profissional.",
+   "parte": "osso",
+   "humor": "triste",
+   "top": "TEM OSTEOPOROSE?"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra sua mãe e siga a Treino na Sala!",
+   "top": "MANDE PRA SUA MÃE",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que o osso também responde ao treino? 🦴\n\nNum estudo com 101 mulheres depois da menopausa, 8 meses de treino de força pesado e supervisionado melhoraram a densidade dos ossos.\n\nComo começar em casa: sentar e levantar, 10 vezes, e ponta do pé, 15 vezes, com apoio. É o primeiro passo, não o mesmo treino do estudo.\n\nTem osteoporose ou fratura? Treine com orientação profissional.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#ossos #menopausa #osteoporose #treinoemcasa #saude",
+ "tags": "#ossos #menopausa #osteoporose #treinoemcasa #saude",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/47-osso-fala.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.550316999999723
+  ],
+  [
+   6.000316999999541,
+   10.791427999999541
+  ],
+  [
+   11.241427999999814,
+   18.263014999999996
+  ],
+  [
+   18.713014999999814,
+   24.251246999999694
+  ],
+  [
+   24.701246999999967,
+   28.715147999999772
+  ],
+  [
+   29.16514799999959,
+   34.49573799999962
+  ],
+  [
+   34.94573799999989,
+   39.56231399999979
+  ],
+  [
+   40.012313999999606,
+   42.54759799999965
+  ]
+ ],
+ "total": 1321,
+ "inicios": [
+  0,
+  176,
+  333,
+  557,
+  737,
+  870,
+  1044,
+  1196
+ ],
+ "palavras": [
+  [
+   "Todo",
+   2,
+   5
+  ],
+  [
+   "mundo",
+   5,
+   11
+  ],
+  [
+   "fala",
+   11,
+   18
+  ],
+  [
+   "de",
+   18,
+   24
+  ],
+  [
+   "músculo.",
+   24,
+   39
+  ],
+  [
+   "E",
+   55,
+   58
+  ],
+  [
+   "eu?",
+   58,
+   67
+  ],
+  [
+   "Sou",
+   67,
+   91
+  ],
+  [
+   "o",
+   91,
+   98
+  ],
+  [
+   "seu",
+   98,
+   107
+  ],
+  [
+   "osso,",
+   107,
+   126
+  ],
+  [
+   "e",
+   126,
+   133
+  ],
+  [
+   "também",
+   133,
+   143
+  ],
+  [
+   "quero",
+   143,
+   149
+  ],
+  [
+   "treinar!",
+   149,
+   162
+  ],
+  [
+   "Eu",
+   180,
+   182
+  ],
+  [
+   "não",
+   182,
+   186
+  ],
+  [
+   "sou",
+   186,
+   192
+  ],
+  [
+   "uma",
+   192,
+   197
+  ],
+  [
+   "pedra.",
+   197,
+   212
+  ],
+  [
+   "Eu",
+   224,
+   230
+  ],
+  [
+   "me",
+   230,
+   233
+  ],
+  [
+   "renovo",
+   233,
+   248
+  ],
+  [
+   "a",
+   248,
+   251
+  ],
+  [
+   "vida",
+   251,
+   257
+  ],
+  [
+   "inteira",
+   257,
+   275
+  ],
+  [
+   "e",
+   275,
+   280
+  ],
+  [
+   "respondo",
+   280,
+   295
+  ],
+  [
+   "ao",
+   295,
+   299
+  ],
+  [
+   "esforço.",
+   299,
+   316
+  ],
+  [
+   "Um",
+   337,
+   340
+  ],
+  [
+   "estudo",
+   340,
+   348
+  ],
+  [
+   "acompanhou",
+   348,
+   367
+  ],
+  [
+   "cento",
+   367,
+   390
+  ],
+  [
+   "e",
+   390,
+   393
+  ],
+  [
+   "uma",
+   393,
+   398
+  ],
+  [
+   "mulheres",
+   398,
+   410
+  ],
+  [
+   "depois",
+   410,
+   426
+  ],
+  [
+   "da",
+   426,
+   433
+  ],
+  [
+   "menopausa,",
+   433,
+   455
+  ],
+  [
+   "com",
+   456,
+   463
+  ],
+  [
+   "ossos",
+   463,
+   475
+  ],
+  [
+   "mais",
+   475,
+   480
+  ],
+  [
+   "fracos,",
+   480,
+   500
+  ],
+  [
+   "por",
+   509,
+   515
+  ],
+  [
+   "oito",
+   515,
+   527
+  ],
+  [
+   "meses.",
+   527,
+   536
+  ],
+  [
+   "O",
+   561,
+   563
+  ],
+  [
+   "treino",
+   563,
+   571
+  ],
+  [
+   "de",
+   571,
+   575
+  ],
+  [
+   "força,",
+   575,
+   587
+  ],
+  [
+   "supervisionado,",
+   599,
+   624
+  ],
+  [
+   "duas",
+   624,
+   636
+  ],
+  [
+   "vezes",
+   636,
+   649
+  ],
+  [
+   "por",
+   649,
+   656
+  ],
+  [
+   "semana,",
+   656,
+   669
+  ],
+  [
+   "melhorou",
+   676,
+   685
+  ],
+  [
+   "a",
+   685,
+   688
+  ],
+  [
+   "densidade",
+   688,
+   702
+  ],
+  [
+   "dos",
+   702,
+   709
+  ],
+  [
+   "ossos.",
+   709,
+   725
+  ],
+  [
+   "Em",
+   741,
+   745
+  ],
+  [
+   "casa,",
+   745,
+   754
+  ],
+  [
+   "comece",
+   764,
+   774
+  ],
+  [
+   "com",
+   774,
+   779
+  ],
+  [
+   "o",
+   779,
+   781
+  ],
+  [
+   "básico:",
+   781,
+   795
+  ],
+  [
+   "sentar",
+   805,
+   818
+  ],
+  [
+   "e",
+   818,
+   823
+  ],
+  [
+   "levantar,",
+   823,
+   835
+  ],
+  [
+   "dez",
+   835,
+   842
+  ],
+  [
+   "vezes.",
+   842,
+   854
+  ],
+  [
+   "E",
+   875,
+   877
+  ],
+  [
+   "ponta",
+   877,
+   895
+  ],
+  [
+   "do",
+   895,
+   898
+  ],
+  [
+   "pé,",
+   898,
+   906
+  ],
+  [
+   "quinze",
+   906,
+   922
+  ],
+  [
+   "vezes,",
+   922,
+   937
+  ],
+  [
+   "com",
+   937,
+   944
+  ],
+  [
+   "apoio.",
+   947,
+   962
+  ],
+  [
+   "Aumente",
+   976,
+   992
+  ],
+  [
+   "a",
+   992,
+   995
+  ],
+  [
+   "carga",
+   995,
+   1003
+  ],
+  [
+   "aos",
+   1003,
+   1012
+  ],
+  [
+   "poucos.",
+   1012,
+   1030
+  ],
+  [
+   "Já",
+   1048,
+   1052
+  ],
+  [
+   "tem",
+   1052,
+   1058
+  ],
+  [
+   "osteoporose",
+   1058,
+   1081
+  ],
+  [
+   "ou",
+   1081,
+   1090
+  ],
+  [
+   "já",
+   1090,
+   1094
+  ],
+  [
+   "quebrou",
+   1094,
+   1102
+  ],
+  [
+   "um",
+   1102,
+   1107
+  ],
+  [
+   "osso",
+   1107,
+   1115
+  ],
+  [
+   "à",
+   1115,
+   1118
+  ],
+  [
+   "toa?",
+   1118,
+   1129
+  ],
+  [
+   "Treine",
+   1142,
+   1150
+  ],
+  [
+   "com",
+   1150,
+   1155
+  ],
+  [
+   "orientação",
+   1155,
+   1167
+  ],
+  [
+   "profissional.",
+   1167,
+   1184
+  ],
+  [
+   "Mande",
+   1202,
+   1209
+  ],
+  [
+   "pra",
+   1209,
+   1215
+  ],
+  [
+   "sua",
+   1215,
+   1220
+  ],
+  [
+   "mãe",
+   1220,
+   1229
+  ],
+  [
+   "e",
+   1229,
+   1239
+  ],
+  [
+   "siga",
+   1239,
+   1249
+  ],
+  [
+   "a",
+   1249,
+   1251
+  ],
+  [
+   "Treino",
+   1251,
+   1258
+  ],
+  [
+   "na",
+   1258,
+   1261
+  ],
+  [
+   "Sala!",
+   1261,
+   1272
+  ]
+ ]
+}

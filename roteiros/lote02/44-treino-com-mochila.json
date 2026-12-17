@@ -1,0 +1,554 @@
+{
+ "nome": "treino-com-mochila",
+ "capa": {
+  "selo": "SÓ UMA MOCHILA",
+  "l1": "TREINO",
+  "l2": "COMPLETO",
+  "fundo": "petroleo",
+  "ex": "dobradica"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "A sua academia está jogada no canto do quarto. É a mochila!",
+   "ex": "dobradica",
+   "top": "SUA ACADEMIA",
+   "nota": "é a mochila!",
+   "em": "mochila"
+  },
+  {
+   "t": "nina",
+   "n": "Coloque livros ou garrafas de água. Comece com uns três quilos.",
+   "top": "COMECE LEVE",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Põe uma almofada",
+   "bem": "comece"
+  },
+  {
+   "t": "ex",
+   "n": "Um: terra. Empurre o bumbum pra trás, costas retas. Dez vezes.",
+   "ex": "dobradica",
+   "top": "1. TERRA",
+   "num": "10 x",
+   "nota": "bumbum pra trás",
+   "em": "bumbum"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: remada. Puxe a mochila até a barriga. Dez vezes.",
+   "ex": "remada",
+   "top": "2. REMADA",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Três: agachamento, com a mochila nas costas ou abraçada no peito. Doze vezes.",
+   "ex": "agachamento",
+   "top": "3. AGACHAMENTO",
+   "num": "12 x"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: ponte, com a mochila no quadril. Quinze vezes.",
+   "ex": "ponte",
+   "top": "4. PONTE",
+   "num": "15 x"
+  },
+  {
+   "t": "lista",
+   "n": "Três voltas. Ficou fácil? Coloque mais um livro.",
+   "top": "O PLANO",
+   "itens": [
+    "3 voltas",
+    "1 minuto entre elas",
+    "Ficou fácil? Mais 1 livro"
+   ],
+   "ems": [
+    "tres",
+    "ficou",
+    "coloque"
+   ],
+   "sofa": "susto"
+  },
+  {
+   "t": "fim",
+   "n": "Salve, pegue a mochila e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Mochila traidora"
+  }
+ ],
+ "legenda": "Você sabia que uma mochila com livros vira peso de treino? 🎒\n\n1. Terra: 10\n2. Remada: 10\n3. Agachamento: 12\n4. Ponte com a mochila no quadril: 15\n\n3 voltas, com 1 minuto entre elas. Comece com uns 3 quilos e, quando ficar fácil, coloque mais um livro.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#mochila #treinoemcasa #semacademia #corpotodo #exercicioemcasa",
+ "tags": "#mochila #treinoemcasa #semacademia #corpotodo #exercicioemcasa",
+ "tema": 3,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/44-treino-com-mochila.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.774989000000005
+  ],
+  [
+   4.224988999999823,
+   8.287958999999773
+  ],
+  [
+   8.737959000000046,
+   14.486054999999851
+  ],
+  [
+   14.93605499999967,
+   19.55346999999938
+  ],
+  [
+   20.003469999999652,
+   25.653514999999516
+  ],
+  [
+   26.103514999999334,
+   30.167278999999326
+  ],
+  [
+   30.6172789999996,
+   33.4817909999997
+  ],
+  [
+   33.93179099999952,
+   36.91188199999988
+  ]
+ ],
+ "total": 1152,
+ "inicios": [
+  0,
+  122,
+  258,
+  444,
+  596,
+  779,
+  914,
+  1013
+ ],
+ "palavras": [
+  [
+   "A",
+   2,
+   5
+  ],
+  [
+   "sua",
+   5,
+   8
+  ],
+  [
+   "academia",
+   16,
+   28
+  ],
+  [
+   "está",
+   28,
+   37
+  ],
+  [
+   "jogada",
+   37,
+   49
+  ],
+  [
+   "no",
+   49,
+   53
+  ],
+  [
+   "canto",
+   53,
+   62
+  ],
+  [
+   "do",
+   62,
+   65
+  ],
+  [
+   "quarto.",
+   65,
+   76
+  ],
+  [
+   "É",
+   88,
+   89
+  ],
+  [
+   "a",
+   89,
+   92
+  ],
+  [
+   "mochila!",
+   92,
+   110
+  ],
+  [
+   "Coloque",
+   127,
+   137
+  ],
+  [
+   "livros",
+   137,
+   151
+  ],
+  [
+   "ou",
+   151,
+   157
+  ],
+  [
+   "garrafas",
+   157,
+   172
+  ],
+  [
+   "de",
+   172,
+   177
+  ],
+  [
+   "água.",
+   177,
+   187
+  ],
+  [
+   "Comece",
+   196,
+   206
+  ],
+  [
+   "com",
+   206,
+   212
+  ],
+  [
+   "uns",
+   212,
+   218
+  ],
+  [
+   "três",
+   218,
+   225
+  ],
+  [
+   "quilos.",
+   225,
+   243
+  ],
+  [
+   "Um:",
+   262,
+   284
+  ],
+  [
+   "terra.",
+   284,
+   293
+  ],
+  [
+   "Empurre",
+   310,
+   325
+  ],
+  [
+   "o",
+   325,
+   328
+  ],
+  [
+   "bumbum",
+   328,
+   337
+  ],
+  [
+   "pra",
+   337,
+   343
+  ],
+  [
+   "trás,",
+   343,
+   353
+  ],
+  [
+   "costas",
+   366,
+   377
+  ],
+  [
+   "retas.",
+   377,
+   397
+  ],
+  [
+   "Dez",
+   397,
+   412
+  ],
+  [
+   "vezes.",
+   412,
+   421
+  ],
+  [
+   "Dois:",
+   448,
+   473
+  ],
+  [
+   "remada.",
+   473,
+   489
+  ],
+  [
+   "Puxe",
+   502,
+   507
+  ],
+  [
+   "a",
+   507,
+   510
+  ],
+  [
+   "mochila",
+   510,
+   520
+  ],
+  [
+   "até",
+   520,
+   530
+  ],
+  [
+   "a",
+   530,
+   534
+  ],
+  [
+   "barriga.",
+   534,
+   550
+  ],
+  [
+   "Dez",
+   550,
+   562
+  ],
+  [
+   "vezes.",
+   562,
+   578
+  ],
+  [
+   "Três:",
+   600,
+   626
+  ],
+  [
+   "agachamento,",
+   626,
+   643
+  ],
+  [
+   "com",
+   643,
+   652
+  ],
+  [
+   "a",
+   652,
+   655
+  ],
+  [
+   "mochila",
+   655,
+   664
+  ],
+  [
+   "nas",
+   664,
+   669
+  ],
+  [
+   "costas",
+   669,
+   685
+  ],
+  [
+   "ou",
+   685,
+   693
+  ],
+  [
+   "abraçada",
+   693,
+   707
+  ],
+  [
+   "no",
+   707,
+   712
+  ],
+  [
+   "peito.",
+   712,
+   725
+  ],
+  [
+   "Doze",
+   725,
+   746
+  ],
+  [
+   "vezes.",
+   746,
+   761
+  ],
+  [
+   "Quatro:",
+   783,
+   810
+  ],
+  [
+   "ponte,",
+   810,
+   818
+  ],
+  [
+   "com",
+   818,
+   829
+  ],
+  [
+   "a",
+   829,
+   833
+  ],
+  [
+   "mochila",
+   833,
+   844
+  ],
+  [
+   "no",
+   844,
+   848
+  ],
+  [
+   "quadril.",
+   848,
+   859
+  ],
+  [
+   "Quinze",
+   859,
+   880
+  ],
+  [
+   "vezes.",
+   880,
+   899
+  ],
+  [
+   "Três",
+   919,
+   924
+  ],
+  [
+   "voltas.",
+   924,
+   947
+  ],
+  [
+   "Ficou",
+   952,
+   956
+  ],
+  [
+   "fácil?",
+   956,
+   967
+  ],
+  [
+   "Coloque",
+   973,
+   983
+  ],
+  [
+   "mais",
+   983,
+   988
+  ],
+  [
+   "um",
+   988,
+   994
+  ],
+  [
+   "livro.",
+   994,
+   1001
+  ],
+  [
+   "Salve,",
+   1019,
+   1034
+  ],
+  [
+   "pegue",
+   1040,
+   1046
+  ],
+  [
+   "a",
+   1046,
+   1050
+  ],
+  [
+   "mochila",
+   1050,
+   1065
+  ],
+  [
+   "e",
+   1065,
+   1072
+  ],
+  [
+   "siga",
+   1072,
+   1080
+  ],
+  [
+   "a",
+   1080,
+   1082
+  ],
+  [
+   "Treino",
+   1082,
+   1088
+  ],
+  [
+   "na",
+   1088,
+   1093
+  ],
+  [
+   "Sala!",
+   1093,
+   1103
+  ]
+ ]
+}

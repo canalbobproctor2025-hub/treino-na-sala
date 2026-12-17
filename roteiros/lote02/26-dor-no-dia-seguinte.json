@@ -1,0 +1,679 @@
+{
+ "nome": "dor-no-dia-seguinte",
+ "capa": {
+  "selo": "MITO OU VERDADE",
+  "l1": "DOEU NO DIA",
+  "l2": "SEGUINTE?",
+  "fundo": "coral",
+  "parte": "musculo",
+  "humor": "dor"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ai, ai, ai! Treinou ontem e hoje não consegue nem sentar? Fui eu!",
+   "parte": "musculo",
+   "humor": "dor",
+   "top": "DOEU HOJE?",
+   "balao": "Ai, ai, ai!",
+   "bem": "sentar"
+  },
+  {
+   "t": "nina",
+   "n": "Muita gente culpa o ácido lático. Mas ele some do músculo pouco tempo depois do treino.",
+   "top": "ÁCIDO LÁTICO?",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Culpa do treino",
+   "bem": "culpa"
+  },
+  {
+   "t": "parte",
+   "n": "A dor do dia seguinte vem mais de pequenas lesões e da inflamação que aparece no conserto.",
+   "parte": "musculo",
+   "humor": "dor",
+   "humor2": "feliz",
+   "em2": "conserto",
+   "top": "É O CONSERTO"
+  },
+  {
+   "t": "numero",
+   "n": "Ela costuma ser pior entre um e três dias depois do treino. Depois, vai embora.",
+   "top": "A dor costuma ser pior entre",
+   "num": "1 E 3 DIAS",
+   "txt": "depois do treino",
+   "fonte": "Revisões sobre dor muscular tardia (Hotfiel e colegas, 2018)",
+   "em": "entre",
+   "ex": "sentada"
+  },
+  {
+   "t": "ex",
+   "n": "O que ajuda? Movimento leve. Caminhe ou treine outra parte do corpo.",
+   "ex": "caminhar",
+   "top": "MOVIMENTO LEVE",
+   "nota": "caminhe um pouco",
+   "em": "caminhe",
+   "marca": "certo"
+  },
+  {
+   "t": "nina",
+   "n": "E atenção: treino bom não precisa doer. Dor não é nota de prova!",
+   "top": "DOR NÃO É NOTA",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Então pode treinar?",
+   "bem": "prova"
+  },
+  {
+   "t": "parte",
+   "n": "Dor muito forte, inchaço ou urina escura? Corra pro médico.",
+   "parte": "musculo",
+   "humor": "dor",
+   "top": "SINAL DE ALERTA"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem está andando torto hoje e siga a Treino na Sala!",
+   "top": "MANDE PRA ELE",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que a dor do dia seguinte não é culpa do ácido lático? 😅\n\nEle some do músculo pouco depois do treino. A dor tardia vem mais de pequenas lesões e da inflamação do conserto, e costuma ser pior entre 1 e 3 dias.\n\nO que ajuda: movimento leve e treinar outra parte do corpo.\n\nDor muito forte, inchaço ou urina escura? Procure um médico na hora.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#dormuscular #mitoouverdade #treinoemcasa #musculo #vocesabia",
+ "tags": "#dormuscular #mitoouverdade #treinoemcasa #musculo #vocesabia",
+ "tema": 0,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/26-dor-no-dia-seguinte.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.534558000000061
+  ],
+  [
+   4.984558000000106,
+   10.006031000000121
+  ],
+  [
+   10.456031000000166,
+   15.64578100000017
+  ],
+  [
+   16.095781000000215,
+   21.093899000000192
+  ],
+  [
+   21.543899000000238,
+   27.008253000000195
+  ],
+  [
+   27.458253000000013,
+   32.84959099999992
+  ],
+  [
+   33.299590999999964,
+   36.984171999999944
+  ],
+  [
+   37.43417199999999,
+   40.684443999999985
+  ]
+ ],
+ "total": 1266,
+ "inicios": [
+  0,
+  145,
+  309,
+  478,
+  642,
+  819,
+  994,
+  1119
+ ],
+ "palavras": [
+  [
+   "Ai,",
+   2,
+   10
+  ],
+  [
+   "ai,",
+   16,
+   17
+  ],
+  [
+   "ai!",
+   20,
+   26
+  ],
+  [
+   "Treinou",
+   31,
+   44
+  ],
+  [
+   "ontem",
+   44,
+   59
+  ],
+  [
+   "e",
+   59,
+   64
+  ],
+  [
+   "hoje",
+   64,
+   69
+  ],
+  [
+   "não",
+   69,
+   73
+  ],
+  [
+   "consegue",
+   73,
+   86
+  ],
+  [
+   "nem",
+   86,
+   92
+  ],
+  [
+   "sentar?",
+   92,
+   107
+  ],
+  [
+   "Fui",
+   114,
+   121
+  ],
+  [
+   "eu!",
+   121,
+   133
+  ],
+  [
+   "Muita",
+   150,
+   158
+  ],
+  [
+   "gente",
+   158,
+   164
+  ],
+  [
+   "culpa",
+   164,
+   177
+  ],
+  [
+   "o",
+   177,
+   182
+  ],
+  [
+   "ácido",
+   182,
+   189
+  ],
+  [
+   "lático.",
+   189,
+   206
+  ],
+  [
+   "Mas",
+   212,
+   220
+  ],
+  [
+   "ele",
+   220,
+   224
+  ],
+  [
+   "some",
+   224,
+   230
+  ],
+  [
+   "do",
+   230,
+   236
+  ],
+  [
+   "músculo",
+   236,
+   250
+  ],
+  [
+   "pouco",
+   250,
+   259
+  ],
+  [
+   "tempo",
+   259,
+   269
+  ],
+  [
+   "depois",
+   269,
+   280
+  ],
+  [
+   "do",
+   280,
+   286
+  ],
+  [
+   "treino.",
+   286,
+   298
+  ],
+  [
+   "A",
+   314,
+   316
+  ],
+  [
+   "dor",
+   316,
+   322
+  ],
+  [
+   "do",
+   322,
+   326
+  ],
+  [
+   "dia",
+   326,
+   331
+  ],
+  [
+   "seguinte",
+   331,
+   342
+  ],
+  [
+   "vem",
+   342,
+   353
+  ],
+  [
+   "mais",
+   353,
+   365
+  ],
+  [
+   "de",
+   365,
+   370
+  ],
+  [
+   "pequenas",
+   370,
+   381
+  ],
+  [
+   "lesões",
+   381,
+   397
+  ],
+  [
+   "e",
+   397,
+   408
+  ],
+  [
+   "da",
+   408,
+   410
+  ],
+  [
+   "inflamação",
+   410,
+   428
+  ],
+  [
+   "que",
+   428,
+   431
+  ],
+  [
+   "aparece",
+   431,
+   441
+  ],
+  [
+   "no",
+   441,
+   448
+  ],
+  [
+   "conserto.",
+   448,
+   469
+  ],
+  [
+   "Ela",
+   483,
+   487
+  ],
+  [
+   "costuma",
+   487,
+   500
+  ],
+  [
+   "ser",
+   500,
+   506
+  ],
+  [
+   "pior",
+   506,
+   517
+  ],
+  [
+   "entre",
+   517,
+   527
+  ],
+  [
+   "um",
+   527,
+   533
+  ],
+  [
+   "e",
+   533,
+   536
+  ],
+  [
+   "três",
+   536,
+   543
+  ],
+  [
+   "dias",
+   543,
+   550
+  ],
+  [
+   "depois",
+   550,
+   560
+  ],
+  [
+   "do",
+   560,
+   567
+  ],
+  [
+   "treino.",
+   567,
+   580
+  ],
+  [
+   "Depois,",
+   590,
+   605
+  ],
+  [
+   "vai",
+   605,
+   615
+  ],
+  [
+   "embora.",
+   615,
+   625
+  ],
+  [
+   "O",
+   646,
+   649
+  ],
+  [
+   "que",
+   649,
+   651
+  ],
+  [
+   "ajuda?",
+   651,
+   664
+  ],
+  [
+   "Movimento",
+   689,
+   706
+  ],
+  [
+   "leve.",
+   706,
+   723
+  ],
+  [
+   "Caminhe",
+   736,
+   754
+  ],
+  [
+   "ou",
+   754,
+   756
+  ],
+  [
+   "treine",
+   756,
+   766
+  ],
+  [
+   "outra",
+   766,
+   774
+  ],
+  [
+   "parte",
+   774,
+   787
+  ],
+  [
+   "do",
+   787,
+   793
+  ],
+  [
+   "corpo.",
+   793,
+   807
+  ],
+  [
+   "E",
+   824,
+   826
+  ],
+  [
+   "atenção:",
+   826,
+   835
+  ],
+  [
+   "treino",
+   856,
+   866
+  ],
+  [
+   "bom",
+   866,
+   877
+  ],
+  [
+   "não",
+   877,
+   890
+  ],
+  [
+   "precisa",
+   890,
+   907
+  ],
+  [
+   "doer.",
+   907,
+   921
+  ],
+  [
+   "Dor",
+   937,
+   943
+  ],
+  [
+   "não",
+   943,
+   950
+  ],
+  [
+   "é",
+   950,
+   957
+  ],
+  [
+   "nota",
+   957,
+   964
+  ],
+  [
+   "de",
+   964,
+   969
+  ],
+  [
+   "prova!",
+   969,
+   981
+  ],
+  [
+   "Dor",
+   999,
+   1001
+  ],
+  [
+   "muito",
+   1001,
+   1006
+  ],
+  [
+   "forte,",
+   1006,
+   1019
+  ],
+  [
+   "inchaço",
+   1019,
+   1033
+  ],
+  [
+   "ou",
+   1033,
+   1047
+  ],
+  [
+   "urina",
+   1047,
+   1058
+  ],
+  [
+   "escura?",
+   1058,
+   1072
+  ],
+  [
+   "Corra",
+   1082,
+   1090
+  ],
+  [
+   "pro",
+   1090,
+   1093
+  ],
+  [
+   "médico.",
+   1093,
+   1103
+  ],
+  [
+   "Mande",
+   1123,
+   1128
+  ],
+  [
+   "pra",
+   1128,
+   1132
+  ],
+  [
+   "quem",
+   1132,
+   1136
+  ],
+  [
+   "está",
+   1136,
+   1142
+  ],
+  [
+   "andando",
+   1142,
+   1150
+  ],
+  [
+   "torto",
+   1150,
+   1160
+  ],
+  [
+   "hoje",
+   1160,
+   1174
+  ],
+  [
+   "e",
+   1174,
+   1180
+  ],
+  [
+   "siga",
+   1180,
+   1191
+  ],
+  [
+   "a",
+   1191,
+   1193
+  ],
+  [
+   "Treino",
+   1193,
+   1201
+  ],
+  [
+   "na",
+   1201,
+   1205
+  ],
+  [
+   "Sala!",
+   1205,
+   1217
+  ]
+ ]
+}

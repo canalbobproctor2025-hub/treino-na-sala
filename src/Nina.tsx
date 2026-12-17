@@ -57,37 +57,51 @@ const Tenis: React.FC<{ p: P; ang: number; far?: boolean }> = ({ p, ang, far }) 
   </g>
 );
 
-export type PoseLado = { quadril: P; tronco: number; mao: P; tornozelo: P; pe: number; cabeca?: number; cotovelo?: 1 | -1; joelho?: 1 | -1 };
+export type PoseLado = { quadril: P; tronco: number; mao: P; tornozelo: P; pe: number; cabeca?: number; cotovelo?: 1 | -1; joelho?: 1 | -1;
+  /** lado de longe (L), quando faz algo diferente */ maoL?: P; cotoveloL?: 1 | -1; tornozeloL?: P; joelhoL?: 1 | -1; peL?: number;
+  /** gira só a cabeça em relação ao tronco */ pescoco?: number; item?: Item };
+export type Item = "garrafa" | "mochila" | "celular";
+
+const Objeto: React.FC<{ tipo: Item; p: P }> = ({ tipo, p }) => (
+  <g transform={`translate(${p[0]} ${p[1]})`}>
+    {tipo === "garrafa" && <g><rect x={-60} y={-21} width={110} height={42} rx={15} fill="#8FD8FF" stroke="#fff" strokeWidth={5} /><rect x={50} y={-11} width={20} height={22} rx={5} fill={C.coral} /><rect x={-28} y={-21} width={36} height={42} fill="#fff" opacity={0.75} /></g>}
+    {tipo === "mochila" && <g><path d="M-22 4 Q-22 -34 0 -34 Q22 -34 22 4" stroke={C.escuro} strokeWidth={10} fill="none" /><rect x={-62} y={0} width={124} height={128} rx={30} fill={C.coral} /><rect x={-42} y={58} width={84} height={52} rx={14} fill={C.coralEscuro} /><path d="M-30 74 H30" stroke={C.lima} strokeWidth={7} strokeLinecap="round" /></g>}
+    {tipo === "celular" && <g transform="rotate(-24)"><rect x={-18} y={-50} width={30} height={64} rx={8} fill={C.escuro} /><rect x={-13} y={-43} width={20} height={48} rx={3} fill="#8FD8FF" /></g>}
+  </g>
+);
 
 /** Vista de lado, olhando para a direita. `tronco` em graus: 90 = em pé, 0 = deitada de bruços */
 export const NinaLado: React.FC<{ pose: PoseLado; f: number; humor?: Humor; aceso?: Musculo[]; fala?: number }> = ({ pose, f, humor = "foco", aceso = [], fala }) => {
-  const { quadril: q, tronco, mao, tornozelo, pe, cabeca = 0, cotovelo = 1, joelho = -1 } = pose;
+  const { quadril: q, tronco, mao, tornozelo, pe, cabeca = 0, cotovelo = 1, joelho = -1, pescoco = 0 } = pose;
   const dir: P = [Math.cos(rad(tronco)), -Math.sin(rad(tronco))];
   const frente: P = [-dir[1], dir[0]];
   const omb: P = [q[0] + dir[0] * T, q[1] + dir[1] * T];
   const ombA: P = [omb[0] - dir[0] * 18, omb[1] - dir[1] * 18];
-  const cab: P = [omb[0] + dir[0] * 98 + frente[0] * 14, omb[1] + dir[1] * 98 + frente[1] * 14];
+  const aC = rad(tronco + pescoco), dC: P = [Math.cos(aC), -Math.sin(aC)];
+  const cab: P = [omb[0] + dC[0] * 98 - dC[1] * 14, omb[1] + dC[1] * 98 + dC[0] * 14];
   const perna = (far: boolean) => {
     const o: P = far ? [16, -7] : [0, 0];
     const h: P = [q[0] + o[0], q[1] + o[1]];
-    const { meio, ponta } = dobra(h, [tornozelo[0] + o[0], tornozelo[1] + o[1]], COXA, CANELA, joelho);
+    const { meio, ponta } = dobra(h, far && pose.tornozeloL ? pose.tornozeloL : [tornozelo[0] + o[0], tornozelo[1] + o[1]], COXA, CANELA, far ? pose.joelhoL ?? joelho : joelho);
     const t = far ? "url(#calcaF)" : "url(#calca)";
     return { j: meio, p: ponta, h, el: (
       <g>
         <path d={capsula(meio, ponta, 33, 20)} fill={t} /><path d={capsula(h, meio, 54, 36)} fill={t} />
-        <Tenis p={ponta} ang={pe} far={far} />
+        <Tenis p={ponta} ang={far ? pose.peL ?? pe : pe} far={far} />
       </g>) };
   };
   const braco = (far: boolean) => {
     const o: P = far ? [20, -8] : [0, 0];
     const s: P = [ombA[0] + o[0], ombA[1] + o[1]];
-    const { meio, ponta } = dobra(s, [mao[0] + o[0], mao[1] + o[1]], BRACO, ANTE, cotovelo);
+    const alvo: P = far && pose.maoL ? pose.maoL : [mao[0] + o[0], mao[1] + o[1]];
+    const { meio, ponta } = dobra(s, alvo, BRACO, ANTE, far ? pose.cotoveloL ?? cotovelo : cotovelo);
     const t = far ? "url(#peleF)" : "url(#pele)";
     return { c: meio, s, el: (
       <g>
         <path d={capsula(s, meio, 33, 25)} fill={t} /><path d={capsula(meio, ponta, 25, 16)} fill={t} />
+        {pose.item && !(far && pose.item !== "garrafa") && <Objeto tipo={pose.item} p={ponta} />}
         <circle cx={ponta[0]} cy={ponta[1]} r={20} fill={t} />
-        <path d={capsula(ponta, [ponta[0] + (Math.abs(mao[1]) < 40 ? 20 : 6), ponta[1] + (Math.abs(mao[1]) < 40 ? 8 : 12)], 14, 10)} fill={t} />
+        <path d={capsula(ponta, [ponta[0] + (Math.abs(ponta[1]) < 40 ? 20 : 6), ponta[1] + (Math.abs(ponta[1]) < 40 ? 8 : 12)], 14, 10)} fill={t} />
       </g>) };
   };
   const pF = perna(true), pN = perna(false), bF = braco(true), bN = braco(false);
@@ -96,7 +110,7 @@ export const NinaLado: React.FC<{ pose: PoseLado; f: number; humor?: Humor; aces
   return (
     <g>
       {bF.el}{pF.el}
-      <path d={capsula(omb, [cab[0] - dir[0] * 30, cab[1] - dir[1] * 30], 26, 24)} fill={C.peleSombra} />
+      <path d={capsula(omb, [cab[0] - dC[0] * 30, cab[1] - dC[1] * 30], 26, 24)} fill={C.peleSombra} />
       <g transform={`translate(${q[0]} ${q[1]}) rotate(${rot})`}>
         <path d="M-30 -222 C-4 -232 22 -226 34 -210 C62 -196 72 -172 60 -142 C50 -116 42 -96 42 -66 C44 -40 54 -18 52 10 C48 44 4 58 -34 48 C-72 38 -78 2 -62 -28 C-50 -52 -40 -70 -42 -96 C-48 -130 -60 -156 -54 -186 C-50 -206 -42 -216 -30 -222 Z" fill="url(#pele)" />
         <path d="M-30 -222 C-4 -232 22 -226 34 -210 C62 -196 72 -172 60 -142 C56 -130 50 -118 47 -106 C20 -98 -16 -98 -43 -106 C-48 -134 -60 -156 -54 -186 C-50 -206 -42 -216 -30 -222 Z" fill="url(#top)" />
@@ -111,7 +125,7 @@ export const NinaLado: React.FC<{ pose: PoseLado; f: number; humor?: Humor; aces
       {tem("posterior") && <Aceso a={pN.h} b={pN.j} larg={22} desvio={20} f={f} />}
       {tem("gluteo") && <g transform={`translate(${q[0]} ${q[1]}) rotate(${rot})`}><Aceso a={[-32, -24]} b={[-30, 40]} larg={34} f={f} de={0} ate={1} /></g>}
       {tem("panturrilha") && <Aceso a={pN.j} b={pN.p} larg={18} desvio={10} de={0.05} ate={0.6} f={f} />}
-      <g transform={`translate(${cab[0]} ${cab[1]}) rotate(${rot + cabeca})`}><CabecaLado humor={humor} f={f} fala={fala} /></g>
+      <g transform={`translate(${cab[0]} ${cab[1]}) rotate(${rot - pescoco + cabeca})`}><CabecaLado humor={humor} f={f} fala={fala} /></g>
       {bN.el}
       {tem("ombro") && <circle cx={bN.s[0]} cy={bN.s[1]} r={34} fill="url(#brasa)" />}
       {tem("triceps") && <Aceso a={bN.s} b={bN.c} larg={19} desvio={9} f={f} />}
@@ -121,8 +135,8 @@ export const NinaLado: React.FC<{ pose: PoseLado; f: number; humor?: Humor; aces
 };
 
 /** Vista de frente: apresentação, comemoração e chamadas */
-export type Gesto = "oi" | "forte" | "cintura" | "aponta" | "vibra";
-export const NinaFrente: React.FC<{ gesto: Gesto; f: number; humor?: Humor; fala?: number; aceso?: Musculo[] }> = ({ gesto, f, humor = "feliz", fala, aceso = [] }) => {
+export type Gesto = "oi" | "forte" | "cintura" | "aponta" | "vibra" | "livre";
+export const NinaFrente: React.FC<{ gesto: Gesto; f: number; humor?: Humor; fala?: number; aceso?: Musculo[]; braco?: number; abre?: number; item?: Item }> = ({ gesto, f, humor = "feliz", fala, aceso = [], braco: angB = 0, abre = 0, item }) => {
   const r = Math.sin(f / 11) * 4;
   const yO = -536 + r, yQ = -345 + r * 0.4;
   const eO: P = [-74, yO], dO: P = [74, yO];
@@ -132,6 +146,7 @@ export const NinaFrente: React.FC<{ gesto: Gesto; f: number; humor?: Humor; fala
     forte: [[-146, yO - 104], -1, [146, yO - 104], 1],
     cintura: [[-64, yQ - 26], 1, [64, yQ - 26], -1],
     aponta: [[-64, yQ - 26], 1, [226, yO - 96], 1],
+    livre: [[-74 - 214 * Math.sin(rad(angB)), yO + 214 * Math.cos(rad(angB))], 1, [74 + 214 * Math.sin(rad(angB)), yO + 214 * Math.cos(rad(angB))], -1],
     vibra: [[-150, yO - 170 + ac], -1, [150, yO - 170 - ac], 1],
   };
   const [me, le, md, ld] = alvo[gesto];
@@ -140,7 +155,9 @@ export const NinaFrente: React.FC<{ gesto: Gesto; f: number; humor?: Humor; fala
     return (
       <g>
         <path d={capsula(s, meio, 31, 25)} fill="url(#pele)" /><path d={capsula(meio, ponta, 25, 17)} fill="url(#pele)" />
+        {item && <Objeto tipo={item} p={ponta} />}
         <circle cx={ponta[0]} cy={ponta[1]} r={23} fill="url(#pele)" />
+        {aceso.includes("ombro") && <circle cx={s[0]} cy={s[1]} r={40} fill="url(#brasa)" />}
         {gesto === "oi" && s[0] > 0 && [-32, -8, 16, 40].map((g) => <path key={g} d={capsula(ponta, [ponta[0] + Math.sin(rad(g)) * 42, ponta[1] - Math.cos(rad(g)) * 42], 9, 8)} fill={C.peleLuz} />)}
         {gesto === "aponta" && s[0] > 0 && <path d={capsula(ponta, [ponta[0] + 34, ponta[1] - 34], 10, 8)} fill={C.peleLuz} />}
         {gesto === "forte" && <path d={`M${(s[0] + meio[0]) / 2 - 22} ${(s[1] + meio[1]) / 2 - 20} q22 -24 44 0`} stroke={C.peleSombra} strokeWidth={6} fill="none" strokeLinecap="round" />}
@@ -152,8 +169,8 @@ export const NinaFrente: React.FC<{ gesto: Gesto; f: number; humor?: Humor; fala
     <g>
       {[-1, 1].map((l) => (
         <g key={l}>
-          <path d={capsula([l * 46, -190], [l * 50, -38], 33, 21)} fill="url(#calca)" /><path d={capsula([l * 38, yQ + 10], [l * 46, -190], 52, 35)} fill="url(#calca)" />
-          <g transform={`translate(${l * 54} -26)`}><path d="M-28 -14 C-28 -30 28 -30 28 -14 C36 -2 38 8 36 14 H-36 C-38 8 -36 -2 -28 -14 Z" fill="#fff" /><path d="M-38 12 H38 Q40 26 28 26 H-28 Q-40 26 -38 12 Z" fill={C.lima} /><path d="M-12 -14 H12 M-14 -3 H14" stroke={C.coral} strokeWidth={6} strokeLinecap="round" /></g>
+          <path d={capsula([l * (46 + abre * 0.52), -190], [l * (50 + abre), -38], 33, 21)} fill="url(#calca)" /><path d={capsula([l * 38, yQ + 10], [l * (46 + abre * 0.52), -190], 52, 35)} fill="url(#calca)" />
+          <g transform={`translate(${l * (54 + abre)} -26)`}><path d="M-28 -14 C-28 -30 28 -30 28 -14 C36 -2 38 8 36 14 H-36 C-38 8 -36 -2 -28 -14 Z" fill="#fff" /><path d="M-38 12 H38 Q40 26 28 26 H-28 Q-40 26 -38 12 Z" fill={C.lima} /><path d="M-12 -14 H12 M-14 -3 H14" stroke={C.coral} strokeWidth={6} strokeLinecap="round" /></g>
         </g>
       ))}
       <Cachos x={0} y={yO - 190} r={60} />

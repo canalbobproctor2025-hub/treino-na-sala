@@ -1,0 +1,558 @@
+{
+ "nome": "tres-pro-bumbum",
+ "capa": {
+  "selo": "SÓ 3 EXERCÍCIOS",
+  "l1": "BUMBUM",
+  "l2": "EM CASA",
+  "fundo": "azul",
+  "ex": "coice"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Três exercícios pro bumbum que cabem na sua sala. Anote!",
+   "top": "SÓ 3 EXERCÍCIOS",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Bumbum? Opa",
+   "bem": "bumbum"
+  },
+  {
+   "t": "ex",
+   "n": "Um: ponte. Aperte dois segundos lá em cima. Quinze vezes.",
+   "ex": "ponte",
+   "top": "1. PONTE",
+   "num": "15 x",
+   "nota": "aperte 2 segundos",
+   "em": "aperte"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: coice. De quatro apoios, empurre o pé pro teto. Doze de cada lado.",
+   "ex": "coice",
+   "top": "2. COICE",
+   "num": "12 CADA LADO",
+   "nota": "pé pro teto",
+   "em": "teto"
+  },
+  {
+   "t": "ex",
+   "n": "Três: afundo pra trás. Empurre o chão com o pé da frente. Oito de cada lado.",
+   "ex": "afundoTras",
+   "top": "3. AFUNDO",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "parte",
+   "n": "Não balance as costas! Se você não me sente, vá mais devagar.",
+   "parte": "gluteo",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "devagar",
+   "top": "SEM BALANÇAR",
+   "balao": "Me sentiu?",
+   "bem": "sente"
+  },
+  {
+   "t": "ex",
+   "n": "Três voltas, duas ou três vezes por semana. Quando ficar fácil, faça a ponte com uma perna.",
+   "ex": "ponteUni",
+   "top": "2 A 3x POR SEMANA",
+   "num": "3 VOLTAS"
+  },
+  {
+   "t": "fim",
+   "n": "Salve este treino e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Vou sentir falta"
+  }
+ ],
+ "legenda": "Você sabia que dá pra treinar o bumbum sem nenhum aparelho? 🍑\n\n1. Ponte: 15, apertando 2 segundos\n2. Coice: 12 de cada lado\n3. Afundo pra trás: 8 de cada lado\n\n3 voltas, 2 a 3 vezes por semana. Sem balançar as costas. Ficou fácil? Ponte com uma perna só.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#bumbum #gluteos #treinoemcasa #semaparelho #exercicioemcasa",
+ "tags": "#bumbum #gluteos #treinoemcasa #semaparelho #exercicioemcasa",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/43-tres-pro-bumbum.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.705101999999897
+  ],
+  [
+   4.155101999999715,
+   8.57079399999975
+  ],
+  [
+   9.020794000000024,
+   14.868979999999738
+  ],
+  [
+   15.318979999999556,
+   20.74961499999972
+  ],
+  [
+   21.199614999999994,
+   24.619615000000067
+  ],
+  [
+   25.069614999999885,
+   31.49562399999968
+  ],
+  [
+   31.945623999999953,
+   34.53528400000005
+  ]
+ ],
+ "total": 1081,
+ "inicios": [
+  0,
+  120,
+  266,
+  455,
+  631,
+  748,
+  954
+ ],
+ "palavras": [
+  [
+   "Três",
+   2,
+   10
+  ],
+  [
+   "exercícios",
+   10,
+   27
+  ],
+  [
+   "pro",
+   27,
+   35
+  ],
+  [
+   "bumbum",
+   35,
+   45
+  ],
+  [
+   "que",
+   45,
+   50
+  ],
+  [
+   "cabem",
+   50,
+   59
+  ],
+  [
+   "na",
+   59,
+   62
+  ],
+  [
+   "sua",
+   62,
+   67
+  ],
+  [
+   "sala.",
+   67,
+   79
+  ],
+  [
+   "Anote!",
+   91,
+   107
+  ],
+  [
+   "Um:",
+   125,
+   130
+  ],
+  [
+   "ponte.",
+   130,
+   152
+  ],
+  [
+   "Aperte",
+   170,
+   182
+  ],
+  [
+   "dois",
+   182,
+   187
+  ],
+  [
+   "segundos",
+   187,
+   196
+  ],
+  [
+   "lá",
+   196,
+   203
+  ],
+  [
+   "em",
+   203,
+   208
+  ],
+  [
+   "cima.",
+   208,
+   217
+  ],
+  [
+   "Quinze",
+   217,
+   233
+  ],
+  [
+   "vezes.",
+   233,
+   250
+  ],
+  [
+   "Dois:",
+   273,
+   281
+  ],
+  [
+   "coice.",
+   283,
+   296
+  ],
+  [
+   "De",
+   308,
+   310
+  ],
+  [
+   "quatro",
+   310,
+   322
+  ],
+  [
+   "apoios,",
+   322,
+   340
+  ],
+  [
+   "empurre",
+   347,
+   361
+  ],
+  [
+   "o",
+   361,
+   365
+  ],
+  [
+   "pé",
+   365,
+   369
+  ],
+  [
+   "pro",
+   369,
+   374
+  ],
+  [
+   "teto.",
+   374,
+   386
+  ],
+  [
+   "Doze",
+   403,
+   415
+  ],
+  [
+   "de",
+   415,
+   419
+  ],
+  [
+   "cada",
+   419,
+   428
+  ],
+  [
+   "lado.",
+   428,
+   441
+  ],
+  [
+   "Três:",
+   460,
+   472
+  ],
+  [
+   "afundo",
+   479,
+   493
+  ],
+  [
+   "pra",
+   493,
+   501
+  ],
+  [
+   "trás.",
+   501,
+   511
+  ],
+  [
+   "Empurre",
+   524,
+   535
+  ],
+  [
+   "o",
+   535,
+   539
+  ],
+  [
+   "chão",
+   539,
+   544
+  ],
+  [
+   "com",
+   544,
+   550
+  ],
+  [
+   "o",
+   550,
+   554
+  ],
+  [
+   "pé",
+   554,
+   557
+  ],
+  [
+   "da",
+   557,
+   561
+  ],
+  [
+   "frente.",
+   561,
+   569
+  ],
+  [
+   "Oito",
+   586,
+   593
+  ],
+  [
+   "de",
+   593,
+   598
+  ],
+  [
+   "cada",
+   598,
+   605
+  ],
+  [
+   "lado.",
+   605,
+   619
+  ],
+  [
+   "Não",
+   636,
+   638
+  ],
+  [
+   "balance",
+   638,
+   646
+  ],
+  [
+   "as",
+   646,
+   653
+  ],
+  [
+   "costas!",
+   653,
+   669
+  ],
+  [
+   "Se",
+   679,
+   683
+  ],
+  [
+   "você",
+   683,
+   689
+  ],
+  [
+   "não",
+   689,
+   697
+  ],
+  [
+   "me",
+   697,
+   701
+  ],
+  [
+   "sente,",
+   701,
+   712
+  ],
+  [
+   "vá",
+   717,
+   719
+  ],
+  [
+   "mais",
+   719,
+   725
+  ],
+  [
+   "devagar.",
+   725,
+   735
+  ],
+  [
+   "Três",
+   752,
+   760
+  ],
+  [
+   "voltas,",
+   760,
+   779
+  ],
+  [
+   "duas",
+   788,
+   796
+  ],
+  [
+   "ou",
+   796,
+   804
+  ],
+  [
+   "três",
+   804,
+   812
+  ],
+  [
+   "vezes",
+   812,
+   824
+  ],
+  [
+   "por",
+   824,
+   830
+  ],
+  [
+   "semana.",
+   830,
+   844
+  ],
+  [
+   "Quando",
+   844,
+   862
+  ],
+  [
+   "ficar",
+   862,
+   874
+  ],
+  [
+   "fácil,",
+   874,
+   892
+  ],
+  [
+   "faça",
+   895,
+   904
+  ],
+  [
+   "a",
+   904,
+   907
+  ],
+  [
+   "ponte",
+   907,
+   917
+  ],
+  [
+   "com",
+   917,
+   923
+  ],
+  [
+   "uma",
+   923,
+   928
+  ],
+  [
+   "perna.",
+   928,
+   944
+  ],
+  [
+   "Salve",
+   958,
+   967
+  ],
+  [
+   "este",
+   967,
+   970
+  ],
+  [
+   "treino",
+   970,
+   986
+  ],
+  [
+   "e",
+   986,
+   996
+  ],
+  [
+   "siga",
+   996,
+   1008
+  ],
+  [
+   "a",
+   1008,
+   1010
+  ],
+  [
+   "Treino",
+   1010,
+   1016
+  ],
+  [
+   "na",
+   1016,
+   1020
+  ],
+  [
+   "Sala!",
+   1020,
+   1031
+  ]
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "nome": "inseto-morto",
+ "capa": {
+  "selo": "NOME FEIO",
+  "l1": "INSETO",
+  "l2": "MORTO",
+  "fundo": "azul",
+  "ex": "inseto"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Este exercício tem o pior nome do mundo. E é um dos melhores pro abdômen!",
+   "ex": "inseto",
+   "top": "O PIOR NOME",
+   "nota": "e funciona",
+   "em": "melhores"
+  },
+  {
+   "t": "parte",
+   "n": "O nome dele é inseto morto. E eu, o abdômen, trabalho sem parar aqui!",
+   "parte": "barriga",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "trabalho",
+   "top": "INSETO MORTO",
+   "balao": "Que nojo!",
+   "bem": "inseto"
+  },
+  {
+   "t": "ex",
+   "n": "Deite, levante os braços e dobre os joelhos no ar. Lombar sempre colada no chão.",
+   "ex": "inseto",
+   "top": "A POSIÇÃO",
+   "nota": "lombar no chão",
+   "em": "lombar",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Desça devagar um braço e a perna contrária. Volte e troque de lado.",
+   "ex": "inseto",
+   "top": "LADOS OPOSTOS",
+   "nota": "bem devagar",
+   "em": "devagar"
+  },
+  {
+   "t": "nina",
+   "n": "O erro é tirar a lombar do chão. Se isso acontecer, desça menos a perna.",
+   "top": "LOMBAR SUBIU?",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu tenho mola",
+   "bem": "lombar"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de seis pra cada lado, soltando o ar na descida.",
+   "ex": "inseto",
+   "top": "COMECE ASSIM",
+   "num": "3 x 6 CADA"
+  },
+  {
+   "t": "fim",
+   "n": "Comente qual exercício tem o pior nome e siga a Treino na Sala!",
+   "top": "QUAL O PIOR NOME?",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que existe um exercício chamado inseto morto? 🪲\n\nEle treina o abdômen pra segurar a lombar enquanto braços e pernas se mexem.\n\nComo fazer: deitado, braços pra cima, joelhos dobrados no ar. Desça um braço e a perna contrária, com a lombar colada no chão.\n3 x 6 de cada lado.\n\nQual exercício tem o pior nome? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#insetomorto #deadbug #abdomen #treinoemcasa #core",
+ "tags": "#insetomorto #deadbug #abdomen #treinoemcasa #core",
+ "tema": 2,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/38-inseto-morto.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.347686999999951
+  ],
+  [
+   5.797686999999996,
+   11.192289999999957
+  ],
+  [
+   11.642290000000003,
+   17.176371000000017
+  ],
+  [
+   17.626371000000063,
+   22.61387700000023
+  ],
+  [
+   23.063877000000275,
+   28.079795000000104
+  ],
+  [
+   28.529794999999922,
+   31.649204999999938
+  ],
+  [
+   32.099204999999984,
+   35.788524999999936
+  ]
+ ],
+ "total": 1119,
+ "inicios": [
+  0,
+  169,
+  345,
+  524,
+  687,
+  851,
+  958
+ ],
+ "palavras": [
+  [
+   "Este",
+   2,
+   7
+  ],
+  [
+   "exercício",
+   7,
+   27
+  ],
+  [
+   "tem",
+   27,
+   34
+  ],
+  [
+   "o",
+   34,
+   38
+  ],
+  [
+   "pior",
+   38,
+   52
+  ],
+  [
+   "nome",
+   52,
+   65
+  ],
+  [
+   "do",
+   65,
+   71
+  ],
+  [
+   "mundo.",
+   71,
+   82
+  ],
+  [
+   "E",
+   92,
+   102
+  ],
+  [
+   "é",
+   102,
+   106
+  ],
+  [
+   "um",
+   106,
+   109
+  ],
+  [
+   "dos",
+   109,
+   114
+  ],
+  [
+   "melhores",
+   114,
+   131
+  ],
+  [
+   "pro",
+   131,
+   142
+  ],
+  [
+   "abdômen!",
+   142,
+   158
+  ],
+  [
+   "O",
+   174,
+   175
+  ],
+  [
+   "nome",
+   175,
+   180
+  ],
+  [
+   "dele",
+   180,
+   188
+  ],
+  [
+   "é",
+   188,
+   193
+  ],
+  [
+   "inseto",
+   193,
+   208
+  ],
+  [
+   "morto.",
+   208,
+   230
+  ],
+  [
+   "E",
+   245,
+   248
+  ],
+  [
+   "eu,",
+   248,
+   255
+  ],
+  [
+   "o",
+   257,
+   260
+  ],
+  [
+   "abdômen,",
+   260,
+   278
+  ],
+  [
+   "trabalho",
+   287,
+   299
+  ],
+  [
+   "sem",
+   299,
+   310
+  ],
+  [
+   "parar",
+   310,
+   320
+  ],
+  [
+   "aqui!",
+   320,
+   334
+  ],
+  [
+   "Deite,",
+   352,
+   363
+  ],
+  [
+   "levante",
+   372,
+   386
+  ],
+  [
+   "os",
+   386,
+   390
+  ],
+  [
+   "braços",
+   390,
+   403
+  ],
+  [
+   "e",
+   403,
+   410
+  ],
+  [
+   "dobre",
+   410,
+   421
+  ],
+  [
+   "os",
+   421,
+   427
+  ],
+  [
+   "joelhos",
+   427,
+   436
+  ],
+  [
+   "no",
+   436,
+   442
+  ],
+  [
+   "ar.",
+   442,
+   449
+  ],
+  [
+   "Lombar",
+   462,
+   470
+  ],
+  [
+   "sempre",
+   470,
+   481
+  ],
+  [
+   "colada",
+   481,
+   497
+  ],
+  [
+   "no",
+   497,
+   503
+  ],
+  [
+   "chão.",
+   503,
+   514
+  ],
+  [
+   "Desça",
+   530,
+   536
+  ],
+  [
+   "devagar",
+   536,
+   546
+  ],
+  [
+   "um",
+   546,
+   552
+  ],
+  [
+   "braço",
+   552,
+   566
+  ],
+  [
+   "e",
+   566,
+   574
+  ],
+  [
+   "a",
+   574,
+   578
+  ],
+  [
+   "perna",
+   578,
+   586
+  ],
+  [
+   "contrária.",
+   586,
+   605
+  ],
+  [
+   "Volte",
+   627,
+   641
+  ],
+  [
+   "e",
+   641,
+   653
+  ],
+  [
+   "troque",
+   653,
+   662
+  ],
+  [
+   "de",
+   662,
+   666
+  ],
+  [
+   "lado.",
+   666,
+   676
+  ],
+  [
+   "O",
+   692,
+   695
+  ],
+  [
+   "erro",
+   695,
+   700
+  ],
+  [
+   "é",
+   700,
+   704
+  ],
+  [
+   "tirar",
+   704,
+   710
+  ],
+  [
+   "a",
+   710,
+   717
+  ],
+  [
+   "lombar",
+   717,
+   725
+  ],
+  [
+   "do",
+   725,
+   729
+  ],
+  [
+   "chão.",
+   729,
+   738
+  ],
+  [
+   "Se",
+   751,
+   760
+  ],
+  [
+   "isso",
+   760,
+   766
+  ],
+  [
+   "acontecer,",
+   766,
+   786
+  ],
+  [
+   "desça",
+   802,
+   812
+  ],
+  [
+   "menos",
+   812,
+   822
+  ],
+  [
+   "a",
+   822,
+   829
+  ],
+  [
+   "perna.",
+   829,
+   841
+  ],
+  [
+   "Três",
+   856,
+   863
+  ],
+  [
+   "séries",
+   863,
+   873
+  ],
+  [
+   "de",
+   873,
+   875
+  ],
+  [
+   "seis",
+   875,
+   884
+  ],
+  [
+   "pra",
+   884,
+   890
+  ],
+  [
+   "cada",
+   890,
+   895
+  ],
+  [
+   "lado,",
+   895,
+   904
+  ],
+  [
+   "soltando",
+   904,
+   920
+  ],
+  [
+   "o",
+   920,
+   925
+  ],
+  [
+   "ar",
+   925,
+   929
+  ],
+  [
+   "na",
+   929,
+   932
+  ],
+  [
+   "descida.",
+   932,
+   947
+  ],
+  [
+   "Comente",
+   963,
+   971
+  ],
+  [
+   "qual",
+   971,
+   976
+  ],
+  [
+   "exercício",
+   976,
+   989
+  ],
+  [
+   "tem",
+   989,
+   995
+  ],
+  [
+   "o",
+   995,
+   997
+  ],
+  [
+   "pior",
+   997,
+   1009
+  ],
+  [
+   "nome",
+   1009,
+   1022
+  ],
+  [
+   "e",
+   1022,
+   1030
+  ],
+  [
+   "siga",
+   1030,
+   1041
+  ],
+  [
+   "a",
+   1041,
+   1048
+  ],
+  [
+   "Treino",
+   1048,
+   1056
+  ],
+  [
+   "na",
+   1056,
+   1060
+  ],
+  [
+   "Sala!",
+   1060,
+   1070
+  ]
+ ]
+}

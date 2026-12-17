@@ -1,0 +1,540 @@
+{
+ "nome": "biceps-garrafa",
+ "capa": {
+  "selo": "SEM HALTER",
+  "l1": "BRAÇO COM",
+  "l2": "GARRAFA",
+  "fundo": "petroleo",
+  "ex": "rosca"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Duas garrafas de água viram a sua academia de braço!",
+   "ex": "rosca",
+   "top": "SÓ 2 GARRAFAS",
+   "nota": "cheias de água",
+   "em": "academia"
+  },
+  {
+   "t": "parte",
+   "n": "Eu sou o bíceps! Eu dobro o seu cotovelo. E adoro ser notado!",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "EU SOU O BÍCEPS",
+   "balao": "Olha eu aqui!",
+   "bem": "notado"
+  },
+  {
+   "t": "duo",
+   "n": "O erro é jogar o corpo pra trás. Deixe o tronco parado e o cotovelo colado.",
+   "a": [
+    "roscaBalanco",
+    "BALANÇA TUDO"
+   ],
+   "b": [
+    "rosca",
+    "CORPO PARADO"
+   ],
+   "top": "NÃO ROUBE!",
+   "em2": "deixe"
+  },
+  {
+   "t": "ex",
+   "n": "Suba em um segundo e desça em três. Três séries de doze.",
+   "ex": "rosca",
+   "top": "DESÇA EM 3 SEGUNDOS",
+   "num": "3 x 12",
+   "ciclo": 84
+  },
+  {
+   "t": "ex",
+   "n": "Agora, o ombro: empurre as garrafas pra cima, dez vezes.",
+   "ex": "desenvolver",
+   "top": "AGORA O OMBRO",
+   "num": "10 x"
+  },
+  {
+   "t": "nina",
+   "n": "Está leve demais? Use garrafas de dois litros ou coloque areia.",
+   "top": "FICOU LEVE?",
+   "gesto": "forte",
+   "sofa": "susto",
+   "balao": "Areia em mim não!",
+   "bem": "areia"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra treinar com a garrafa e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que uma garrafa de 1 litro cheia pesa cerca de 1 quilo? 💧\n\nDá pra treinar braço sem halter:\nRosca: 3 x 12, descendo em 3 segundos\nEmpurrar pra cima: 10 repetições\n\nCorpo parado e cotovelo colado. Ficou leve? Garrafa de 2 litros ou com areia.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#biceps #treinoemcasa #braco #semacademia #exercicioemcasa",
+ "tags": "#biceps #treinoemcasa #braco #semacademia #exercicioemcasa",
+ "tema": 4,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/20-biceps-garrafa.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   3.353083999999967
+  ],
+  [
+   3.8030840000000126,
+   8.108934999999974
+  ],
+  [
+   8.55893500000002,
+   13.243606
+  ],
+  [
+   13.693605999999932,
+   17.22564599999987
+  ],
+  [
+   17.675645999999915,
+   21.55875299999991
+  ],
+  [
+   22.008752999999956,
+   26.000317999999993
+  ],
+  [
+   26.45031800000004,
+   29.43399199999999
+  ]
+ ],
+ "total": 928,
+ "inicios": [
+  0,
+  110,
+  252,
+  406,
+  526,
+  656,
+  789
+ ],
+ "palavras": [
+  [
+   "Duas",
+   2,
+   9
+  ],
+  [
+   "garrafas",
+   9,
+   23
+  ],
+  [
+   "de",
+   23,
+   29
+  ],
+  [
+   "água",
+   29,
+   40
+  ],
+  [
+   "viram",
+   40,
+   55
+  ],
+  [
+   "a",
+   55,
+   59
+  ],
+  [
+   "sua",
+   59,
+   62
+  ],
+  [
+   "academia",
+   62,
+   76
+  ],
+  [
+   "de",
+   76,
+   84
+  ],
+  [
+   "braço!",
+   84,
+   98
+  ],
+  [
+   "Eu",
+   114,
+   118
+  ],
+  [
+   "sou",
+   118,
+   128
+  ],
+  [
+   "o",
+   128,
+   134
+  ],
+  [
+   "bíceps!",
+   134,
+   149
+  ],
+  [
+   "Eu",
+   158,
+   161
+  ],
+  [
+   "dobro",
+   161,
+   169
+  ],
+  [
+   "o",
+   169,
+   174
+  ],
+  [
+   "seu",
+   174,
+   175
+  ],
+  [
+   "cotovelo.",
+   175,
+   191
+  ],
+  [
+   "E",
+   191,
+   202
+  ],
+  [
+   "adoro",
+   202,
+   216
+  ],
+  [
+   "ser",
+   216,
+   222
+  ],
+  [
+   "notado!",
+   222,
+   239
+  ],
+  [
+   "O",
+   257,
+   261
+  ],
+  [
+   "erro",
+   261,
+   269
+  ],
+  [
+   "é",
+   269,
+   278
+  ],
+  [
+   "jogar",
+   278,
+   284
+  ],
+  [
+   "o",
+   284,
+   288
+  ],
+  [
+   "corpo",
+   288,
+   295
+  ],
+  [
+   "pra",
+   295,
+   301
+  ],
+  [
+   "trás.",
+   301,
+   311
+  ],
+  [
+   "Deixe",
+   311,
+   328
+  ],
+  [
+   "o",
+   328,
+   332
+  ],
+  [
+   "tronco",
+   332,
+   342
+  ],
+  [
+   "parado",
+   342,
+   359
+  ],
+  [
+   "e",
+   359,
+   362
+  ],
+  [
+   "o",
+   362,
+   364
+  ],
+  [
+   "cotovelo",
+   364,
+   377
+  ],
+  [
+   "colado.",
+   377,
+   394
+  ],
+  [
+   "Suba",
+   411,
+   419
+  ],
+  [
+   "em",
+   419,
+   422
+  ],
+  [
+   "um",
+   422,
+   425
+  ],
+  [
+   "segundo",
+   425,
+   439
+  ],
+  [
+   "e",
+   439,
+   448
+  ],
+  [
+   "desça",
+   448,
+   454
+  ],
+  [
+   "em",
+   454,
+   457
+  ],
+  [
+   "três.",
+   457,
+   465
+  ],
+  [
+   "Três",
+   477,
+   484
+  ],
+  [
+   "séries",
+   484,
+   497
+  ],
+  [
+   "de",
+   497,
+   501
+  ],
+  [
+   "doze.",
+   501,
+   515
+  ],
+  [
+   "Agora,",
+   530,
+   536
+  ],
+  [
+   "o",
+   536,
+   545
+  ],
+  [
+   "ombro:",
+   545,
+   555
+  ],
+  [
+   "empurre",
+   569,
+   581
+  ],
+  [
+   "as",
+   581,
+   585
+  ],
+  [
+   "garrafas",
+   585,
+   597
+  ],
+  [
+   "pra",
+   597,
+   602
+  ],
+  [
+   "cima,",
+   602,
+   613
+  ],
+  [
+   "dez",
+   613,
+   624
+  ],
+  [
+   "vezes.",
+   624,
+   640
+  ],
+  [
+   "Está",
+   660,
+   663
+  ],
+  [
+   "leve",
+   663,
+   668
+  ],
+  [
+   "demais?",
+   668,
+   679
+  ],
+  [
+   "Use",
+   697,
+   702
+  ],
+  [
+   "garrafas",
+   702,
+   718
+  ],
+  [
+   "de",
+   718,
+   724
+  ],
+  [
+   "dois",
+   724,
+   732
+  ],
+  [
+   "litros",
+   732,
+   749
+  ],
+  [
+   "ou",
+   749,
+   754
+  ],
+  [
+   "coloque",
+   754,
+   764
+  ],
+  [
+   "areia.",
+   767,
+   779
+  ],
+  [
+   "Salve",
+   794,
+   802
+  ],
+  [
+   "pra",
+   802,
+   807
+  ],
+  [
+   "treinar",
+   807,
+   814
+  ],
+  [
+   "com",
+   814,
+   818
+  ],
+  [
+   "a",
+   818,
+   823
+  ],
+  [
+   "garrafa",
+   823,
+   841
+  ],
+  [
+   "e",
+   841,
+   847
+  ],
+  [
+   "siga",
+   847,
+   856
+  ],
+  [
+   "a",
+   856,
+   859
+  ],
+  [
+   "Treino",
+   859,
+   864
+  ],
+  [
+   "na",
+   864,
+   869
+  ],
+  [
+   "Sala!",
+   869,
+   879
+  ]
+ ]
+}

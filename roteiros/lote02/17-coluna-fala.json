@@ -1,0 +1,700 @@
+{
+ "nome": "coluna-fala",
+ "capa": {
+  "selo": "A COLUNA FALA",
+  "l1": "DOR NAS",
+  "l2": "COSTAS?",
+  "fundo": "petroleo",
+  "parte": "coluna",
+  "humor": "dor"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ai! Eu sou a sua coluna. E eu não aguento mais esse sofá!",
+   "parte": "coluna",
+   "humor": "dor",
+   "sofa": "bravo",
+   "balao": "Que calúnia!",
+   "bem": "sofa",
+   "top": "SUA COLUNA"
+  },
+  {
+   "t": "parte",
+   "n": "Quando a dor chega, você corre pra cama. Mas, na maioria das vezes, eu gosto mesmo é de movimento.",
+   "parte": "coluna",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "mesmo",
+   "top": "CAMA OU MOVIMENTO?"
+  },
+  {
+   "t": "numero",
+   "n": "A Organização Mundial da Saúde inclui exercício orientado entre os cuidados pra dor lombar crônica.",
+   "top": "Pra dor lombar crônica, a OMS inclui",
+   "num": "EXERCÍCIO",
+   "txt": "orientado, entre os cuidados",
+   "fonte": "Organização Mundial da Saúde, 2023",
+   "em": "exercicio",
+   "ex": "caminhar"
+  },
+  {
+   "t": "ex",
+   "n": "Faça quatro apoios: estique um braço e a perna contrária. Seis de cada lado, sem balançar.",
+   "ex": "passaro",
+   "top": "QUATRO APOIOS",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, inseto morto: lombar no chão, desça uma perna e o braço contrário.",
+   "ex": "inseto",
+   "top": "INSETO MORTO",
+   "nota": "lombar no chão",
+   "em": "lombar"
+  },
+  {
+   "t": "ex",
+   "n": "E caminhe. Dez minutos já tiram a ferrugem.",
+   "ex": "caminhar",
+   "top": "CAMINHE",
+   "num": "10 MINUTOS"
+  },
+  {
+   "t": "parte",
+   "n": "Dor que desce pela perna, formigamento, fraqueza ou dor depois de uma queda? Procure um médico.",
+   "parte": "coluna",
+   "humor": "dor",
+   "top": "SINAIS DE ALERTA"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem vive com dor nas costas e siga a Treino na Sala!",
+   "top": "MANDE PRA ALGUÉM",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que a OMS inclui exercício orientado entre os cuidados pra dor lombar crônica? 🦴\n\nTrês movimentos leves:\nQuatro apoios: 6 de cada lado\nInseto morto: 6 de cada lado\nCaminhada: 10 minutos\n\nDor que desce pela perna, formigamento, fraqueza ou dor depois de queda? Procure um médico antes de treinar.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#dornascostas #coluna #treinoemcasa #lombar #saude",
+ "tags": "#dornascostas #coluna #treinoemcasa #lombar #saude",
+ "tema": 1,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/17-coluna-fala.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   3.9385260000000244
+  ],
+  [
+   4.38852600000007,
+   10.807665000000043
+  ],
+  [
+   11.257665000000088,
+   17.29705300000012
+  ],
+  [
+   17.74705300000005,
+   24.403016999999977
+  ],
+  [
+   24.853017000000023,
+   30.656667999999968
+  ],
+  [
+   31.106668000000013,
+   33.593176000000085
+  ],
+  [
+   34.04317600000013,
+   40.940477000000215
+  ],
+  [
+   41.390477000000146,
+   45.227348000000234
+  ]
+ ],
+ "total": 1402,
+ "inicios": [
+  0,
+  127,
+  333,
+  528,
+  741,
+  929,
+  1017,
+  1237
+ ],
+ "palavras": [
+  [
+   "Ai!",
+   2,
+   9
+  ],
+  [
+   "Eu",
+   20,
+   25
+  ],
+  [
+   "sou",
+   25,
+   29
+  ],
+  [
+   "a",
+   29,
+   34
+  ],
+  [
+   "sua",
+   34,
+   40
+  ],
+  [
+   "coluna.",
+   40,
+   58
+  ],
+  [
+   "E",
+   58,
+   68
+  ],
+  [
+   "eu",
+   68,
+   71
+  ],
+  [
+   "não",
+   71,
+   74
+  ],
+  [
+   "aguento",
+   74,
+   89
+  ],
+  [
+   "mais",
+   89,
+   95
+  ],
+  [
+   "esse",
+   95,
+   103
+  ],
+  [
+   "sofá!",
+   103,
+   117
+  ],
+  [
+   "Quando",
+   132,
+   136
+  ],
+  [
+   "a",
+   136,
+   142
+  ],
+  [
+   "dor",
+   142,
+   146
+  ],
+  [
+   "chega,",
+   146,
+   163
+  ],
+  [
+   "você",
+   170,
+   176
+  ],
+  [
+   "corre",
+   176,
+   187
+  ],
+  [
+   "pra",
+   187,
+   194
+  ],
+  [
+   "cama.",
+   194,
+   205
+  ],
+  [
+   "Mas,",
+   220,
+   228
+  ],
+  [
+   "na",
+   228,
+   232
+  ],
+  [
+   "maioria",
+   232,
+   242
+  ],
+  [
+   "das",
+   242,
+   252
+  ],
+  [
+   "vezes,",
+   252,
+   266
+  ],
+  [
+   "eu",
+   274,
+   277
+  ],
+  [
+   "gosto",
+   277,
+   287
+  ],
+  [
+   "mesmo",
+   287,
+   298
+  ],
+  [
+   "é",
+   298,
+   303
+  ],
+  [
+   "de",
+   303,
+   305
+  ],
+  [
+   "movimento.",
+   305,
+   316
+  ],
+  [
+   "A",
+   338,
+   341
+  ],
+  [
+   "Organização",
+   341,
+   358
+  ],
+  [
+   "Mundial",
+   358,
+   374
+  ],
+  [
+   "da",
+   374,
+   379
+  ],
+  [
+   "Saúde",
+   379,
+   394
+  ],
+  [
+   "inclui",
+   394,
+   416
+  ],
+  [
+   "exercício",
+   416,
+   429
+  ],
+  [
+   "orientado",
+   429,
+   446
+  ],
+  [
+   "entre",
+   446,
+   454
+  ],
+  [
+   "os",
+   454,
+   458
+  ],
+  [
+   "cuidados",
+   458,
+   473
+  ],
+  [
+   "pra",
+   473,
+   481
+  ],
+  [
+   "dor",
+   481,
+   487
+  ],
+  [
+   "lombar",
+   487,
+   498
+  ],
+  [
+   "crônica.",
+   498,
+   517
+  ],
+  [
+   "Faça",
+   532,
+   538
+  ],
+  [
+   "quatro",
+   538,
+   552
+  ],
+  [
+   "apoios:",
+   552,
+   570
+  ],
+  [
+   "estique",
+   570,
+   590
+  ],
+  [
+   "um",
+   590,
+   596
+  ],
+  [
+   "braço",
+   596,
+   607
+  ],
+  [
+   "e",
+   607,
+   611
+  ],
+  [
+   "a",
+   611,
+   614
+  ],
+  [
+   "perna",
+   614,
+   622
+  ],
+  [
+   "contrária.",
+   622,
+   640
+  ],
+  [
+   "Seis",
+   659,
+   671
+  ],
+  [
+   "de",
+   671,
+   676
+  ],
+  [
+   "cada",
+   676,
+   686
+  ],
+  [
+   "lado,",
+   686,
+   700
+  ],
+  [
+   "sem",
+   700,
+   711
+  ],
+  [
+   "balançar.",
+   711,
+   733
+  ],
+  [
+   "Depois,",
+   746,
+   757
+  ],
+  [
+   "inseto",
+   770,
+   778
+  ],
+  [
+   "morto:",
+   778,
+   794
+  ],
+  [
+   "lombar",
+   794,
+   823
+  ],
+  [
+   "no",
+   823,
+   828
+  ],
+  [
+   "chão,",
+   828,
+   845
+  ],
+  [
+   "desça",
+   850,
+   865
+  ],
+  [
+   "uma",
+   865,
+   868
+  ],
+  [
+   "perna",
+   868,
+   883
+  ],
+  [
+   "e",
+   883,
+   886
+  ],
+  [
+   "o",
+   886,
+   889
+  ],
+  [
+   "braço",
+   889,
+   899
+  ],
+  [
+   "contrário.",
+   899,
+   920
+  ],
+  [
+   "E",
+   933,
+   935
+  ],
+  [
+   "caminhe.",
+   935,
+   952
+  ],
+  [
+   "Dez",
+   955,
+   960
+  ],
+  [
+   "minutos",
+   960,
+   969
+  ],
+  [
+   "já",
+   969,
+   977
+  ],
+  [
+   "tiram",
+   977,
+   989
+  ],
+  [
+   "a",
+   989,
+   992
+  ],
+  [
+   "ferrugem.",
+   992,
+   1007
+  ],
+  [
+   "Dor",
+   1021,
+   1025
+  ],
+  [
+   "que",
+   1025,
+   1028
+  ],
+  [
+   "desce",
+   1028,
+   1036
+  ],
+  [
+   "pela",
+   1036,
+   1043
+  ],
+  [
+   "perna,",
+   1043,
+   1062
+  ],
+  [
+   "formigamento,",
+   1067,
+   1090
+  ],
+  [
+   "fraqueza",
+   1103,
+   1130
+  ],
+  [
+   "ou",
+   1130,
+   1139
+  ],
+  [
+   "dor",
+   1139,
+   1145
+  ],
+  [
+   "depois",
+   1145,
+   1155
+  ],
+  [
+   "de",
+   1155,
+   1160
+  ],
+  [
+   "uma",
+   1160,
+   1163
+  ],
+  [
+   "queda?",
+   1163,
+   1174
+  ],
+  [
+   "Procure",
+   1194,
+   1207
+  ],
+  [
+   "um",
+   1207,
+   1210
+  ],
+  [
+   "médico.",
+   1210,
+   1222
+  ],
+  [
+   "Mande",
+   1242,
+   1247
+  ],
+  [
+   "pra",
+   1247,
+   1253
+  ],
+  [
+   "quem",
+   1253,
+   1258
+  ],
+  [
+   "vive",
+   1258,
+   1265
+  ],
+  [
+   "com",
+   1265,
+   1271
+  ],
+  [
+   "dor",
+   1271,
+   1277
+  ],
+  [
+   "nas",
+   1277,
+   1281
+  ],
+  [
+   "costas",
+   1281,
+   1301
+  ],
+  [
+   "e",
+   1301,
+   1307
+  ],
+  [
+   "siga",
+   1307,
+   1322
+  ],
+  [
+   "a",
+   1322,
+   1325
+  ],
+  [
+   "Treino",
+   1325,
+   1335
+  ],
+  [
+   "na",
+   1335,
+   1339
+  ],
+  [
+   "Sala!",
+   1339,
+   1351
+  ]
+ ]
+}

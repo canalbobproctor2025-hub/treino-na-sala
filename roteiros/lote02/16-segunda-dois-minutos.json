@@ -1,0 +1,650 @@
+{
+ "nome": "segunda-dois-minutos",
+ "capa": {
+  "selo": "COMECE HOJE",
+  "l1": "SÓ 2",
+  "l2": "MINUTOS",
+  "fundo": "azul",
+  "ex": "marcha"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Segunda-feira, dia oficial de começar e desistir na quarta. Desta vez, vai ser diferente!",
+   "top": "DIA DE COMEÇAR",
+   "gesto": "cintura",
+   "gesto2": "forte",
+   "sofa": "folgado",
+   "balao": "Te vejo na quarta",
+   "bem": "quarta"
+  },
+  {
+   "t": "numero",
+   "n": "Um estudo acompanhou pessoas criando um hábito. Em média, levou sessenta e seis dias.",
+   "top": "Um hábito levou, em média",
+   "num": "66 DIAS",
+   "txt": "com muita variação entre as pessoas",
+   "fonte": "Lally e colegas, 2010 (96 pessoas)",
+   "em": "sessenta",
+   "parte": "cerebro"
+  },
+  {
+   "t": "parte",
+   "n": "Eu sou o seu cérebro. Se você me pedir uma hora de treino todo dia, eu vou fugir!",
+   "parte": "cerebro",
+   "humor": "bravo",
+   "top": "UMA HORA? NÃO!",
+   "balao": "Tô fora!",
+   "bem": "fugir"
+  },
+  {
+   "t": "parte",
+   "n": "Mas dois minutos? Aí eu topo. O segredo é ser fácil demais pra dizer não.",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "top": "2 MINUTOS? TOPO",
+   "sofa": "susto",
+   "balao": "Ei, cérebro!",
+   "bem": "topo"
+  },
+  {
+   "t": "ex",
+   "n": "Hoje, faça um minuto de agachamento.",
+   "ex": "agachamento",
+   "top": "MINUTO 1",
+   "nota": "agachamento",
+   "em": "agachamento"
+  },
+  {
+   "t": "ex",
+   "n": "E um minuto de marcha. Pronto, acabou!",
+   "ex": "marcha",
+   "top": "MINUTO 2",
+   "nota": "marcha",
+   "em": "marcha"
+  },
+  {
+   "t": "nina",
+   "n": "Faça sempre no mesmo horário, como depois de escovar os dentes. Perdeu um dia? Volte no outro.",
+   "top": "MESMO HORÁRIO",
+   "gesto": "aponta",
+   "sofa": "derrotado",
+   "balao": "Funcionou...",
+   "bem": "volte"
+  },
+  {
+   "t": "fim",
+   "n": "Comente dia um e siga a Treino na Sala. Amanhã tem mais!",
+   "top": "COMENTE: DIA 1",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que um hábito levou, em média, 66 dias pra pegar num estudo famoso? 📅\n\nE variou muito de pessoa pra pessoa. Por isso, comece tão fácil que não dê pra dizer não.\n\nHoje: 1 minuto de agachamento + 1 minuto de marcha, sempre no mesmo horário. Perdeu um dia? Volte no outro.\n\nComenta DIA 1 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#segundafeira #habito #treinoemcasa #motivacao #comecehoje",
+ "tags": "#segundafeira #habito #treinoemcasa #motivacao #comecehoje",
+ "tema": 0,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/16-segunda-dois-minutos.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   5.219275000000039
+  ],
+  [
+   5.669275000000084,
+   10.791406000000052
+  ],
+  [
+   11.241406000000097,
+   16.097597000000064
+  ],
+  [
+   16.547596999999996,
+   21.93526099999997
+  ],
+  [
+   22.385261000000014,
+   24.673651000000064
+  ],
+  [
+   25.12365100000011,
+   27.603379000000132
+  ],
+  [
+   28.053379000000177,
+   35.100296000000185
+  ],
+  [
+   35.55029600000012,
+   39.28752900000018
+  ]
+ ],
+ "total": 1224,
+ "inicios": [
+  0,
+  166,
+  333,
+  492,
+  667,
+  749,
+  837,
+  1062
+ ],
+ "palavras": [
+  [
+   "Segunda-feira,",
+   2,
+   26
+  ],
+  [
+   "dia",
+   26,
+   29
+  ],
+  [
+   "oficial",
+   29,
+   38
+  ],
+  [
+   "de",
+   38,
+   46
+  ],
+  [
+   "começar",
+   46,
+   56
+  ],
+  [
+   "e",
+   56,
+   62
+  ],
+  [
+   "desistir",
+   62,
+   79
+  ],
+  [
+   "na",
+   79,
+   83
+  ],
+  [
+   "quarta.",
+   83,
+   96
+  ],
+  [
+   "Desta",
+   106,
+   112
+  ],
+  [
+   "vez,",
+   112,
+   118
+  ],
+  [
+   "vai",
+   121,
+   122
+  ],
+  [
+   "ser",
+   122,
+   127
+  ],
+  [
+   "diferente!",
+   127,
+   145
+  ],
+  [
+   "Um",
+   170,
+   173
+  ],
+  [
+   "estudo",
+   173,
+   182
+  ],
+  [
+   "acompanhou",
+   182,
+   197
+  ],
+  [
+   "pessoas",
+   197,
+   206
+  ],
+  [
+   "criando",
+   206,
+   221
+  ],
+  [
+   "um",
+   221,
+   226
+  ],
+  [
+   "hábito.",
+   226,
+   238
+  ],
+  [
+   "Em",
+   250,
+   255
+  ],
+  [
+   "média,",
+   255,
+   266
+  ],
+  [
+   "levou",
+   269,
+   277
+  ],
+  [
+   "sessenta",
+   277,
+   283
+  ],
+  [
+   "e",
+   283,
+   288
+  ],
+  [
+   "seis",
+   288,
+   293
+  ],
+  [
+   "dias.",
+   293,
+   317
+  ],
+  [
+   "Eu",
+   337,
+   340
+  ],
+  [
+   "sou",
+   340,
+   347
+  ],
+  [
+   "o",
+   347,
+   352
+  ],
+  [
+   "seu",
+   352,
+   353
+  ],
+  [
+   "cérebro.",
+   353,
+   369
+  ],
+  [
+   "Se",
+   380,
+   382
+  ],
+  [
+   "você",
+   382,
+   388
+  ],
+  [
+   "me",
+   388,
+   392
+  ],
+  [
+   "pedir",
+   392,
+   398
+  ],
+  [
+   "uma",
+   398,
+   406
+  ],
+  [
+   "hora",
+   406,
+   415
+  ],
+  [
+   "de",
+   415,
+   419
+  ],
+  [
+   "treino",
+   419,
+   427
+  ],
+  [
+   "todo",
+   427,
+   437
+  ],
+  [
+   "dia,",
+   437,
+   454
+  ],
+  [
+   "eu",
+   463,
+   467
+  ],
+  [
+   "vou",
+   467,
+   470
+  ],
+  [
+   "fugir!",
+   470,
+   482
+  ],
+  [
+   "Mas",
+   496,
+   502
+  ],
+  [
+   "dois",
+   502,
+   508
+  ],
+  [
+   "minutos?",
+   508,
+   523
+  ],
+  [
+   "Aí",
+   545,
+   551
+  ],
+  [
+   "eu",
+   551,
+   556
+  ],
+  [
+   "topo.",
+   556,
+   571
+  ],
+  [
+   "O",
+   578,
+   582
+  ],
+  [
+   "segredo",
+   582,
+   595
+  ],
+  [
+   "é",
+   595,
+   599
+  ],
+  [
+   "ser",
+   599,
+   604
+  ],
+  [
+   "fácil",
+   604,
+   616
+  ],
+  [
+   "demais",
+   616,
+   629
+  ],
+  [
+   "pra",
+   629,
+   636
+  ],
+  [
+   "dizer",
+   636,
+   644
+  ],
+  [
+   "não.",
+   644,
+   656
+  ],
+  [
+   "Hoje,",
+   672,
+   680
+  ],
+  [
+   "faça",
+   689,
+   695
+  ],
+  [
+   "um",
+   695,
+   701
+  ],
+  [
+   "minuto",
+   701,
+   715
+  ],
+  [
+   "de",
+   715,
+   719
+  ],
+  [
+   "agachamento.",
+   719,
+   734
+  ],
+  [
+   "E",
+   754,
+   757
+  ],
+  [
+   "um",
+   757,
+   762
+  ],
+  [
+   "minuto",
+   762,
+   770
+  ],
+  [
+   "de",
+   770,
+   775
+  ],
+  [
+   "marcha.",
+   775,
+   788
+  ],
+  [
+   "Pronto,",
+   797,
+   807
+  ],
+  [
+   "acabou!",
+   812,
+   818
+  ],
+  [
+   "Faça",
+   842,
+   849
+  ],
+  [
+   "sempre",
+   849,
+   859
+  ],
+  [
+   "no",
+   859,
+   865
+  ],
+  [
+   "mesmo",
+   865,
+   875
+  ],
+  [
+   "horário,",
+   875,
+   895
+  ],
+  [
+   "como",
+   905,
+   907
+  ],
+  [
+   "depois",
+   907,
+   918
+  ],
+  [
+   "de",
+   918,
+   923
+  ],
+  [
+   "escovar",
+   923,
+   936
+  ],
+  [
+   "os",
+   936,
+   939
+  ],
+  [
+   "dentes.",
+   939,
+   957
+  ],
+  [
+   "Perdeu",
+   968,
+   982
+  ],
+  [
+   "um",
+   982,
+   985
+  ],
+  [
+   "dia?",
+   985,
+   994
+  ],
+  [
+   "Volte",
+   1020,
+   1032
+  ],
+  [
+   "no",
+   1032,
+   1037
+  ],
+  [
+   "outro.",
+   1037,
+   1049
+  ],
+  [
+   "Comente",
+   1067,
+   1076
+  ],
+  [
+   "dia",
+   1076,
+   1084
+  ],
+  [
+   "um",
+   1084,
+   1091
+  ],
+  [
+   "e",
+   1091,
+   1098
+  ],
+  [
+   "siga",
+   1098,
+   1105
+  ],
+  [
+   "a",
+   1105,
+   1107
+  ],
+  [
+   "Treino",
+   1107,
+   1113
+  ],
+  [
+   "na",
+   1113,
+   1117
+  ],
+  [
+   "Sala.",
+   1117,
+   1130
+  ],
+  [
+   "Amanhã",
+   1138,
+   1150
+  ],
+  [
+   "tem",
+   1150,
+   1156
+  ],
+  [
+   "mais!",
+   1156,
+   1168
+  ]
+ ]
+}

@@ -24,6 +24,7 @@ jobs:
       IG_NUVEM: "1"
       IG_MODO: facebook
       # HORARIOS: "08:00,11:30,14:00,18:00,21:00"   # descomente para mudar os horários
+      INICIO: "2026-12-18 08:00"   # antes desta data o relógio espera sem postar
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       GH_TOKEN: ${{ github.token }}

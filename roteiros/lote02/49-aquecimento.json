@@ -1,0 +1,527 @@
+{
+ "nome": "aquecimento",
+ "capa": {
+  "selo": "ANTES DE TREINAR",
+  "l1": "AQUEÇA EM",
+  "l2": "2 MINUTOS",
+  "fundo": "azul",
+  "ex": "polichinelo"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você começa o treino assim, do nada? Então pare tudo!",
+   "ex": "agachamento",
+   "top": "DO NADA?",
+   "marca": "erro",
+   "nota": "falta aquecer",
+   "em": "pare"
+  },
+  {
+   "t": "parte",
+   "n": "Eu estava dormindo! Me dá dois minutos pra acordar.",
+   "parte": "musculo",
+   "humor": "sono",
+   "humor2": "feliz",
+   "em2": "minutos",
+   "top": "EU ESTAVA DORMINDO",
+   "balao": "2 minutinhos",
+   "bem": "acordar"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta segundos de marcha, balançando os braços.",
+   "ex": "marcha",
+   "top": "1. MARCHA",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta de polichinelo. Se preferir sem pulo, abra uma perna de cada vez.",
+   "ex": "polichinelo",
+   "top": "2. POLICHINELO",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta de agachamento, descendo cada vez um pouco mais.",
+   "ex": "agachamento",
+   "top": "3. AGACHAMENTO",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "E trinta de flexão na parede. Pronto!",
+   "ex": "flexaoParede",
+   "top": "4. FLEXÃO NA PAREDE",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "nina",
+   "n": "E o alongamento parado? Deixe pro final. Antes, o corpo prefere movimento.",
+   "top": "E O ALONGAMENTO?",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu nunca aqueço",
+   "bem": "movimento"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra fazer antes de todo treino e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que 2 minutos de movimento já preparam o corpo pro treino? 🔥\n\n30 segundos de cada:\n1. Marcha com os braços\n2. Polichinelo (ou sem pulo)\n3. Agachamento, descendo aos poucos\n4. Flexão na parede\n\nAlongamento parado e demorado? Deixe pro final.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#aquecimento #treinoemcasa #polichinelo #exercicioemcasa #dicadetreino",
+ "tags": "#aquecimento #treinoemcasa #polichinelo #exercicioemcasa #dicadetreino",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/49-aquecimento.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.6811569999999847
+  ],
+  [
+   4.131156999999803,
+   7.316304999999829
+  ],
+  [
+   7.766305000000102,
+   10.743652000000111
+  ],
+  [
+   11.193651999999929,
+   16.03299399999969
+  ],
+  [
+   16.482993999999962,
+   19.610568000000058
+  ],
+  [
+   20.060567999999876,
+   22.514059999999972
+  ],
+  [
+   22.964060000000245,
+   28.226328000000194
+  ],
+  [
+   28.676328000000012,
+   32.28972900000008
+  ]
+ ],
+ "total": 1014,
+ "inicios": [
+  0,
+  119,
+  228,
+  331,
+  490,
+  597,
+  684,
+  856
+ ],
+ "palavras": [
+  [
+   "Você",
+   2,
+   7
+  ],
+  [
+   "começa",
+   7,
+   17
+  ],
+  [
+   "o",
+   17,
+   22
+  ],
+  [
+   "treino",
+   22,
+   29
+  ],
+  [
+   "assim,",
+   29,
+   38
+  ],
+  [
+   "do",
+   47,
+   51
+  ],
+  [
+   "nada?",
+   51,
+   62
+  ],
+  [
+   "Então",
+   75,
+   83
+  ],
+  [
+   "pare",
+   83,
+   91
+  ],
+  [
+   "tudo!",
+   91,
+   106
+  ],
+  [
+   "Eu",
+   124,
+   127
+  ],
+  [
+   "estava",
+   127,
+   136
+  ],
+  [
+   "dormindo!",
+   136,
+   154
+  ],
+  [
+   "Me",
+   163,
+   169
+  ],
+  [
+   "dá",
+   169,
+   173
+  ],
+  [
+   "dois",
+   173,
+   184
+  ],
+  [
+   "minutos",
+   184,
+   197
+  ],
+  [
+   "pra",
+   197,
+   203
+  ],
+  [
+   "acordar.",
+   203,
+   219
+  ],
+  [
+   "Trinta",
+   233,
+   241
+  ],
+  [
+   "segundos",
+   241,
+   254
+  ],
+  [
+   "de",
+   254,
+   262
+  ],
+  [
+   "marcha,",
+   262,
+   275
+  ],
+  [
+   "balançando",
+   278,
+   298
+  ],
+  [
+   "os",
+   298,
+   302
+  ],
+  [
+   "braços.",
+   302,
+   316
+  ],
+  [
+   "Trinta",
+   337,
+   344
+  ],
+  [
+   "de",
+   344,
+   350
+  ],
+  [
+   "polichinelo.",
+   350,
+   370
+  ],
+  [
+   "Se",
+   383,
+   386
+  ],
+  [
+   "preferir",
+   386,
+   399
+  ],
+  [
+   "sem",
+   399,
+   404
+  ],
+  [
+   "pulo,",
+   404,
+   419
+  ],
+  [
+   "abra",
+   419,
+   430
+  ],
+  [
+   "uma",
+   430,
+   436
+  ],
+  [
+   "perna",
+   436,
+   446
+  ],
+  [
+   "de",
+   446,
+   451
+  ],
+  [
+   "cada",
+   451,
+   461
+  ],
+  [
+   "vez.",
+   461,
+   473
+  ],
+  [
+   "Trinta",
+   494,
+   502
+  ],
+  [
+   "de",
+   502,
+   507
+  ],
+  [
+   "agachamento,",
+   507,
+   525
+  ],
+  [
+   "descendo",
+   531,
+   544
+  ],
+  [
+   "cada",
+   544,
+   551
+  ],
+  [
+   "vez",
+   551,
+   561
+  ],
+  [
+   "um",
+   561,
+   566
+  ],
+  [
+   "pouco",
+   566,
+   574
+  ],
+  [
+   "mais.",
+   574,
+   583
+  ],
+  [
+   "E",
+   602,
+   605
+  ],
+  [
+   "trinta",
+   605,
+   617
+  ],
+  [
+   "de",
+   617,
+   623
+  ],
+  [
+   "flexão",
+   623,
+   636
+  ],
+  [
+   "na",
+   636,
+   640
+  ],
+  [
+   "parede.",
+   640,
+   653
+  ],
+  [
+   "Pronto!",
+   660,
+   671
+  ],
+  [
+   "E",
+   689,
+   691
+  ],
+  [
+   "o",
+   691,
+   694
+  ],
+  [
+   "alongamento",
+   694,
+   710
+  ],
+  [
+   "parado?",
+   710,
+   727
+  ],
+  [
+   "Deixe",
+   744,
+   749
+  ],
+  [
+   "pro",
+   749,
+   756
+  ],
+  [
+   "final.",
+   756,
+   762
+  ],
+  [
+   "Antes,",
+   782,
+   793
+  ],
+  [
+   "o",
+   799,
+   800
+  ],
+  [
+   "corpo",
+   800,
+   808
+  ],
+  [
+   "prefere",
+   808,
+   822
+  ],
+  [
+   "movimento.",
+   822,
+   836
+  ],
+  [
+   "Salve",
+   860,
+   866
+  ],
+  [
+   "pra",
+   866,
+   872
+  ],
+  [
+   "fazer",
+   872,
+   881
+  ],
+  [
+   "antes",
+   881,
+   890
+  ],
+  [
+   "de",
+   890,
+   896
+  ],
+  [
+   "todo",
+   896,
+   902
+  ],
+  [
+   "treino",
+   906,
+   919
+  ],
+  [
+   "e",
+   919,
+   928
+  ],
+  [
+   "siga",
+   928,
+   940
+  ],
+  [
+   "a",
+   940,
+   943
+  ],
+  [
+   "Treino",
+   943,
+   950
+  ],
+  [
+   "na",
+   950,
+   953
+  ],
+  [
+   "Sala!",
+   953,
+   963
+  ]
+ ]
+}

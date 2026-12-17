@@ -1,0 +1,639 @@
+{
+ "nome": "teste-flexoes",
+ "capa": {
+  "selo": "TESTE RÁPIDO",
+  "l1": "QUANTAS",
+  "l2": "VOCÊ FAZ?",
+  "fundo": "coral",
+  "ex": "flexao"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Quantas flexões você faz sem parar? Esse número diz muito sobre o seu preparo!",
+   "ex": "flexao",
+   "top": "QUANTAS VOCÊ FAZ?",
+   "conta": true,
+   "ciclo": 34
+  },
+  {
+   "t": "numero",
+   "n": "Pesquisadores acompanharam mais de mil bombeiros por dez anos.",
+   "top": "Eles acompanharam",
+   "num": "1.104",
+   "txt": "bombeiros por 10 anos",
+   "fonte": "Yang e colegas, JAMA Network Open, 2019",
+   "em": "mil",
+   "ex": "caminhar"
+  },
+  {
+   "t": "barras",
+   "n": "Quem fazia mais de quarenta flexões teve bem menos problemas no coração do que quem fazia menos de dez.",
+   "top": "Problemas no coração em 10 anos",
+   "itens": [
+    [
+     "Menos de 10 flexões",
+     100,
+     "mais casos"
+    ],
+    [
+     "Mais de 40 flexões",
+     4,
+     "96% menos"
+    ]
+   ],
+   "fonte": "Yang e colegas, 2019. Só homens ativos; mostra ligação, não causa",
+   "ems": [
+    "fazia",
+    "quarenta"
+   ],
+   "parte": "coracao"
+  },
+  {
+   "t": "nina",
+   "n": "Calma! Isso não quer dizer que flexão cura o coração. Ela mostra como está o seu preparo.",
+   "top": "CALMA!",
+   "gesto": "cintura",
+   "sofa": "susto",
+   "balao": "Ufa...",
+   "bem": "ela"
+  },
+  {
+   "t": "ex",
+   "n": "Faça o teste hoje. Não sai nenhuma? Comece de joelhos ou com as mãos no sofá.",
+   "ex": "flexaoJoelho",
+   "top": "NÃO SAI NENHUMA?",
+   "nota": "comece de joelhos",
+   "em": "comece"
+  },
+  {
+   "t": "ex",
+   "n": "Anote o número, treine três vezes por semana e repita daqui a trinta dias.",
+   "ex": "flexao",
+   "top": "REPITA EM 30 DIAS",
+   "nota": "anote o seu número",
+   "em": "anote",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Comente quantas você fez, sem mentir, e siga a Treino na Sala!",
+   "top": "COMENTE O SEU NÚMERO",
+   "em": "comente",
+   "bem": "siga",
+   "balao": "Eu fiz zero"
+  }
+ ],
+ "legenda": "Você sabia que o número de flexões foi ligado à saúde do coração? 💪\n\nEm 1.104 bombeiros acompanhados por 10 anos, quem fazia mais de 40 flexões teve bem menos problemas cardíacos do que quem fazia menos de 10. O estudo mostra uma ligação, não uma causa, e só teve homens ativos.\n\nComo usar: faça o teste hoje, anote, treine 3 vezes por semana e repita em 30 dias.\n\nQuantas você fez? Comenta sem mentir 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#flexao #teste #treinoemcasa #coracao #desafio",
+ "tags": "#flexao #teste #treinoemcasa #coracao #desafio",
+ "tema": 0,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/06-teste-flexoes.mp3",
+ "falas": [
+  [
+   0.07999999999998408,
+   6.664286000000004
+  ],
+  [
+   7.114285999999993,
+   10.924807999999985
+  ],
+  [
+   11.374807999999916,
+   17.962358999999935
+  ],
+  [
+   18.412358999999924,
+   24.51972799999993
+  ],
+  [
+   24.96972799999986,
+   29.81798199999986
+  ],
+  [
+   30.267981999999847,
+   35.79650799999985
+  ],
+  [
+   36.24650799999978,
+   40.31115699999975
+  ]
+ ],
+ "total": 1254,
+ "inicios": [
+  0,
+  209,
+  337,
+  548,
+  745,
+  904,
+  1083
+ ],
+ "palavras": [
+  [
+   "Quantas",
+   2,
+   10
+  ],
+  [
+   "flexões",
+   10,
+   32
+  ],
+  [
+   "você",
+   32,
+   40
+  ],
+  [
+   "faz",
+   40,
+   48
+  ],
+  [
+   "sem",
+   48,
+   53
+  ],
+  [
+   "parar?",
+   53,
+   61
+  ],
+  [
+   "Esse",
+   83,
+   90
+  ],
+  [
+   "número",
+   90,
+   101
+  ],
+  [
+   "diz",
+   101,
+   110
+  ],
+  [
+   "muito",
+   110,
+   127
+  ],
+  [
+   "sobre",
+   127,
+   136
+  ],
+  [
+   "o",
+   136,
+   139
+  ],
+  [
+   "seu",
+   139,
+   181
+  ],
+  [
+   "preparo!",
+   181,
+   199
+  ],
+  [
+   "Pesquisadores",
+   213,
+   230
+  ],
+  [
+   "acompanharam",
+   230,
+   254
+  ],
+  [
+   "mais",
+   254,
+   263
+  ],
+  [
+   "de",
+   263,
+   269
+  ],
+  [
+   "mil",
+   269,
+   279
+  ],
+  [
+   "bombeiros",
+   279,
+   294
+  ],
+  [
+   "por",
+   294,
+   301
+  ],
+  [
+   "dez",
+   301,
+   308
+  ],
+  [
+   "anos.",
+   308,
+   322
+  ],
+  [
+   "Quem",
+   341,
+   344
+  ],
+  [
+   "fazia",
+   344,
+   358
+  ],
+  [
+   "mais",
+   358,
+   367
+  ],
+  [
+   "de",
+   367,
+   373
+  ],
+  [
+   "quarenta",
+   373,
+   386
+  ],
+  [
+   "flexões",
+   386,
+   411
+  ],
+  [
+   "teve",
+   411,
+   424
+  ],
+  [
+   "bem",
+   424,
+   434
+  ],
+  [
+   "menos",
+   434,
+   445
+  ],
+  [
+   "problemas",
+   445,
+   456
+  ],
+  [
+   "no",
+   456,
+   463
+  ],
+  [
+   "coração",
+   463,
+   477
+  ],
+  [
+   "do",
+   477,
+   488
+  ],
+  [
+   "que",
+   488,
+   491
+  ],
+  [
+   "quem",
+   491,
+   496
+  ],
+  [
+   "fazia",
+   496,
+   508
+  ],
+  [
+   "menos",
+   508,
+   517
+  ],
+  [
+   "de",
+   517,
+   523
+  ],
+  [
+   "dez.",
+   523,
+   539
+  ],
+  [
+   "Calma!",
+   552,
+   567
+  ],
+  [
+   "Isso",
+   581,
+   587
+  ],
+  [
+   "não",
+   587,
+   592
+  ],
+  [
+   "quer",
+   592,
+   598
+  ],
+  [
+   "dizer",
+   598,
+   607
+  ],
+  [
+   "que",
+   607,
+   610
+  ],
+  [
+   "flexão",
+   610,
+   623
+  ],
+  [
+   "cura",
+   623,
+   637
+  ],
+  [
+   "o",
+   637,
+   639
+  ],
+  [
+   "coração.",
+   639,
+   653
+  ],
+  [
+   "Ela",
+   671,
+   679
+  ],
+  [
+   "mostra",
+   679,
+   689
+  ],
+  [
+   "como",
+   689,
+   702
+  ],
+  [
+   "está",
+   702,
+   710
+  ],
+  [
+   "o",
+   710,
+   713
+  ],
+  [
+   "seu",
+   713,
+   716
+  ],
+  [
+   "preparo.",
+   716,
+   736
+  ],
+  [
+   "Faça",
+   749,
+   754
+  ],
+  [
+   "o",
+   754,
+   757
+  ],
+  [
+   "teste",
+   757,
+   761
+  ],
+  [
+   "hoje.",
+   761,
+   779
+  ],
+  [
+   "Não",
+   788,
+   791
+  ],
+  [
+   "sai",
+   791,
+   796
+  ],
+  [
+   "nenhuma?",
+   796,
+   809
+  ],
+  [
+   "Comece",
+   826,
+   838
+  ],
+  [
+   "de",
+   838,
+   844
+  ],
+  [
+   "joelhos",
+   844,
+   860
+  ],
+  [
+   "ou",
+   860,
+   865
+  ],
+  [
+   "com",
+   865,
+   868
+  ],
+  [
+   "as",
+   868,
+   872
+  ],
+  [
+   "mãos",
+   872,
+   879
+  ],
+  [
+   "no",
+   879,
+   881
+  ],
+  [
+   "sofá.",
+   881,
+   895
+  ],
+  [
+   "Anote",
+   908,
+   922
+  ],
+  [
+   "o",
+   922,
+   926
+  ],
+  [
+   "número,",
+   926,
+   937
+  ],
+  [
+   "treine",
+   949,
+   959
+  ],
+  [
+   "três",
+   959,
+   973
+  ],
+  [
+   "vezes",
+   973,
+   986
+  ],
+  [
+   "por",
+   986,
+   994
+  ],
+  [
+   "semana",
+   994,
+   1009
+  ],
+  [
+   "e",
+   1009,
+   1020
+  ],
+  [
+   "repita",
+   1020,
+   1032
+  ],
+  [
+   "daqui",
+   1032,
+   1039
+  ],
+  [
+   "a",
+   1039,
+   1043
+  ],
+  [
+   "trinta",
+   1043,
+   1054
+  ],
+  [
+   "dias.",
+   1054,
+   1068
+  ],
+  [
+   "Comente",
+   1087,
+   1094
+  ],
+  [
+   "quantas",
+   1094,
+   1106
+  ],
+  [
+   "você",
+   1106,
+   1114
+  ],
+  [
+   "fez,",
+   1114,
+   1126
+  ],
+  [
+   "sem",
+   1126,
+   1139
+  ],
+  [
+   "mentir,",
+   1139,
+   1156
+  ],
+  [
+   "e",
+   1156,
+   1168
+  ],
+  [
+   "siga",
+   1168,
+   1178
+  ],
+  [
+   "a",
+   1178,
+   1181
+  ],
+  [
+   "Treino",
+   1181,
+   1188
+  ],
+  [
+   "na",
+   1188,
+   1192
+  ],
+  [
+   "Sala!",
+   1192,
+   1204
+  ]
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "nome": "forca-aos-90",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "ELES TINHAM",
+  "l2": "90 ANOS",
+  "fundo": "coral",
+  "parte": "musculo",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Você acha que está velho pra ganhar músculo? Então escute esta história!",
+   "top": "VELHO PRA ISSO?",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Já passou da idade",
+   "bem": "velho"
+  },
+  {
+   "t": "numero",
+   "n": "Dez idosos de um asilo, com noventa anos em média, começaram a treinar força.",
+   "top": "Idade média",
+   "num": "90 ANOS",
+   "txt": "moradores de um asilo",
+   "fonte": "Fiatarone e colegas, JAMA, 1990 (10 idosos)",
+   "em": "noventa",
+   "ex": "sentarLevantar"
+  },
+  {
+   "t": "numero",
+   "n": "Em oito semanas, a força das pernas quase triplicou!",
+   "top": "Força das pernas em 8 semanas",
+   "num": "+174%",
+   "txt": "em média",
+   "fonte": "Fiatarone e colegas, JAMA, 1990",
+   "em": "quase",
+   "parte": "musculo"
+  },
+  {
+   "t": "parte",
+   "n": "Viu? Eu não olho a sua certidão de nascimento. Se você me desafia, eu respondo!",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "SEM IDADE",
+   "balao": "Me desafia!",
+   "bem": "desafia"
+  },
+  {
+   "t": "ex",
+   "n": "Comece sentando e levantando do sofá. Três séries de oito, perto de um apoio.",
+   "ex": "sentarLevantar",
+   "top": "COMECE ASSIM",
+   "num": "3 x 8",
+   "nota": "com apoio por perto",
+   "em": "apoio"
+  },
+  {
+   "t": "ex",
+   "n": "E flexão na parede. Três séries de oito.",
+   "ex": "flexaoParede",
+   "top": "E NA PAREDE",
+   "num": "3 x 8"
+  },
+  {
+   "t": "nina",
+   "n": "Eles treinaram com acompanhamento. Se você tem alguma doença, converse com seu médico antes.",
+   "top": "COM ACOMPANHAMENTO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pros seus pais ou avós e siga a Treino na Sala!",
+   "top": "MANDE PROS SEUS PAIS",
+   "em": "mande",
+   "bem": "siga",
+   "balao": "Sem desculpa..."
+  }
+ ],
+ "legenda": "Você sabia que idosos de 90 anos quase triplicaram a força das pernas em 8 semanas? 👵💪\n\nFoi num estudo famoso de 1990, com 10 moradores de um asilo e acompanhamento de perto.\n\nComo começar: sentar e levantar do sofá, 3 x 8, e flexão na parede, 3 x 8, sempre com apoio por perto. Tem alguma doença? Converse com seu médico antes.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#terceiraidade #forca #treinoemcasa #longevidade #vocesabia",
+ "tags": "#terceiraidade #forca #treinoemcasa #longevidade #vocesabia",
+ "tema": 2,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/18-forca-aos-90.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   4.31979600000011
+  ],
+  [
+   4.769796000000156,
+   10.108005000000162
+  ],
+  [
+   10.558005000000207,
+   13.98362800000018
+  ],
+  [
+   14.433628000000112,
+   19.97181400000011
+  ],
+  [
+   20.421814000000154,
+   25.47510100000011
+  ],
+  [
+   25.925101000000154,
+   28.467799000000127
+  ],
+  [
+   28.917799000000173,
+   34.66600800000026
+  ],
+  [
+   35.11600800000019,
+   38.3877090000002
+  ]
+ ],
+ "total": 1197,
+ "inicios": [
+  0,
+  139,
+  312,
+  429,
+  608,
+  773,
+  863,
+  1049
+ ],
+ "palavras": [
+  [
+   "Você",
+   2,
+   5
+  ],
+  [
+   "acha",
+   5,
+   11
+  ],
+  [
+   "que",
+   11,
+   15
+  ],
+  [
+   "está",
+   17,
+   23
+  ],
+  [
+   "velho",
+   23,
+   38
+  ],
+  [
+   "pra",
+   38,
+   43
+  ],
+  [
+   "ganhar",
+   43,
+   51
+  ],
+  [
+   "músculo?",
+   51,
+   76
+  ],
+  [
+   "Então",
+   76,
+   85
+  ],
+  [
+   "escute",
+   85,
+   104
+  ],
+  [
+   "esta",
+   104,
+   110
+  ],
+  [
+   "história!",
+   110,
+   125
+  ],
+  [
+   "Dez",
+   143,
+   150
+  ],
+  [
+   "idosos",
+   150,
+   164
+  ],
+  [
+   "de",
+   164,
+   170
+  ],
+  [
+   "um",
+   170,
+   173
+  ],
+  [
+   "asilo,",
+   173,
+   190
+  ],
+  [
+   "com",
+   196,
+   202
+  ],
+  [
+   "noventa",
+   202,
+   216
+  ],
+  [
+   "anos",
+   216,
+   226
+  ],
+  [
+   "em",
+   226,
+   232
+  ],
+  [
+   "média,",
+   232,
+   244
+  ],
+  [
+   "começaram",
+   252,
+   266
+  ],
+  [
+   "a",
+   266,
+   271
+  ],
+  [
+   "treinar",
+   271,
+   281
+  ],
+  [
+   "força.",
+   281,
+   295
+  ],
+  [
+   "Em",
+   317,
+   320
+  ],
+  [
+   "oito",
+   320,
+   325
+  ],
+  [
+   "semanas,",
+   325,
+   338
+  ],
+  [
+   "a",
+   353,
+   354
+  ],
+  [
+   "força",
+   354,
+   365
+  ],
+  [
+   "das",
+   365,
+   371
+  ],
+  [
+   "pernas",
+   371,
+   383
+  ],
+  [
+   "quase",
+   383,
+   395
+  ],
+  [
+   "triplicou!",
+   395,
+   419
+  ],
+  [
+   "Viu?",
+   433,
+   438
+  ],
+  [
+   "Eu",
+   457,
+   460
+  ],
+  [
+   "não",
+   460,
+   463
+  ],
+  [
+   "olho",
+   463,
+   470
+  ],
+  [
+   "a",
+   470,
+   473
+  ],
+  [
+   "sua",
+   473,
+   481
+  ],
+  [
+   "certidão",
+   481,
+   497
+  ],
+  [
+   "de",
+   497,
+   501
+  ],
+  [
+   "nascimento.",
+   501,
+   515
+  ],
+  [
+   "Se",
+   527,
+   533
+  ],
+  [
+   "você",
+   533,
+   544
+  ],
+  [
+   "me",
+   544,
+   550
+  ],
+  [
+   "desafia,",
+   550,
+   569
+  ],
+  [
+   "eu",
+   576,
+   580
+  ],
+  [
+   "respondo!",
+   580,
+   598
+  ],
+  [
+   "Comece",
+   613,
+   622
+  ],
+  [
+   "sentando",
+   622,
+   644
+  ],
+  [
+   "e",
+   644,
+   649
+  ],
+  [
+   "levantando",
+   649,
+   662
+  ],
+  [
+   "do",
+   662,
+   665
+  ],
+  [
+   "sofá.",
+   665,
+   679
+  ],
+  [
+   "Três",
+   679,
+   694
+  ],
+  [
+   "séries",
+   694,
+   706
+  ],
+  [
+   "de",
+   706,
+   712
+  ],
+  [
+   "oito,",
+   712,
+   721
+  ],
+  [
+   "perto",
+   721,
+   734
+  ],
+  [
+   "de",
+   734,
+   743
+  ],
+  [
+   "um",
+   743,
+   746
+  ],
+  [
+   "apoio.",
+   746,
+   763
+  ],
+  [
+   "E",
+   778,
+   779
+  ],
+  [
+   "flexão",
+   779,
+   790
+  ],
+  [
+   "na",
+   790,
+   793
+  ],
+  [
+   "parede.",
+   793,
+   807
+  ],
+  [
+   "Três",
+   807,
+   821
+  ],
+  [
+   "séries",
+   821,
+   835
+  ],
+  [
+   "de",
+   835,
+   841
+  ],
+  [
+   "oito.",
+   841,
+   854
+  ],
+  [
+   "Eles",
+   868,
+   871
+  ],
+  [
+   "treinaram",
+   871,
+   889
+  ],
+  [
+   "com",
+   889,
+   894
+  ],
+  [
+   "acompanhamento.",
+   898,
+   923
+  ],
+  [
+   "Se",
+   940,
+   943
+  ],
+  [
+   "você",
+   943,
+   948
+  ],
+  [
+   "tem",
+   948,
+   955
+  ],
+  [
+   "alguma",
+   955,
+   962
+  ],
+  [
+   "doença,",
+   962,
+   980
+  ],
+  [
+   "converse",
+   989,
+   998
+  ],
+  [
+   "com",
+   998,
+   1004
+  ],
+  [
+   "seu",
+   1004,
+   1009
+  ],
+  [
+   "médico",
+   1009,
+   1018
+  ],
+  [
+   "antes.",
+   1018,
+   1033
+  ],
+  [
+   "Mande",
+   1053,
+   1063
+  ],
+  [
+   "pros",
+   1063,
+   1070
+  ],
+  [
+   "seus",
+   1070,
+   1073
+  ],
+  [
+   "pais",
+   1073,
+   1084
+  ],
+  [
+   "ou",
+   1084,
+   1090
+  ],
+  [
+   "avós",
+   1090,
+   1103
+  ],
+  [
+   "e",
+   1103,
+   1111
+  ],
+  [
+   "siga",
+   1111,
+   1122
+  ],
+  [
+   "a",
+   1122,
+   1125
+  ],
+  [
+   "Treino",
+   1125,
+   1132
+  ],
+  [
+   "na",
+   1132,
+   1136
+  ],
+  [
+   "Sala!",
+   1136,
+   1148
+  ]
+ ]
+}

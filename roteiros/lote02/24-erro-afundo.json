@@ -1,0 +1,617 @@
+{
+ "nome": "erro-afundo",
+ "capa": {
+  "selo": "ERRADO x CERTO",
+  "l1": "AFUNDO SEM",
+  "l2": "CAIR",
+  "fundo": "coral",
+  "ex": "afundo"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você perde o equilíbrio toda vez que faz afundo? A culpa pode ser deste erro!",
+   "ex": "afundoCurto",
+   "top": "PERDE O EQUILÍBRIO?",
+   "marca": "erro",
+   "sofa": "folgado",
+   "balao": "Cai aqui!",
+   "bem": "equilibrio"
+  },
+  {
+   "t": "duo",
+   "n": "O passo é curto demais. Dê um passo longo e deixe os pés afastados, como em dois trilhos de trem.",
+   "a": [
+    "afundoCurto",
+    "PASSO CURTO"
+   ],
+   "b": [
+    "afundo",
+    "PASSO LONGO"
+   ],
+   "top": "O ERRO",
+   "em2": "longo"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, desça reto, como um elevador. Não vá pra frente.",
+   "ex": "afundo",
+   "top": "DESÇA RETO",
+   "nota": "como um elevador",
+   "em": "elevador",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "O joelho de trás aponta pro chão, e o peso fica no pé da frente.",
+   "ex": "afundo",
+   "top": "PESO NA FRENTE",
+   "nota": "pé da frente",
+   "em": "peso"
+  },
+  {
+   "t": "ex",
+   "n": "Prefira começar com o passo pra trás. Costuma ser mais fácil de controlar.",
+   "ex": "afundoTras",
+   "top": "PASSO PRA TRÁS",
+   "nota": "mais fácil",
+   "em": "facil"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de oito em cada perna, com a mão na parede, se precisar.",
+   "ex": "afundoTras",
+   "top": "COMECE ASSIM",
+   "num": "3 x 8 CADA"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra acertar no próximo treino e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Não caiu..."
+  }
+ ],
+ "legenda": "Você sabia que o passo curto é um dos motivos pra perder o equilíbrio no afundo? 🚂\n\nComo acertar:\nPasso longo e pés em dois trilhos.\nDesça reto, como um elevador.\nPeso no pé da frente.\n\nComece pelo afundo pra trás: 3 x 8 em cada perna, com a mão na parede se precisar.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#afundo #pernas #errosnotreino #treinoemcasa #gluteos",
+ "tags": "#afundo #pernas #errosnotreino #treinoemcasa #gluteos",
+ "tema": 3,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/24-erro-afundo.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.006235999999944
+  ],
+  [
+   5.45623599999999,
+   12.232788999999912
+  ],
+  [
+   12.682788999999957,
+   16.009320000000116
+  ],
+  [
+   16.45932000000016,
+   20.071339000000307
+  ],
+  [
+   20.521339000000353,
+   24.542178000000376
+  ],
+  [
+   24.992178000000195,
+   28.93533000000025
+  ],
+  [
+   29.385330000000295,
+   33.027983000000404
+  ]
+ ],
+ "total": 1036,
+ "inicios": [
+  0,
+  159,
+  376,
+  489,
+  611,
+  745,
+  877
+ ],
+ "palavras": [
+  [
+   "Você",
+   2,
+   7
+  ],
+  [
+   "perde",
+   7,
+   18
+  ],
+  [
+   "o",
+   18,
+   22
+  ],
+  [
+   "equilíbrio",
+   22,
+   36
+  ],
+  [
+   "toda",
+   36,
+   42
+  ],
+  [
+   "vez",
+   42,
+   53
+  ],
+  [
+   "que",
+   53,
+   57
+  ],
+  [
+   "faz",
+   57,
+   63
+  ],
+  [
+   "afundo?",
+   63,
+   91
+  ],
+  [
+   "A",
+   91,
+   95
+  ],
+  [
+   "culpa",
+   95,
+   106
+  ],
+  [
+   "pode",
+   106,
+   115
+  ],
+  [
+   "ser",
+   115,
+   122
+  ],
+  [
+   "deste",
+   122,
+   131
+  ],
+  [
+   "erro!",
+   131,
+   146
+  ],
+  [
+   "O",
+   164,
+   166
+  ],
+  [
+   "passo",
+   166,
+   175
+  ],
+  [
+   "é",
+   175,
+   185
+  ],
+  [
+   "curto",
+   185,
+   199
+  ],
+  [
+   "demais.",
+   199,
+   210
+  ],
+  [
+   "Dê",
+   210,
+   239
+  ],
+  [
+   "um",
+   239,
+   242
+  ],
+  [
+   "passo",
+   242,
+   247
+  ],
+  [
+   "longo",
+   247,
+   260
+  ],
+  [
+   "e",
+   260,
+   269
+  ],
+  [
+   "deixe",
+   269,
+   279
+  ],
+  [
+   "os",
+   279,
+   284
+  ],
+  [
+   "pés",
+   284,
+   288
+  ],
+  [
+   "afastados,",
+   288,
+   311
+  ],
+  [
+   "como",
+   311,
+   322
+  ],
+  [
+   "em",
+   322,
+   327
+  ],
+  [
+   "dois",
+   327,
+   335
+  ],
+  [
+   "trilhos",
+   335,
+   352
+  ],
+  [
+   "de",
+   352,
+   356
+  ],
+  [
+   "trem.",
+   356,
+   364
+  ],
+  [
+   "Depois,",
+   380,
+   389
+  ],
+  [
+   "desça",
+   389,
+   402
+  ],
+  [
+   "reto,",
+   402,
+   417
+  ],
+  [
+   "como",
+   417,
+   426
+  ],
+  [
+   "um",
+   426,
+   431
+  ],
+  [
+   "elevador.",
+   431,
+   446
+  ],
+  [
+   "Não",
+   455,
+   459
+  ],
+  [
+   "vá",
+   459,
+   463
+  ],
+  [
+   "pra",
+   463,
+   466
+  ],
+  [
+   "frente.",
+   466,
+   474
+  ],
+  [
+   "O",
+   494,
+   496
+  ],
+  [
+   "joelho",
+   496,
+   503
+  ],
+  [
+   "de",
+   503,
+   508
+  ],
+  [
+   "trás",
+   508,
+   515
+  ],
+  [
+   "aponta",
+   515,
+   528
+  ],
+  [
+   "pro",
+   528,
+   535
+  ],
+  [
+   "chão,",
+   535,
+   547
+  ],
+  [
+   "e",
+   547,
+   558
+  ],
+  [
+   "o",
+   558,
+   560
+  ],
+  [
+   "peso",
+   560,
+   567
+  ],
+  [
+   "fica",
+   567,
+   575
+  ],
+  [
+   "no",
+   575,
+   580
+  ],
+  [
+   "pé",
+   580,
+   584
+  ],
+  [
+   "da",
+   584,
+   587
+  ],
+  [
+   "frente.",
+   587,
+   597
+  ],
+  [
+   "Prefira",
+   616,
+   623
+  ],
+  [
+   "começar",
+   623,
+   635
+  ],
+  [
+   "com",
+   635,
+   643
+  ],
+  [
+   "o",
+   643,
+   646
+  ],
+  [
+   "passo",
+   646,
+   658
+  ],
+  [
+   "pra",
+   658,
+   664
+  ],
+  [
+   "trás.",
+   664,
+   679
+  ],
+  [
+   "Costuma",
+   687,
+   697
+  ],
+  [
+   "ser",
+   697,
+   701
+  ],
+  [
+   "mais",
+   701,
+   706
+  ],
+  [
+   "fácil",
+   706,
+   714
+  ],
+  [
+   "de",
+   714,
+   719
+  ],
+  [
+   "controlar.",
+   719,
+   732
+  ],
+  [
+   "Três",
+   750,
+   757
+  ],
+  [
+   "séries",
+   757,
+   769
+  ],
+  [
+   "de",
+   769,
+   775
+  ],
+  [
+   "oito",
+   775,
+   785
+  ],
+  [
+   "em",
+   785,
+   788
+  ],
+  [
+   "cada",
+   788,
+   794
+  ],
+  [
+   "perna,",
+   794,
+   810
+  ],
+  [
+   "com",
+   814,
+   820
+  ],
+  [
+   "a",
+   820,
+   824
+  ],
+  [
+   "mão",
+   824,
+   829
+  ],
+  [
+   "na",
+   829,
+   833
+  ],
+  [
+   "parede,",
+   833,
+   846
+  ],
+  [
+   "se",
+   846,
+   851
+  ],
+  [
+   "precisar.",
+   851,
+   868
+  ],
+  [
+   "Salve",
+   882,
+   891
+  ],
+  [
+   "pra",
+   891,
+   895
+  ],
+  [
+   "acertar",
+   895,
+   908
+  ],
+  [
+   "no",
+   908,
+   911
+  ],
+  [
+   "próximo",
+   911,
+   921
+  ],
+  [
+   "treino",
+   921,
+   939
+  ],
+  [
+   "e",
+   939,
+   947
+  ],
+  [
+   "siga",
+   947,
+   960
+  ],
+  [
+   "a",
+   960,
+   961
+  ],
+  [
+   "Treino",
+   961,
+   970
+  ],
+  [
+   "na",
+   970,
+   974
+  ],
+  [
+   "Sala!",
+   974,
+   986
+  ]
+ ]
+}

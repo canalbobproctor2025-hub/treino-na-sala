@@ -1,0 +1,611 @@
+{
+ "nome": "sete-mil-passos",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "ESQUEÇA OS",
+  "l2": "10 MIL PASSOS",
+  "fundo": "coral",
+  "ex": "caminhar"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você não precisa de dez mil passos por dia!",
+   "ex": "caminhar",
+   "top": "10 MIL PASSOS?",
+   "nota": "não precisa",
+   "em": "passos"
+  },
+  {
+   "t": "numero",
+   "n": "Uma revisão de dezenas de estudos comparou quem anda pouco com quem anda mais.",
+   "top": "Revisão de",
+   "num": "57 ESTUDOS",
+   "txt": "sobre passos por dia",
+   "fonte": "Ding e colegas, Lancet Public Health, 2025",
+   "em": "dezenas",
+   "ex": "caminhar"
+  },
+  {
+   "t": "barras",
+   "n": "Sete mil passos foram ligados a um risco de morte quarenta e sete por cento menor do que dois mil.",
+   "top": "Risco de morte",
+   "itens": [
+    [
+     "2 mil passos",
+     100,
+     "maior"
+    ],
+    [
+     "7 mil passos",
+     53,
+     "47% menor"
+    ]
+   ],
+   "fonte": "Ding e colegas, 2025. Mostra ligação, não prova causa",
+   "ems": [
+    "sete",
+    "quarenta"
+   ],
+   "parte": "coracao"
+  },
+  {
+   "t": "nina",
+   "n": "Depois disso, o ganho continua, só que bem menor. Então respire: sete mil já é ótimo!",
+   "top": "7 MIL É ÓTIMO",
+   "gesto": "vibra",
+   "sofa": "folgado",
+   "balao": "Eu dou zero",
+   "bem": "respire"
+  },
+  {
+   "t": "ex",
+   "n": "E se hoje você anda dois mil? Suba pra três. Cada mil passos contam.",
+   "ex": "caminhar",
+   "top": "ANDA POUCO?",
+   "nota": "some mais mil",
+   "em": "cada"
+  },
+  {
+   "t": "ex",
+   "n": "Está chovendo? Marche na sala. Dez minutos dão uns mil passos.",
+   "ex": "marcha",
+   "top": "CHOVEU? MARCHE",
+   "num": "10 MINUTOS"
+  },
+  {
+   "t": "fim",
+   "n": "Comente quantos passos você deu hoje e siga a Treino na Sala!",
+   "top": "QUANTOS PASSOS HOJE?",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que 7 mil passos por dia já fazem muita diferença? 👟\n\nUma revisão de 57 estudos, de 2025, ligou 7 mil passos a um risco de morte 47% menor do que 2 mil. Passando disso, o ganho diminui. É uma ligação, não uma prova de causa.\n\nComo fazer: some mil passos ao que você já anda. Choveu? Marche 10 minutos na sala.\n\nQuantos passos você deu hoje? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#caminhada #passos #saude #treinoemcasa #vocesabia",
+ "tags": "#caminhada #passos #saude #treinoemcasa #vocesabia",
+ "tema": 0,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/21-sete-mil-passos.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   2.4699770000000854
+  ],
+  [
+   2.919977000000131,
+   7.493220000000065
+  ],
+  [
+   7.94322000000011,
+   12.961588000000006
+  ],
+  [
+   13.411588000000165,
+   20.413720000000012
+  ],
+  [
+   20.863720000000058,
+   25.13455900000008
+  ],
+  [
+   25.584559000000127,
+   29.912088000000267
+  ],
+  [
+   30.362088000000313,
+   33.77351600000043
+  ]
+ ],
+ "total": 1058,
+ "inicios": [
+  0,
+  83,
+  234,
+  398,
+  621,
+  763,
+  906
+ ],
+ "palavras": [
+  [
+   "Você",
+   2,
+   7
+  ],
+  [
+   "não",
+   7,
+   11
+  ],
+  [
+   "precisa",
+   11,
+   25
+  ],
+  [
+   "de",
+   25,
+   32
+  ],
+  [
+   "dez",
+   32,
+   37
+  ],
+  [
+   "mil",
+   37,
+   41
+  ],
+  [
+   "passos",
+   41,
+   52
+  ],
+  [
+   "por",
+   52,
+   59
+  ],
+  [
+   "dia!",
+   59,
+   71
+  ],
+  [
+   "Uma",
+   88,
+   90
+  ],
+  [
+   "revisão",
+   90,
+   103
+  ],
+  [
+   "de",
+   103,
+   107
+  ],
+  [
+   "dezenas",
+   107,
+   129
+  ],
+  [
+   "de",
+   129,
+   133
+  ],
+  [
+   "estudos",
+   133,
+   148
+  ],
+  [
+   "comparou",
+   148,
+   162
+  ],
+  [
+   "quem",
+   162,
+   169
+  ],
+  [
+   "anda",
+   169,
+   176
+  ],
+  [
+   "pouco",
+   176,
+   187
+  ],
+  [
+   "com",
+   187,
+   194
+  ],
+  [
+   "quem",
+   194,
+   202
+  ],
+  [
+   "anda",
+   202,
+   207
+  ],
+  [
+   "mais.",
+   207,
+   217
+  ],
+  [
+   "Sete",
+   238,
+   248
+  ],
+  [
+   "mil",
+   248,
+   253
+  ],
+  [
+   "passos",
+   253,
+   265
+  ],
+  [
+   "foram",
+   265,
+   272
+  ],
+  [
+   "ligados",
+   272,
+   284
+  ],
+  [
+   "a",
+   284,
+   290
+  ],
+  [
+   "um",
+   290,
+   293
+  ],
+  [
+   "risco",
+   293,
+   301
+  ],
+  [
+   "de",
+   301,
+   305
+  ],
+  [
+   "morte",
+   305,
+   314
+  ],
+  [
+   "quarenta",
+   314,
+   322
+  ],
+  [
+   "e",
+   322,
+   329
+  ],
+  [
+   "sete",
+   329,
+   336
+  ],
+  [
+   "por",
+   336,
+   344
+  ],
+  [
+   "cento",
+   344,
+   351
+  ],
+  [
+   "menor",
+   351,
+   364
+  ],
+  [
+   "do",
+   364,
+   369
+  ],
+  [
+   "que",
+   369,
+   372
+  ],
+  [
+   "dois",
+   372,
+   377
+  ],
+  [
+   "mil.",
+   377,
+   386
+  ],
+  [
+   "Depois",
+   402,
+   408
+  ],
+  [
+   "disso,",
+   408,
+   421
+  ],
+  [
+   "o",
+   429,
+   431
+  ],
+  [
+   "ganho",
+   431,
+   437
+  ],
+  [
+   "continua,",
+   437,
+   456
+  ],
+  [
+   "só",
+   460,
+   463
+  ],
+  [
+   "que",
+   463,
+   469
+  ],
+  [
+   "bem",
+   469,
+   479
+  ],
+  [
+   "menor.",
+   479,
+   492
+  ],
+  [
+   "Então",
+   506,
+   514
+  ],
+  [
+   "respire:",
+   515,
+   535
+  ],
+  [
+   "sete",
+   535,
+   568
+  ],
+  [
+   "mil",
+   568,
+   580
+  ],
+  [
+   "já",
+   580,
+   588
+  ],
+  [
+   "é",
+   588,
+   593
+  ],
+  [
+   "ótimo!",
+   593,
+   610
+  ],
+  [
+   "E",
+   626,
+   629
+  ],
+  [
+   "se",
+   629,
+   631
+  ],
+  [
+   "hoje",
+   631,
+   635
+  ],
+  [
+   "você",
+   635,
+   642
+  ],
+  [
+   "anda",
+   642,
+   647
+  ],
+  [
+   "dois",
+   647,
+   654
+  ],
+  [
+   "mil?",
+   654,
+   662
+  ],
+  [
+   "Suba",
+   672,
+   680
+  ],
+  [
+   "pra",
+   680,
+   693
+  ],
+  [
+   "três.",
+   693,
+   705
+  ],
+  [
+   "Cada",
+   705,
+   712
+  ],
+  [
+   "mil",
+   712,
+   724
+  ],
+  [
+   "passos",
+   724,
+   739
+  ],
+  [
+   "contam.",
+   739,
+   748
+  ],
+  [
+   "Está",
+   768,
+   771
+  ],
+  [
+   "chovendo?",
+   771,
+   782
+  ],
+  [
+   "Marche",
+   797,
+   811
+  ],
+  [
+   "na",
+   811,
+   814
+  ],
+  [
+   "sala.",
+   814,
+   826
+  ],
+  [
+   "Dez",
+   826,
+   842
+  ],
+  [
+   "minutos",
+   842,
+   856
+  ],
+  [
+   "dão",
+   856,
+   867
+  ],
+  [
+   "uns",
+   867,
+   871
+  ],
+  [
+   "mil",
+   871,
+   875
+  ],
+  [
+   "passos.",
+   875,
+   900
+  ],
+  [
+   "Comente",
+   911,
+   920
+  ],
+  [
+   "quantos",
+   920,
+   933
+  ],
+  [
+   "passos",
+   933,
+   945
+  ],
+  [
+   "você",
+   945,
+   951
+  ],
+  [
+   "deu",
+   951,
+   957
+  ],
+  [
+   "hoje",
+   957,
+   969
+  ],
+  [
+   "e",
+   969,
+   977
+  ],
+  [
+   "siga",
+   977,
+   986
+  ],
+  [
+   "a",
+   986,
+   988
+  ],
+  [
+   "Treino",
+   988,
+   995
+  ],
+  [
+   "na",
+   995,
+   998
+  ],
+  [
+   "Sala!",
+   998,
+   1009
+  ]
+ ]
+}

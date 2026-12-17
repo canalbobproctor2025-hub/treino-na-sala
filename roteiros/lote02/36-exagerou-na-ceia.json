@@ -1,0 +1,574 @@
+{
+ "nome": "exagerou-na-ceia",
+ "capa": {
+  "selo": "DIA 25",
+  "l1": "EXAGEROU",
+  "l2": "NA CEIA?",
+  "fundo": "coral",
+  "parte": "barriga",
+  "humor": "triste"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ufa! Ontem foi rabanada, peru, pudim... Eu preciso conversar com você!",
+   "parte": "barriga",
+   "humor": "triste",
+   "top": "EXAGEROU?",
+   "balao": "Ufa!",
+   "bem": "pudim"
+  },
+  {
+   "t": "nina",
+   "n": "Primeiro: calma. Um dia não estraga nada. E treino não é castigo!",
+   "top": "CALMA!",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Deita e chora",
+   "bem": "castigo"
+  },
+  {
+   "t": "ex",
+   "n": "Não adianta fazer mil polichinelos pra compensar. Isso só te deixa cansado e com raiva do exercício.",
+   "ex": "polichinelo",
+   "top": "COMPENSAR? NÃO",
+   "marca": "erro",
+   "nota": "não funciona assim",
+   "em": "isso"
+  },
+  {
+   "t": "lista",
+   "n": "Faça só o básico hoje: beba água, coma normalmente, caminhe um pouco e durma bem.",
+   "top": "HOJE, SÓ O BÁSICO",
+   "itens": [
+    "Beba água",
+    "Coma normalmente",
+    "Caminhe um pouco",
+    "Durma bem"
+   ],
+   "ems": [
+    "beba",
+    "coma",
+    "caminhe",
+    "durma"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Dez a vinte minutos de caminhada leve já dão uma boa acordada.",
+   "ex": "caminhar",
+   "top": "CAMINHADA LEVE",
+   "num": "10 A 20 MIN"
+  },
+  {
+   "t": "parte",
+   "n": "E amanhã a gente volta pro treino normal. Combinado?",
+   "parte": "barriga",
+   "humor": "feliz",
+   "top": "AMANHÃ, NORMAL",
+   "balao": "Combinado!",
+   "bem": "combinado"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem está se culpando hoje e siga a Treino na Sala!",
+   "top": "MANDE PRA ALGUÉM",
+   "em": "mande",
+   "bem": "siga",
+   "balao": "E o panetone?"
+  }
+ ],
+ "legenda": "Você sabia que um dia de ceia não estraga a sua rotina? 🎄\n\nTreino não é castigo, e comida não é crime.\n\nHoje, só o básico:\nBeba água\nComa normalmente\nCaminhe de 10 a 20 minutos\nDurma bem\n\nAmanhã, vida normal.\n\nO que mais teve na sua ceia? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#natal #ceia #semculpa #treinoemcasa #saude",
+ "tags": "#natal #ceia #semculpa #treinoemcasa #saude",
+ "festa": true,
+ "tema": 0,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/36-exagerou-na-ceia.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.89102099999991
+  ],
+  [
+   5.341020999999955,
+   11.31122500000015
+  ],
+  [
+   11.761225000000195,
+   17.80172400000015
+  ],
+  [
+   18.251724000000195,
+   24.11959200000024
+  ],
+  [
+   24.569592000000284,
+   28.421859000000268
+  ],
+  [
+   28.871859000000086,
+   31.84512400000017
+  ],
+  [
+   32.295124000000214,
+   35.86183600000027
+  ]
+ ],
+ "total": 1121,
+ "inicios": [
+  0,
+  156,
+  348,
+  543,
+  733,
+  862,
+  964
+ ],
+ "palavras": [
+  [
+   "Ufa!",
+   2,
+   14
+  ],
+  [
+   "Ontem",
+   25,
+   31
+  ],
+  [
+   "foi",
+   31,
+   35
+  ],
+  [
+   "rabanada,",
+   35,
+   53
+  ],
+  [
+   "peru,",
+   57,
+   70
+  ],
+  [
+   "pudim...",
+   75,
+   88
+  ],
+  [
+   "Eu",
+   103,
+   109
+  ],
+  [
+   "preciso",
+   109,
+   116
+  ],
+  [
+   "conversar",
+   116,
+   131
+  ],
+  [
+   "com",
+   131,
+   134
+  ],
+  [
+   "você!",
+   134,
+   143
+  ],
+  [
+   "Primeiro:",
+   160,
+   177
+  ],
+  [
+   "calma.",
+   193,
+   208
+  ],
+  [
+   "Um",
+   223,
+   229
+  ],
+  [
+   "dia",
+   229,
+   238
+  ],
+  [
+   "não",
+   238,
+   247
+  ],
+  [
+   "estraga",
+   247,
+   262
+  ],
+  [
+   "nada.",
+   262,
+   271
+  ],
+  [
+   "E",
+   291,
+   296
+  ],
+  [
+   "treino",
+   296,
+   309
+  ],
+  [
+   "não",
+   309,
+   314
+  ],
+  [
+   "é",
+   314,
+   320
+  ],
+  [
+   "castigo!",
+   320,
+   336
+  ],
+  [
+   "Não",
+   353,
+   355
+  ],
+  [
+   "adianta",
+   355,
+   367
+  ],
+  [
+   "fazer",
+   367,
+   375
+  ],
+  [
+   "mil",
+   375,
+   389
+  ],
+  [
+   "polichinelos",
+   389,
+   412
+  ],
+  [
+   "pra",
+   412,
+   415
+  ],
+  [
+   "compensar.",
+   415,
+   436
+  ],
+  [
+   "Isso",
+   449,
+   455
+  ],
+  [
+   "só",
+   455,
+   461
+  ],
+  [
+   "te",
+   461,
+   466
+  ],
+  [
+   "deixa",
+   466,
+   473
+  ],
+  [
+   "cansado",
+   473,
+   494
+  ],
+  [
+   "e",
+   494,
+   497
+  ],
+  [
+   "com",
+   497,
+   500
+  ],
+  [
+   "raiva",
+   500,
+   508
+  ],
+  [
+   "do",
+   508,
+   513
+  ],
+  [
+   "exercício.",
+   513,
+   532
+  ],
+  [
+   "Faça",
+   548,
+   554
+  ],
+  [
+   "só",
+   554,
+   562
+  ],
+  [
+   "o",
+   562,
+   566
+  ],
+  [
+   "básico",
+   566,
+   581
+  ],
+  [
+   "hoje:",
+   581,
+   595
+  ],
+  [
+   "beba",
+   607,
+   614
+  ],
+  [
+   "água,",
+   614,
+   628
+  ],
+  [
+   "coma",
+   637,
+   643
+  ],
+  [
+   "normalmente,",
+   643,
+   659
+  ],
+  [
+   "caminhe",
+   672,
+   685
+  ],
+  [
+   "um",
+   685,
+   689
+  ],
+  [
+   "pouco",
+   689,
+   697
+  ],
+  [
+   "e",
+   697,
+   707
+  ],
+  [
+   "durma",
+   707,
+   714
+  ],
+  [
+   "bem.",
+   714,
+   722
+  ],
+  [
+   "Dez",
+   737,
+   743
+  ],
+  [
+   "a",
+   743,
+   748
+  ],
+  [
+   "vinte",
+   748,
+   754
+  ],
+  [
+   "minutos",
+   754,
+   767
+  ],
+  [
+   "de",
+   767,
+   775
+  ],
+  [
+   "caminhada",
+   775,
+   787
+  ],
+  [
+   "leve",
+   787,
+   799
+  ],
+  [
+   "já",
+   799,
+   806
+  ],
+  [
+   "dão",
+   806,
+   812
+  ],
+  [
+   "uma",
+   812,
+   818
+  ],
+  [
+   "boa",
+   818,
+   827
+  ],
+  [
+   "acordada.",
+   827,
+   850
+  ],
+  [
+   "E",
+   866,
+   869
+  ],
+  [
+   "amanhã",
+   869,
+   880
+  ],
+  [
+   "a",
+   880,
+   884
+  ],
+  [
+   "gente",
+   884,
+   888
+  ],
+  [
+   "volta",
+   888,
+   898
+  ],
+  [
+   "pro",
+   898,
+   904
+  ],
+  [
+   "treino",
+   904,
+   913
+  ],
+  [
+   "normal.",
+   913,
+   924
+  ],
+  [
+   "Combinado?",
+   934,
+   952
+  ],
+  [
+   "Mande",
+   969,
+   975
+  ],
+  [
+   "pra",
+   975,
+   980
+  ],
+  [
+   "quem",
+   980,
+   984
+  ],
+  [
+   "está",
+   984,
+   992
+  ],
+  [
+   "se",
+   992,
+   997
+  ],
+  [
+   "culpando",
+   997,
+   1013
+  ],
+  [
+   "hoje",
+   1013,
+   1025
+  ],
+  [
+   "e",
+   1025,
+   1036
+  ],
+  [
+   "siga",
+   1036,
+   1048
+  ],
+  [
+   "a",
+   1048,
+   1049
+  ],
+  [
+   "Treino",
+   1049,
+   1057
+  ],
+  [
+   "na",
+   1057,
+   1061
+  ],
+  [
+   "Sala!",
+   1061,
+   1072
+  ]
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "nome": "ombro-fala",
+ "capa": {
+  "selo": "O OMBRO FALA",
+  "l1": "ME USE",
+  "l2": "DIREITO!",
+  "fundo": "azul",
+  "parte": "ombro",
+  "humor": "bravo"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Oi, sou o seu ombro. Eu giro pra todo lado, e é por isso que reclamo tanto!",
+   "parte": "ombro",
+   "humor": "bravo",
+   "top": "SEU OMBRO",
+   "balao": "Eu reclamo!",
+   "bem": "reclamo"
+  },
+  {
+   "t": "parte",
+   "n": "Sou a articulação mais solta do corpo. Quem me segura são os músculos em volta.",
+   "parte": "ombro",
+   "humor": "feliz",
+   "sofa": "folgado",
+   "balao": "Deixa solto",
+   "bem": "solta",
+   "top": "BEM SOLTO"
+  },
+  {
+   "t": "ex",
+   "n": "Pegue duas garrafas e abra os braços, só até a altura do ombro. Doze vezes.",
+   "ex": "lateral",
+   "top": "ABRA OS BRAÇOS",
+   "num": "12 x",
+   "nota": "só até o ombro",
+   "em": "altura"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, empurre pra cima. Dez vezes, sem dobrar as costas pra trás.",
+   "ex": "desenvolver",
+   "top": "EMPURRE PRA CIMA",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "E termine com o toque no ombro: prancha alta, uma mão de cada vez. Oito de cada lado.",
+   "ex": "toqueOmbro",
+   "top": "TOQUE NO OMBRO",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "parte",
+   "n": "Comece leve! Eu prefiro uma garrafinha bem feita a um galão no sacrifício.",
+   "parte": "ombro",
+   "humor": "feliz",
+   "top": "COMECE LEVE",
+   "balao": "Garrafinha!",
+   "bem": "garrafinha"
+  },
+  {
+   "t": "parte",
+   "n": "Dor à noite ou braço que não sobe? Aí é com médico ou fisioterapeuta.",
+   "parte": "ombro",
+   "humor": "dor",
+   "top": "NÃO IGNORE"
+  },
+  {
+   "t": "fim",
+   "n": "Salve o treino de ombro e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Encosto serve?"
+  }
+ ],
+ "legenda": "Você sabia que o ombro é a articulação com mais movimento do corpo? 🤸\n\nPor isso, precisa de músculos fortes em volta.\n\nTreino com garrafas:\nAbrir os braços até a altura do ombro: 12\nEmpurrar pra cima: 10\nToque no ombro: 8 de cada lado\n\n2 a 3 voltas, começando leve. Dor à noite ou braço que não sobe? Procure um médico ou fisioterapeuta.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#ombro #treinoemcasa #garrafa #exercicioemcasa #saude",
+ "tags": "#ombro #treinoemcasa #garrafa #exercicioemcasa #saude",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/27-ombro-fala.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.642153999999891
+  ],
+  [
+   6.092153999999937,
+   11.268639000000121
+  ],
+  [
+   11.718639000000167,
+   17.163991000000124
+  ],
+  [
+   17.61399100000017,
+   21.71077100000025
+  ],
+  [
+   22.160771000000295,
+   28.269343000000163
+  ],
+  [
+   28.71934299999998,
+   33.48625900000002
+  ],
+  [
+   33.936259000000064,
+   38.813401999999996
+  ],
+  [
+   39.26340200000004,
+   42.15718900000002
+  ]
+ ],
+ "total": 1310,
+ "inicios": [
+  0,
+  178,
+  347,
+  524,
+  660,
+  857,
+  1014,
+  1173
+ ],
+ "palavras": [
+  [
+   "Oi,",
+   2,
+   10
+  ],
+  [
+   "sou",
+   14,
+   18
+  ],
+  [
+   "o",
+   18,
+   24
+  ],
+  [
+   "seu",
+   24,
+   28
+  ],
+  [
+   "ombro.",
+   28,
+   44
+  ],
+  [
+   "Eu",
+   59,
+   62
+  ],
+  [
+   "giro",
+   62,
+   68
+  ],
+  [
+   "pra",
+   68,
+   74
+  ],
+  [
+   "todo",
+   74,
+   84
+  ],
+  [
+   "lado,",
+   84,
+   101
+  ],
+  [
+   "e",
+   101,
+   114
+  ],
+  [
+   "é",
+   114,
+   119
+  ],
+  [
+   "por",
+   119,
+   124
+  ],
+  [
+   "isso",
+   124,
+   134
+  ],
+  [
+   "que",
+   134,
+   138
+  ],
+  [
+   "reclamo",
+   138,
+   152
+  ],
+  [
+   "tanto!",
+   152,
+   161
+  ],
+  [
+   "Sou",
+   183,
+   190
+  ],
+  [
+   "a",
+   190,
+   198
+  ],
+  [
+   "articulação",
+   198,
+   226
+  ],
+  [
+   "mais",
+   226,
+   240
+  ],
+  [
+   "solta",
+   240,
+   251
+  ],
+  [
+   "do",
+   251,
+   255
+  ],
+  [
+   "corpo.",
+   255,
+   266
+  ],
+  [
+   "Quem",
+   280,
+   282
+  ],
+  [
+   "me",
+   282,
+   287
+  ],
+  [
+   "segura",
+   287,
+   298
+  ],
+  [
+   "são",
+   298,
+   304
+  ],
+  [
+   "os",
+   304,
+   309
+  ],
+  [
+   "músculos",
+   309,
+   319
+  ],
+  [
+   "em",
+   319,
+   325
+  ],
+  [
+   "volta.",
+   325,
+   333
+  ],
+  [
+   "Pegue",
+   352,
+   357
+  ],
+  [
+   "duas",
+   357,
+   362
+  ],
+  [
+   "garrafas",
+   362,
+   380
+  ],
+  [
+   "e",
+   380,
+   386
+  ],
+  [
+   "abra",
+   386,
+   394
+  ],
+  [
+   "os",
+   394,
+   398
+  ],
+  [
+   "braços,",
+   398,
+   412
+  ],
+  [
+   "só",
+   417,
+   426
+  ],
+  [
+   "até",
+   426,
+   434
+  ],
+  [
+   "a",
+   434,
+   437
+  ],
+  [
+   "altura",
+   437,
+   446
+  ],
+  [
+   "do",
+   446,
+   457
+  ],
+  [
+   "ombro.",
+   457,
+   469
+  ],
+  [
+   "Doze",
+   484,
+   493
+  ],
+  [
+   "vezes.",
+   493,
+   507
+  ],
+  [
+   "Depois,",
+   528,
+   536
+  ],
+  [
+   "empurre",
+   536,
+   549
+  ],
+  [
+   "pra",
+   549,
+   554
+  ],
+  [
+   "cima.",
+   554,
+   565
+  ],
+  [
+   "Dez",
+   580,
+   586
+  ],
+  [
+   "vezes,",
+   586,
+   599
+  ],
+  [
+   "sem",
+   604,
+   609
+  ],
+  [
+   "dobrar",
+   609,
+   620
+  ],
+  [
+   "as",
+   620,
+   625
+  ],
+  [
+   "costas",
+   625,
+   632
+  ],
+  [
+   "pra",
+   632,
+   637
+  ],
+  [
+   "trás.",
+   637,
+   647
+  ],
+  [
+   "E",
+   665,
+   667
+  ],
+  [
+   "termine",
+   667,
+   674
+  ],
+  [
+   "com",
+   674,
+   680
+  ],
+  [
+   "o",
+   680,
+   685
+  ],
+  [
+   "toque",
+   685,
+   692
+  ],
+  [
+   "no",
+   692,
+   697
+  ],
+  [
+   "ombro:",
+   697,
+   708
+  ],
+  [
+   "prancha",
+   725,
+   739
+  ],
+  [
+   "alta,",
+   739,
+   753
+  ],
+  [
+   "uma",
+   769,
+   772
+  ],
+  [
+   "mão",
+   772,
+   776
+  ],
+  [
+   "de",
+   776,
+   779
+  ],
+  [
+   "cada",
+   779,
+   785
+  ],
+  [
+   "vez.",
+   785,
+   795
+  ],
+  [
+   "Oito",
+   815,
+   823
+  ],
+  [
+   "de",
+   823,
+   828
+  ],
+  [
+   "cada",
+   828,
+   833
+  ],
+  [
+   "lado.",
+   833,
+   845
+  ],
+  [
+   "Comece",
+   862,
+   873
+  ],
+  [
+   "leve!",
+   873,
+   890
+  ],
+  [
+   "Eu",
+   901,
+   904
+  ],
+  [
+   "prefiro",
+   904,
+   911
+  ],
+  [
+   "uma",
+   911,
+   916
+  ],
+  [
+   "garrafinha",
+   916,
+   931
+  ],
+  [
+   "bem",
+   931,
+   938
+  ],
+  [
+   "feita",
+   938,
+   955
+  ],
+  [
+   "a",
+   955,
+   958
+  ],
+  [
+   "um",
+   958,
+   962
+  ],
+  [
+   "galão",
+   962,
+   973
+  ],
+  [
+   "no",
+   973,
+   976
+  ],
+  [
+   "sacrifício.",
+   976,
+   1003
+  ],
+  [
+   "Dor",
+   1018,
+   1021
+  ],
+  [
+   "à",
+   1021,
+   1025
+  ],
+  [
+   "noite",
+   1025,
+   1035
+  ],
+  [
+   "ou",
+   1035,
+   1049
+  ],
+  [
+   "braço",
+   1052,
+   1061
+  ],
+  [
+   "que",
+   1061,
+   1064
+  ],
+  [
+   "não",
+   1064,
+   1067
+  ],
+  [
+   "sobe?",
+   1067,
+   1082
+  ],
+  [
+   "Aí",
+   1097,
+   1105
+  ],
+  [
+   "é",
+   1105,
+   1108
+  ],
+  [
+   "com",
+   1108,
+   1112
+  ],
+  [
+   "médico",
+   1112,
+   1125
+  ],
+  [
+   "ou",
+   1125,
+   1136
+  ],
+  [
+   "fisioterapeuta.",
+   1136,
+   1162
+  ],
+  [
+   "Salve",
+   1178,
+   1187
+  ],
+  [
+   "o",
+   1187,
+   1190
+  ],
+  [
+   "treino",
+   1190,
+   1198
+  ],
+  [
+   "de",
+   1198,
+   1204
+  ],
+  [
+   "ombro",
+   1204,
+   1216
+  ],
+  [
+   "e",
+   1216,
+   1224
+  ],
+  [
+   "siga",
+   1224,
+   1231
+  ],
+  [
+   "a",
+   1231,
+   1235
+  ],
+  [
+   "Treino",
+   1235,
+   1243
+  ],
+  [
+   "na",
+   1243,
+   1247
+  ],
+  [
+   "Sala!",
+   1247,
+   1260
+  ]
+ ]
+}

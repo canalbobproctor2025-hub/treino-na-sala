@@ -1,0 +1,610 @@
+{
+ "nome": "flexao-parede-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "FLEXÃO",
+  "l2": "NA PAREDE",
+  "fundo": "coral",
+  "ex": "flexaoParede"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "A flexão mais fácil do mundo fica de pé. E você começa hoje!",
+   "ex": "flexaoParede",
+   "top": "A MAIS FÁCIL",
+   "nota": "começa hoje",
+   "em": "comeca"
+  },
+  {
+   "t": "nina",
+   "n": "É perfeita pra quem nunca treinou, está acima do peso ou voltando agora.",
+   "top": "PRA QUEM É?",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Pra mim não",
+   "bem": "nunca"
+  },
+  {
+   "t": "ex",
+   "n": "Mãos na parede, na altura do peito. Corpo reto, da cabeça ao calcanhar.",
+   "ex": "flexaoParede",
+   "top": "CORPO RETO",
+   "nota": "mãos na altura do peito",
+   "em": "altura",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: três séries de dez.",
+   "ex": "flexaoParede",
+   "semana": [
+    1,
+    "3 x 10"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: três de quinze. Deu conta? Afaste um pouco os pés.",
+   "ex": "flexaoParede",
+   "semana": [
+    2,
+    "3 x 15"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: desça pro sofá. Três séries de seis.",
+   "ex": "flexaoSofa",
+   "semana": [
+    3,
+    "3 x 6"
+   ],
+   "balao": "Ah, não!",
+   "bem": "sofa"
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: no sofá, três séries de dez. Olha o quanto você evoluiu!",
+   "ex": "flexaoSofa",
+   "semana": [
+    4,
+    "3 x 10"
+   ]
+  },
+  {
+   "t": "fim",
+   "n": "Salve o desafio e mande pra quem diz que não consegue. Siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Conseguiu..."
+  }
+ ],
+ "legenda": "Você sabia que a flexão na parede é um ótimo ponto de partida? 🧱\n\nDesafio de 30 dias:\nSemana 1: 3 x 10 na parede\nSemana 2: 3 x 15 na parede, pés um pouco mais longe\nSemana 3: 3 x 6 no sofá\nSemana 4: 3 x 10 no sofá\n\nDia sim, dia não. Sofá sempre encostado na parede.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#flexao #iniciante #desafio30dias #treinoemcasa #exercicioemcasa",
+ "tags": "#flexao #iniciante #desafio30dias #treinoemcasa #exercicioemcasa",
+ "tema": 3,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/39-flexao-parede-30-dias.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.889024999999947
+  ],
+  [
+   4.339024999999992,
+   8.972109000000046
+  ],
+  [
+   9.422109000000091,
+   14.104489999999942
+  ],
+  [
+   14.554489999999987,
+   16.933221000000003
+  ],
+  [
+   17.38322100000005,
+   22.286464000000024
+  ],
+  [
+   22.73646399999984,
+   26.85115799999994
+  ],
+  [
+   27.301157999999987,
+   33.33358399999997
+  ],
+  [
+   33.78358400000002,
+   38.69746200000009
+  ]
+ ],
+ "total": 1206,
+ "inicios": [
+  0,
+  126,
+  278,
+  432,
+  517,
+  678,
+  815,
+  1009
+ ],
+ "palavras": [
+  [
+   "A",
+   2,
+   4
+  ],
+  [
+   "flexão",
+   4,
+   16
+  ],
+  [
+   "mais",
+   16,
+   24
+  ],
+  [
+   "fácil",
+   24,
+   35
+  ],
+  [
+   "do",
+   35,
+   41
+  ],
+  [
+   "mundo",
+   41,
+   47
+  ],
+  [
+   "fica",
+   47,
+   54
+  ],
+  [
+   "de",
+   54,
+   60
+  ],
+  [
+   "pé.",
+   60,
+   67
+  ],
+  [
+   "E",
+   70,
+   79
+  ],
+  [
+   "você",
+   79,
+   85
+  ],
+  [
+   "começa",
+   85,
+   95
+  ],
+  [
+   "hoje!",
+   95,
+   112
+  ],
+  [
+   "É",
+   130,
+   133
+  ],
+  [
+   "perfeita",
+   133,
+   153
+  ],
+  [
+   "pra",
+   153,
+   158
+  ],
+  [
+   "quem",
+   158,
+   163
+  ],
+  [
+   "nunca",
+   163,
+   173
+  ],
+  [
+   "treinou,",
+   173,
+   187
+  ],
+  [
+   "está",
+   194,
+   202
+  ],
+  [
+   "acima",
+   202,
+   212
+  ],
+  [
+   "do",
+   212,
+   217
+  ],
+  [
+   "peso",
+   217,
+   229
+  ],
+  [
+   "ou",
+   229,
+   240
+  ],
+  [
+   "voltando",
+   240,
+   255
+  ],
+  [
+   "agora.",
+   255,
+   266
+  ],
+  [
+   "Mãos",
+   284,
+   289
+  ],
+  [
+   "na",
+   289,
+   295
+  ],
+  [
+   "parede,",
+   295,
+   311
+  ],
+  [
+   "na",
+   316,
+   319
+  ],
+  [
+   "altura",
+   319,
+   326
+  ],
+  [
+   "do",
+   326,
+   333
+  ],
+  [
+   "peito.",
+   333,
+   346
+  ],
+  [
+   "Corpo",
+   356,
+   367
+  ],
+  [
+   "reto,",
+   367,
+   383
+  ],
+  [
+   "da",
+   385,
+   388
+  ],
+  [
+   "cabeça",
+   388,
+   398
+  ],
+  [
+   "ao",
+   398,
+   406
+  ],
+  [
+   "calcanhar.",
+   406,
+   419
+  ],
+  [
+   "Semana",
+   437,
+   448
+  ],
+  [
+   "um:",
+   448,
+   461
+  ],
+  [
+   "três",
+   461,
+   473
+  ],
+  [
+   "séries",
+   473,
+   487
+  ],
+  [
+   "de",
+   487,
+   491
+  ],
+  [
+   "dez.",
+   491,
+   508
+  ],
+  [
+   "Semana",
+   521,
+   530
+  ],
+  [
+   "dois:",
+   530,
+   547
+  ],
+  [
+   "três",
+   547,
+   563
+  ],
+  [
+   "de",
+   563,
+   572
+  ],
+  [
+   "quinze.",
+   572,
+   593
+  ],
+  [
+   "Deu",
+   593,
+   600
+  ],
+  [
+   "conta?",
+   600,
+   608
+  ],
+  [
+   "Afaste",
+   629,
+   641
+  ],
+  [
+   "um",
+   641,
+   646
+  ],
+  [
+   "pouco",
+   646,
+   649
+  ],
+  [
+   "os",
+   649,
+   655
+  ],
+  [
+   "pés.",
+   655,
+   664
+  ],
+  [
+   "Semana",
+   682,
+   691
+  ],
+  [
+   "três:",
+   691,
+   713
+  ],
+  [
+   "desça",
+   713,
+   722
+  ],
+  [
+   "pro",
+   722,
+   728
+  ],
+  [
+   "sofá.",
+   728,
+   739
+  ],
+  [
+   "Três",
+   739,
+   766
+  ],
+  [
+   "séries",
+   766,
+   780
+  ],
+  [
+   "de",
+   780,
+   784
+  ],
+  [
+   "seis.",
+   784,
+   806
+  ],
+  [
+   "Semana",
+   819,
+   827
+  ],
+  [
+   "quatro:",
+   827,
+   853
+  ],
+  [
+   "no",
+   853,
+   862
+  ],
+  [
+   "sofá,",
+   862,
+   877
+  ],
+  [
+   "três",
+   877,
+   899
+  ],
+  [
+   "séries",
+   899,
+   911
+  ],
+  [
+   "de",
+   911,
+   914
+  ],
+  [
+   "dez.",
+   914,
+   937
+  ],
+  [
+   "Olha",
+   937,
+   949
+  ],
+  [
+   "o",
+   949,
+   953
+  ],
+  [
+   "quanto",
+   953,
+   964
+  ],
+  [
+   "você",
+   964,
+   979
+  ],
+  [
+   "evoluiu!",
+   979,
+   1001
+  ],
+  [
+   "Salve",
+   1014,
+   1023
+  ],
+  [
+   "o",
+   1023,
+   1024
+  ],
+  [
+   "desafio",
+   1024,
+   1043
+  ],
+  [
+   "e",
+   1043,
+   1050
+  ],
+  [
+   "mande",
+   1050,
+   1063
+  ],
+  [
+   "pra",
+   1063,
+   1065
+  ],
+  [
+   "quem",
+   1065,
+   1070
+  ],
+  [
+   "diz",
+   1070,
+   1076
+  ],
+  [
+   "que",
+   1076,
+   1079
+  ],
+  [
+   "não",
+   1079,
+   1083
+  ],
+  [
+   "consegue.",
+   1083,
+   1097
+  ],
+  [
+   "Siga",
+   1112,
+   1123
+  ],
+  [
+   "a",
+   1123,
+   1127
+  ],
+  [
+   "Treino",
+   1127,
+   1136
+  ],
+  [
+   "na",
+   1136,
+   1140
+  ],
+  [
+   "Sala!",
+   1140,
+   1154
+  ]
+ ]
+}

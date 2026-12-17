@@ -1,0 +1,651 @@
+{
+ "nome": "caminhada-depois-da-ceia",
+ "capa": {
+  "selo": "DEPOIS DA CEIA",
+  "l1": "LEVANTE POR",
+  "l2": "5 MINUTOS",
+  "fundo": "petroleo",
+  "ex": "caminhar"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Acabou de comer e já foi pro sofá? Espera aí!",
+   "ex": "sentada",
+   "top": "JÁ FOI PRO SOFÁ?",
+   "balao": "Vem, vem...",
+   "bem": "espera"
+  },
+  {
+   "t": "parte",
+   "n": "Depois da refeição, o açúcar no sangue sobe. É normal!",
+   "parte": "coracao",
+   "humor": "feliz",
+   "top": "DEPOIS DE COMER",
+   "nota": "o açúcar sobe",
+   "em": "sobe"
+  },
+  {
+   "t": "numero",
+   "n": "Uma revisão de sete estudos viu que pausas curtas, com caminhada leve, ajudam a segurar essa subida.",
+   "top": "Caminhada leve, em pausas curtas",
+   "num": "AJUDA",
+   "txt": "a segurar o açúcar depois de comer",
+   "fonte": "Buffey e colegas, Sports Medicine, 2022 (7 estudos)",
+   "em": "ajudam",
+   "ex": "caminhar"
+  },
+  {
+   "t": "parte",
+   "n": "Quando você anda, eu uso parte desse açúcar como combustível. Me leva pra passear!",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "EU USO O AÇÚCAR",
+   "balao": "Passear!",
+   "bem": "passear"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco minutinhos já valem. Dê uma volta no quarteirão ou pela casa.",
+   "ex": "caminhar",
+   "top": "5 MINUTOS",
+   "nota": "sem pressa",
+   "em": "volta"
+  },
+  {
+   "t": "nina",
+   "n": "Melhor ainda: chame a família toda pra ir junto. Dá até pra ver as luzes de Natal!",
+   "top": "VÁ EM FAMÍLIA",
+   "gesto": "oi",
+   "sofa": "derrotado",
+   "balao": "Fiquei sozinho",
+   "bem": "junto"
+  },
+  {
+   "t": "nina",
+   "n": "Se você tem diabetes e usa insulina, siga a orientação do seu médico.",
+   "top": "TEM DIABETES?",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande no grupo da família e siga a Treino na Sala!",
+   "top": "MANDE NO GRUPO",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que andar um pouco depois de comer ajuda a segurar o açúcar no sangue? 🎄🚶\n\nUma revisão de 7 estudos viu esse efeito com pausas curtas de caminhada leve.\n\nComo fazer: 5 minutos depois da ceia, sem pressa, de preferência em família.\n\nTem diabetes e usa insulina? Siga a orientação do seu médico.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#natal #caminhada #glicose #treinoemcasa #saude",
+ "tags": "#natal #caminhada #glicose #treinoemcasa #saude",
+ "festa": true,
+ "tema": 1,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/32-caminhada-depois-da-ceia.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   2.2120409999999993
+  ],
+  [
+   2.6620410000000447,
+   6.43786799999998
+  ],
+  [
+   6.887868000000026,
+   13.386756999999989
+  ],
+  [
+   13.836757000000034,
+   18.91190400000005
+  ],
+  [
+   19.361904000000095,
+   23.545419000000265
+  ],
+  [
+   23.995419000000084,
+   29.633060000000114
+  ],
+  [
+   30.08306000000016,
+   34.01403500000015
+  ],
+  [
+   34.464035000000194,
+   37.539704000000256
+  ]
+ ],
+ "total": 1171,
+ "inicios": [
+  0,
+  75,
+  202,
+  411,
+  576,
+  715,
+  898,
+  1029
+ ],
+ "palavras": [
+  [
+   "Acabou",
+   2,
+   11
+  ],
+  [
+   "de",
+   11,
+   14
+  ],
+  [
+   "comer",
+   14,
+   20
+  ],
+  [
+   "e",
+   20,
+   25
+  ],
+  [
+   "já",
+   25,
+   29
+  ],
+  [
+   "foi",
+   29,
+   32
+  ],
+  [
+   "pro",
+   32,
+   36
+  ],
+  [
+   "sofá?",
+   36,
+   47
+  ],
+  [
+   "Espera",
+   52,
+   59
+  ],
+  [
+   "aí!",
+   59,
+   67
+  ],
+  [
+   "Depois",
+   80,
+   86
+  ],
+  [
+   "da",
+   86,
+   92
+  ],
+  [
+   "refeição,",
+   92,
+   110
+  ],
+  [
+   "o",
+   121,
+   124
+  ],
+  [
+   "açúcar",
+   124,
+   133
+  ],
+  [
+   "no",
+   133,
+   139
+  ],
+  [
+   "sangue",
+   139,
+   148
+  ],
+  [
+   "sobe.",
+   148,
+   166
+  ],
+  [
+   "É",
+   173,
+   178
+  ],
+  [
+   "normal!",
+   178,
+   188
+  ],
+  [
+   "Uma",
+   207,
+   209
+  ],
+  [
+   "revisão",
+   209,
+   221
+  ],
+  [
+   "de",
+   221,
+   226
+  ],
+  [
+   "sete",
+   226,
+   238
+  ],
+  [
+   "estudos",
+   238,
+   256
+  ],
+  [
+   "viu",
+   256,
+   261
+  ],
+  [
+   "que",
+   261,
+   266
+  ],
+  [
+   "pausas",
+   266,
+   276
+  ],
+  [
+   "curtas,",
+   276,
+   294
+  ],
+  [
+   "com",
+   302,
+   308
+  ],
+  [
+   "caminhada",
+   308,
+   323
+  ],
+  [
+   "leve,",
+   323,
+   343
+  ],
+  [
+   "ajudam",
+   352,
+   367
+  ],
+  [
+   "a",
+   367,
+   371
+  ],
+  [
+   "segurar",
+   371,
+   380
+  ],
+  [
+   "essa",
+   380,
+   386
+  ],
+  [
+   "subida.",
+   386,
+   399
+  ],
+  [
+   "Quando",
+   415,
+   420
+  ],
+  [
+   "você",
+   420,
+   430
+  ],
+  [
+   "anda,",
+   430,
+   441
+  ],
+  [
+   "eu",
+   448,
+   450
+  ],
+  [
+   "uso",
+   450,
+   458
+  ],
+  [
+   "parte",
+   458,
+   468
+  ],
+  [
+   "desse",
+   468,
+   476
+  ],
+  [
+   "açúcar",
+   476,
+   491
+  ],
+  [
+   "como",
+   491,
+   498
+  ],
+  [
+   "combustível.",
+   498,
+   522
+  ],
+  [
+   "Me",
+   532,
+   539
+  ],
+  [
+   "leva",
+   539,
+   546
+  ],
+  [
+   "pra",
+   546,
+   551
+  ],
+  [
+   "passear!",
+   551,
+   565
+  ],
+  [
+   "Cinco",
+   582,
+   591
+  ],
+  [
+   "minutinhos",
+   591,
+   605
+  ],
+  [
+   "já",
+   605,
+   612
+  ],
+  [
+   "valem.",
+   612,
+   627
+  ],
+  [
+   "Dê",
+   627,
+   643
+  ],
+  [
+   "uma",
+   643,
+   647
+  ],
+  [
+   "volta",
+   647,
+   655
+  ],
+  [
+   "no",
+   655,
+   660
+  ],
+  [
+   "quarteirão",
+   660,
+   674
+  ],
+  [
+   "ou",
+   674,
+   682
+  ],
+  [
+   "pela",
+   682,
+   690
+  ],
+  [
+   "casa.",
+   690,
+   703
+  ],
+  [
+   "Melhor",
+   720,
+   726
+  ],
+  [
+   "ainda:",
+   726,
+   737
+  ],
+  [
+   "chame",
+   755,
+   764
+  ],
+  [
+   "a",
+   764,
+   769
+  ],
+  [
+   "família",
+   769,
+   786
+  ],
+  [
+   "toda",
+   786,
+   794
+  ],
+  [
+   "pra",
+   794,
+   802
+  ],
+  [
+   "ir",
+   802,
+   807
+  ],
+  [
+   "junto.",
+   807,
+   821
+  ],
+  [
+   "Dá",
+   833,
+   837
+  ],
+  [
+   "até",
+   837,
+   844
+  ],
+  [
+   "pra",
+   844,
+   848
+  ],
+  [
+   "ver",
+   848,
+   851
+  ],
+  [
+   "as",
+   851,
+   857
+  ],
+  [
+   "luzes",
+   857,
+   866
+  ],
+  [
+   "de",
+   866,
+   870
+  ],
+  [
+   "Natal!",
+   870,
+   887
+  ],
+  [
+   "Se",
+   902,
+   904
+  ],
+  [
+   "você",
+   904,
+   910
+  ],
+  [
+   "tem",
+   910,
+   916
+  ],
+  [
+   "diabetes",
+   916,
+   928
+  ],
+  [
+   "e",
+   928,
+   939
+  ],
+  [
+   "usa",
+   939,
+   943
+  ],
+  [
+   "insulina,",
+   943,
+   960
+  ],
+  [
+   "siga",
+   967,
+   976
+  ],
+  [
+   "a",
+   976,
+   979
+  ],
+  [
+   "orientação",
+   979,
+   994
+  ],
+  [
+   "do",
+   994,
+   998
+  ],
+  [
+   "seu",
+   998,
+   1003
+  ],
+  [
+   "médico.",
+   1003,
+   1015
+  ],
+  [
+   "Mande",
+   1034,
+   1044
+  ],
+  [
+   "no",
+   1044,
+   1049
+  ],
+  [
+   "grupo",
+   1049,
+   1054
+  ],
+  [
+   "da",
+   1054,
+   1059
+  ],
+  [
+   "família",
+   1059,
+   1073
+  ],
+  [
+   "e",
+   1073,
+   1078
+  ],
+  [
+   "siga",
+   1078,
+   1090
+  ],
+  [
+   "a",
+   1090,
+   1093
+  ],
+  [
+   "Treino",
+   1093,
+   1102
+  ],
+  [
+   "na",
+   1102,
+   1106
+  ],
+  [
+   "Sala!",
+   1106,
+   1120
+  ]
+ ]
+}

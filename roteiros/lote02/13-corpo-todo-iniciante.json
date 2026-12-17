@@ -1,0 +1,597 @@
+{
+ "nome": "corpo-todo-iniciante",
+ "capa": {
+  "selo": "PRA INICIANTE",
+  "l1": "CORPO TODO",
+  "l2": "SEM APARELHO",
+  "fundo": "petroleo",
+  "ex": "afundoTras"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Nunca treinou na vida? Comece por estes cinco movimentos!",
+   "top": "DO ZERO",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Ou deita aqui",
+   "bem": "comece"
+  },
+  {
+   "t": "ex",
+   "n": "Um: sentar e levantar do sofá, dez vezes. Coxas e glúteos.",
+   "ex": "sentarLevantar",
+   "top": "1. SENTAR E LEVANTAR",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: flexão na parede, dez vezes. Peito e braços.",
+   "ex": "flexaoParede",
+   "top": "2. FLEXÃO NA PAREDE",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Três: remada com mochila, dez vezes. Costas.",
+   "ex": "remada",
+   "top": "3. REMADA",
+   "num": "10 x",
+   "nota": "mochila leve",
+   "em": "mochila"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: ponte no chão, doze vezes. Bumbum e posterior da coxa.",
+   "ex": "ponte",
+   "top": "4. PONTE",
+   "num": "12 x"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco: inseto morto, seis de cada lado. O nome é feio, mas o abdômen adora!",
+   "ex": "inseto",
+   "top": "5. INSETO MORTO",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "lista",
+   "n": "Faça duas voltas na primeira semana e três na segunda. Treine segunda, quarta e sexta.",
+   "top": "O PLANO",
+   "itens": [
+    "Semana 1: 2 voltas",
+    "Semana 2: 3 voltas",
+    "Segunda, quarta e sexta"
+   ],
+   "ems": [
+    "duas",
+    "tres",
+    "treine"
+   ]
+  },
+  {
+   "t": "fim",
+   "n": "Salve este treino e siga a Treino na Sala. O primeiro passo é na sala mesmo!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Traidor!"
+  }
+ ],
+ "legenda": "Você sabia que dá pra treinar o corpo todo com 5 movimentos e sem aparelho? 🏠\n\n1. Sentar e levantar do sofá: 10\n2. Flexão na parede: 10\n3. Remada com mochila: 10\n4. Ponte: 12\n5. Inseto morto: 6 de cada lado\n\nSemana 1: 2 voltas. Semana 2: 3 voltas. Segunda, quarta e sexta.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#treinoemcasa #iniciante #corpotodo #semaparelho #exercicioemcasa",
+ "tags": "#treinoemcasa #iniciante #corpotodo #semaparelho #exercicioemcasa",
+ "tema": 2,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/13-corpo-todo-iniciante.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   3.7352600000000393
+  ],
+  [
+   4.185260000000085,
+   7.894399000000135
+  ],
+  [
+   8.34439900000018,
+   12.010045000000105
+  ],
+  [
+   12.460045000000036,
+   15.970498000000134
+  ],
+  [
+   16.42049800000018,
+   21.849410000000148
+  ],
+  [
+   22.299410000000194,
+   28.124897000000146
+  ],
+  [
+   28.574897000000192,
+   34.57671100000016
+  ],
+  [
+   35.02671100000009,
+   39.68172200000015
+  ]
+ ],
+ "total": 1235,
+ "inicios": [
+  0,
+  121,
+  246,
+  369,
+  488,
+  664,
+  853,
+  1046
+ ],
+ "palavras": [
+  [
+   "Nunca",
+   2,
+   12
+  ],
+  [
+   "treinou",
+   12,
+   22
+  ],
+  [
+   "na",
+   22,
+   26
+  ],
+  [
+   "vida?",
+   26,
+   36
+  ],
+  [
+   "Comece",
+   49,
+   62
+  ],
+  [
+   "por",
+   62,
+   68
+  ],
+  [
+   "estes",
+   68,
+   77
+  ],
+  [
+   "cinco",
+   77,
+   85
+  ],
+  [
+   "movimentos!",
+   85,
+   105
+  ],
+  [
+   "Um:",
+   126,
+   130
+  ],
+  [
+   "sentar",
+   130,
+   146
+  ],
+  [
+   "e",
+   146,
+   151
+  ],
+  [
+   "levantar",
+   151,
+   161
+  ],
+  [
+   "do",
+   161,
+   166
+  ],
+  [
+   "sofá,",
+   166,
+   175
+  ],
+  [
+   "dez",
+   175,
+   181
+  ],
+  [
+   "vezes.",
+   181,
+   196
+  ],
+  [
+   "Coxas",
+   202,
+   212
+  ],
+  [
+   "e",
+   212,
+   216
+  ],
+  [
+   "glúteos.",
+   216,
+   236
+  ],
+  [
+   "Dois:",
+   250,
+   265
+  ],
+  [
+   "flexão",
+   272,
+   282
+  ],
+  [
+   "na",
+   282,
+   286
+  ],
+  [
+   "parede,",
+   286,
+   298
+  ],
+  [
+   "dez",
+   301,
+   307
+  ],
+  [
+   "vezes.",
+   307,
+   321
+  ],
+  [
+   "Peito",
+   327,
+   337
+  ],
+  [
+   "e",
+   337,
+   341
+  ],
+  [
+   "braços.",
+   341,
+   354
+  ],
+  [
+   "Três:",
+   375,
+   383
+  ],
+  [
+   "remada",
+   395,
+   404
+  ],
+  [
+   "com",
+   404,
+   410
+  ],
+  [
+   "mochila,",
+   410,
+   424
+  ],
+  [
+   "dez",
+   430,
+   436
+  ],
+  [
+   "vezes.",
+   436,
+   452
+  ],
+  [
+   "Costas.",
+   459,
+   477
+  ],
+  [
+   "Quatro:",
+   493,
+   506
+  ],
+  [
+   "ponte",
+   524,
+   530
+  ],
+  [
+   "no",
+   530,
+   536
+  ],
+  [
+   "chão,",
+   536,
+   547
+  ],
+  [
+   "doze",
+   559,
+   568
+  ],
+  [
+   "vezes.",
+   568,
+   580
+  ],
+  [
+   "Bumbum",
+   604,
+   618
+  ],
+  [
+   "e",
+   618,
+   623
+  ],
+  [
+   "posterior",
+   623,
+   631
+  ],
+  [
+   "da",
+   631,
+   639
+  ],
+  [
+   "coxa.",
+   639,
+   653
+  ],
+  [
+   "Cinco:",
+   671,
+   686
+  ],
+  [
+   "inseto",
+   696,
+   703
+  ],
+  [
+   "morto,",
+   703,
+   718
+  ],
+  [
+   "seis",
+   724,
+   731
+  ],
+  [
+   "de",
+   731,
+   738
+  ],
+  [
+   "cada",
+   738,
+   746
+  ],
+  [
+   "lado.",
+   746,
+   760
+  ],
+  [
+   "O",
+   772,
+   775
+  ],
+  [
+   "nome",
+   775,
+   779
+  ],
+  [
+   "é",
+   779,
+   785
+  ],
+  [
+   "feio,",
+   785,
+   794
+  ],
+  [
+   "mas",
+   794,
+   799
+  ],
+  [
+   "o",
+   799,
+   805
+  ],
+  [
+   "abdômen",
+   805,
+   821
+  ],
+  [
+   "adora!",
+   821,
+   841
+  ],
+  [
+   "Faça",
+   857,
+   865
+  ],
+  [
+   "duas",
+   865,
+   877
+  ],
+  [
+   "voltas",
+   877,
+   892
+  ],
+  [
+   "na",
+   892,
+   894
+  ],
+  [
+   "primeira",
+   894,
+   903
+  ],
+  [
+   "semana",
+   903,
+   919
+  ],
+  [
+   "e",
+   919,
+   928
+  ],
+  [
+   "três",
+   928,
+   939
+  ],
+  [
+   "na",
+   939,
+   944
+  ],
+  [
+   "segunda.",
+   944,
+   958
+  ],
+  [
+   "Treine",
+   974,
+   980
+  ],
+  [
+   "segunda,",
+   980,
+   996
+  ],
+  [
+   "quarta",
+   1003,
+   1016
+  ],
+  [
+   "e",
+   1016,
+   1021
+  ],
+  [
+   "sexta.",
+   1021,
+   1038
+  ],
+  [
+   "Salve",
+   1051,
+   1066
+  ],
+  [
+   "este",
+   1066,
+   1070
+  ],
+  [
+   "treino",
+   1070,
+   1087
+  ],
+  [
+   "e",
+   1087,
+   1096
+  ],
+  [
+   "siga",
+   1096,
+   1106
+  ],
+  [
+   "a",
+   1106,
+   1108
+  ],
+  [
+   "Treino",
+   1108,
+   1114
+  ],
+  [
+   "na",
+   1114,
+   1118
+  ],
+  [
+   "Sala.",
+   1118,
+   1129
+  ],
+  [
+   "O",
+   1138,
+   1139
+  ],
+  [
+   "primeiro",
+   1139,
+   1146
+  ],
+  [
+   "passo",
+   1146,
+   1154
+  ],
+  [
+   "é",
+   1154,
+   1159
+  ],
+  [
+   "na",
+   1159,
+   1165
+  ],
+  [
+   "sala",
+   1165,
+   1175
+  ],
+  [
+   "mesmo!",
+   1175,
+   1184
+  ]
+ ]
+}

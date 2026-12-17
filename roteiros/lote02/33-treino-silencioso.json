@@ -1,0 +1,562 @@
+{
+ "nome": "treino-silencioso",
+ "capa": {
+  "selo": "SEM BARULHO",
+  "l1": "TREINO PRA",
+  "l2": "APARTAMENTO",
+  "fundo": "azul",
+  "ex": "ponteUni"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Mora em apartamento? Este treino não acorda nem o vizinho de baixo!",
+   "top": "SEM BARULHO",
+   "gesto": "cintura",
+   "sofa": "bravo",
+   "balao": "Shhh!",
+   "bem": "vizinho",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Um: agachamento lento. Três segundos pra descer, doze vezes.",
+   "ex": "agachamento",
+   "top": "1. AGACHA LENTO",
+   "num": "12 x",
+   "ciclo": 100,
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Dois: afundo pra trás, pisando macio. Oito de cada lado.",
+   "ex": "afundoTras",
+   "top": "2. AFUNDO",
+   "num": "8 CADA LADO",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Três: inseto morto. Oito de cada lado, sem tirar a lombar do chão.",
+   "ex": "inseto",
+   "top": "3. INSETO MORTO",
+   "num": "8 CADA LADO",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: ponte com uma perna. Oito de cada lado.",
+   "ex": "ponteUni",
+   "top": "4. PONTE",
+   "num": "8 CADA LADO",
+   "noite": true
+  },
+  {
+   "t": "ex",
+   "n": "Cinco: prancha, vinte e cinco segundos.",
+   "ex": "prancha",
+   "top": "5. PRANCHA",
+   "crono": true,
+   "noite": true
+  },
+  {
+   "t": "nina",
+   "n": "Três voltas. Zero pulo. E devagar, fica até mais difícil!",
+   "top": "3 VOLTAS, 0 PULO",
+   "gesto": "forte",
+   "sofa": "susto",
+   "balao": "Nem ouvi!",
+   "bem": "pulo",
+   "noite": true
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra treinar à noite e mande pra quem mora em apartamento. Siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "noite": true
+  }
+ ],
+ "legenda": "Você sabia que treinar devagar, sem pular, pode ser até mais difícil? 🤫\n\nTreino silencioso:\n1. Agachamento lento: 12\n2. Afundo pra trás: 8 de cada lado\n3. Inseto morto: 8 de cada lado\n4. Ponte com uma perna: 8 de cada lado\n5. Prancha: 25 segundos\n\n3 voltas, com 1 minuto de descanso.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#apartamento #treinosilencioso #treinoemcasa #semimpacto #exercicioemcasa",
+ "tags": "#apartamento #treinosilencioso #treinoemcasa #semimpacto #exercicioemcasa",
+ "tema": 2,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote02/33-treino-silencioso.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.1545350000001235
+  ],
+  [
+   4.604535000000169,
+   9.269433000000163
+  ],
+  [
+   9.719433000000208,
+   14.428413000000091
+  ],
+  [
+   14.878413000000137,
+   19.893265000000156
+  ],
+  [
+   20.3432650000002,
+   24.050067000000126
+  ],
+  [
+   24.500066999999945,
+   27.70541800000001
+  ],
+  [
+   28.155418000000054,
+   32.04589400000009
+  ],
+  [
+   32.495894000000135,
+   38.01852500000018
+  ]
+ ],
+ "total": 1186,
+ "inicios": [
+  0,
+  134,
+  287,
+  442,
+  606,
+  731,
+  840,
+  970
+ ],
+ "palavras": [
+  [
+   "Mora",
+   2,
+   5
+  ],
+  [
+   "em",
+   5,
+   8
+  ],
+  [
+   "apartamento?",
+   8,
+   34
+  ],
+  [
+   "Este",
+   44,
+   53
+  ],
+  [
+   "treino",
+   53,
+   63
+  ],
+  [
+   "não",
+   63,
+   67
+  ],
+  [
+   "acorda",
+   67,
+   83
+  ],
+  [
+   "nem",
+   83,
+   93
+  ],
+  [
+   "o",
+   93,
+   97
+  ],
+  [
+   "vizinho",
+   97,
+   106
+  ],
+  [
+   "de",
+   106,
+   110
+  ],
+  [
+   "baixo!",
+   110,
+   121
+  ],
+  [
+   "Um:",
+   139,
+   142
+  ],
+  [
+   "agachamento",
+   142,
+   159
+  ],
+  [
+   "lento.",
+   159,
+   178
+  ],
+  [
+   "Três",
+   193,
+   200
+  ],
+  [
+   "segundos",
+   200,
+   211
+  ],
+  [
+   "pra",
+   211,
+   220
+  ],
+  [
+   "descer,",
+   220,
+   233
+  ],
+  [
+   "doze",
+   245,
+   256
+  ],
+  [
+   "vezes.",
+   256,
+   266
+  ],
+  [
+   "Dois:",
+   292,
+   307
+  ],
+  [
+   "afundo",
+   319,
+   326
+  ],
+  [
+   "pra",
+   326,
+   332
+  ],
+  [
+   "trás,",
+   332,
+   340
+  ],
+  [
+   "pisando",
+   346,
+   356
+  ],
+  [
+   "macio.",
+   356,
+   376
+  ],
+  [
+   "Oito",
+   396,
+   405
+  ],
+  [
+   "de",
+   405,
+   410
+  ],
+  [
+   "cada",
+   410,
+   416
+  ],
+  [
+   "lado.",
+   416,
+   429
+  ],
+  [
+   "Três:",
+   446,
+   459
+  ],
+  [
+   "inseto",
+   476,
+   491
+  ],
+  [
+   "morto.",
+   491,
+   505
+  ],
+  [
+   "Oito",
+   521,
+   528
+  ],
+  [
+   "de",
+   528,
+   533
+  ],
+  [
+   "cada",
+   533,
+   538
+  ],
+  [
+   "lado,",
+   538,
+   551
+  ],
+  [
+   "sem",
+   551,
+   560
+  ],
+  [
+   "tirar",
+   560,
+   569
+  ],
+  [
+   "a",
+   569,
+   575
+  ],
+  [
+   "lombar",
+   575,
+   583
+  ],
+  [
+   "do",
+   583,
+   587
+  ],
+  [
+   "chão.",
+   587,
+   595
+  ],
+  [
+   "Quatro:",
+   610,
+   623
+  ],
+  [
+   "ponte",
+   638,
+   647
+  ],
+  [
+   "com",
+   647,
+   656
+  ],
+  [
+   "uma",
+   656,
+   662
+  ],
+  [
+   "perna.",
+   662,
+   677
+  ],
+  [
+   "Oito",
+   689,
+   695
+  ],
+  [
+   "de",
+   695,
+   700
+  ],
+  [
+   "cada",
+   700,
+   706
+  ],
+  [
+   "lado.",
+   706,
+   719
+  ],
+  [
+   "Cinco:",
+   736,
+   752
+  ],
+  [
+   "prancha,",
+   766,
+   780
+  ],
+  [
+   "vinte",
+   786,
+   794
+  ],
+  [
+   "e",
+   794,
+   799
+  ],
+  [
+   "cinco",
+   799,
+   808
+  ],
+  [
+   "segundos.",
+   808,
+   823
+  ],
+  [
+   "Três",
+   845,
+   854
+  ],
+  [
+   "voltas.",
+   854,
+   872
+  ],
+  [
+   "Zero",
+   877,
+   883
+  ],
+  [
+   "pulo.",
+   883,
+   902
+  ],
+  [
+   "E",
+   902,
+   906
+  ],
+  [
+   "devagar,",
+   906,
+   919
+  ],
+  [
+   "fica",
+   926,
+   931
+  ],
+  [
+   "até",
+   931,
+   936
+  ],
+  [
+   "mais",
+   936,
+   941
+  ],
+  [
+   "difícil!",
+   941,
+   950
+  ],
+  [
+   "Salve",
+   975,
+   987
+  ],
+  [
+   "pra",
+   987,
+   992
+  ],
+  [
+   "treinar",
+   992,
+   1003
+  ],
+  [
+   "à",
+   1003,
+   1008
+  ],
+  [
+   "noite",
+   1008,
+   1019
+  ],
+  [
+   "e",
+   1019,
+   1032
+  ],
+  [
+   "mande",
+   1032,
+   1042
+  ],
+  [
+   "pra",
+   1042,
+   1045
+  ],
+  [
+   "quem",
+   1045,
+   1051
+  ],
+  [
+   "mora",
+   1051,
+   1064
+  ],
+  [
+   "em",
+   1064,
+   1066
+  ],
+  [
+   "apartamento.",
+   1066,
+   1084
+  ],
+  [
+   "Siga",
+   1095,
+   1105
+  ],
+  [
+   "a",
+   1105,
+   1108
+  ],
+  [
+   "Treino",
+   1108,
+   1117
+  ],
+  [
+   "na",
+   1117,
+   1121
+  ],
+  [
+   "Sala!",
+   1121,
+   1135
+  ]
+ ]
+}

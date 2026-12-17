@@ -1,0 +1,512 @@
+{
+ "nome": "treino-antes-da-ceia",
+ "capa": {
+  "selo": "ANTES DA CEIA",
+  "l1": "TREINO DE",
+  "l2": "8 MINUTOS",
+  "fundo": "coral",
+  "ex": "polichinelo"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "É véspera de Natal, a casa está cheia e você tem oito minutos. Bora?",
+   "top": "VÉSPERA DE NATAL",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Hoje não, né?",
+   "bem": "bora"
+  },
+  {
+   "t": "ex",
+   "n": "Comece marchando no lugar, um minuto, pra aquecer.",
+   "ex": "marcha",
+   "top": "AQUEÇA",
+   "num": "1 MINUTO"
+  },
+  {
+   "t": "ex",
+   "n": "Agora, quinze agachamentos. Dá pra fazer esperando o forno!",
+   "ex": "agachamento",
+   "top": "1. AGACHAMENTO",
+   "num": "15 x"
+  },
+  {
+   "t": "ex",
+   "n": "Dez flexões no sofá.",
+   "ex": "flexaoSofa",
+   "top": "2. FLEXÃO NO SOFÁ",
+   "num": "10 x",
+   "balao": "Até no Natal?",
+   "bem": "sofa"
+  },
+  {
+   "t": "ex",
+   "n": "Quinze pontes de glúteo.",
+   "ex": "ponte",
+   "top": "3. PONTE",
+   "num": "15 x"
+  },
+  {
+   "t": "ex",
+   "n": "E vinte segundos de prancha. Repita tudo mais uma vez.",
+   "ex": "prancha",
+   "top": "4. PRANCHA",
+   "crono": true
+  },
+  {
+   "t": "nina",
+   "n": "Não é pra pagar a ceia. É pra você chegar nela com mais disposição!",
+   "top": "NÃO É CASTIGO",
+   "gesto": "vibra",
+   "sofa": "derrotado",
+   "balao": "Feliz Natal...",
+   "bem": "disposicao"
+  },
+  {
+   "t": "fim",
+   "n": "Chame a família, salve este reel e siga a Treino na Sala. Feliz Natal!",
+   "top": "CHAME A FAMÍLIA",
+   "em": "chame",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que 8 minutos já quebram um dia inteiro parado? 🎄\n\nTreino antes da ceia:\nMarcha: 1 minuto\nAgachamento: 15\nFlexão no sofá: 10\nPonte: 15\nPrancha: 20 segundos\nRepita os 4 últimos mais uma vez.\n\nNão é castigo pela ceia. É disposição! Feliz Natal 🎁\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#natal #treinorapido #treinoemcasa #ceiadenatal #exercicioemcasa",
+ "tags": "#natal #treinorapido #treinoemcasa #ceiadenatal #exercicioemcasa",
+ "festa": true,
+ "tema": 0,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/31-treino-antes-da-ceia.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.358003999999937
+  ],
+  [
+   4.808003999999983,
+   7.892448999999942
+  ],
+  [
+   8.342448999999988,
+   11.665238000000045
+  ],
+  [
+   12.11523800000009,
+   13.50498900000025
+  ],
+  [
+   13.954989000000296,
+   15.290817000000288
+  ],
+  [
+   15.740817000000106,
+   19.41503499999999
+  ],
+  [
+   19.865035000000034,
+   24.02442300000007
+  ],
+  [
+   24.474423000000115,
+   29.33317500000021
+  ]
+ ],
+ "total": 925,
+ "inicios": [
+  0,
+  140,
+  246,
+  359,
+  414,
+  468,
+  591,
+  730
+ ],
+ "palavras": [
+  [
+   "É",
+   2,
+   5
+  ],
+  [
+   "véspera",
+   5,
+   22
+  ],
+  [
+   "de",
+   22,
+   25
+  ],
+  [
+   "Natal,",
+   25,
+   40
+  ],
+  [
+   "a",
+   49,
+   52
+  ],
+  [
+   "casa",
+   52,
+   56
+  ],
+  [
+   "está",
+   56,
+   62
+  ],
+  [
+   "cheia",
+   62,
+   77
+  ],
+  [
+   "e",
+   77,
+   82
+  ],
+  [
+   "você",
+   82,
+   88
+  ],
+  [
+   "tem",
+   88,
+   94
+  ],
+  [
+   "oito",
+   94,
+   100
+  ],
+  [
+   "minutos.",
+   100,
+   112
+  ],
+  [
+   "Bora?",
+   115,
+   127
+  ],
+  [
+   "Comece",
+   144,
+   157
+  ],
+  [
+   "marchando",
+   157,
+   169
+  ],
+  [
+   "no",
+   169,
+   175
+  ],
+  [
+   "lugar,",
+   175,
+   185
+  ],
+  [
+   "um",
+   185,
+   203
+  ],
+  [
+   "minuto,",
+   203,
+   216
+  ],
+  [
+   "pra",
+   216,
+   221
+  ],
+  [
+   "aquecer.",
+   221,
+   235
+  ],
+  [
+   "Agora,",
+   250,
+   259
+  ],
+  [
+   "quinze",
+   259,
+   271
+  ],
+  [
+   "agachamentos.",
+   271,
+   292
+  ],
+  [
+   "Dá",
+   299,
+   304
+  ],
+  [
+   "pra",
+   304,
+   308
+  ],
+  [
+   "fazer",
+   308,
+   319
+  ],
+  [
+   "esperando",
+   319,
+   330
+  ],
+  [
+   "o",
+   330,
+   337
+  ],
+  [
+   "forno!",
+   337,
+   347
+  ],
+  [
+   "Dez",
+   363,
+   370
+  ],
+  [
+   "flexões",
+   370,
+   387
+  ],
+  [
+   "no",
+   387,
+   392
+  ],
+  [
+   "sofá.",
+   392,
+   405
+  ],
+  [
+   "Quinze",
+   419,
+   427
+  ],
+  [
+   "pontes",
+   427,
+   441
+  ],
+  [
+   "de",
+   441,
+   445
+  ],
+  [
+   "glúteo.",
+   445,
+   459
+  ],
+  [
+   "E",
+   472,
+   475
+  ],
+  [
+   "vinte",
+   475,
+   481
+  ],
+  [
+   "segundos",
+   481,
+   490
+  ],
+  [
+   "de",
+   490,
+   499
+  ],
+  [
+   "prancha.",
+   499,
+   514
+  ],
+  [
+   "Repita",
+   526,
+   538
+  ],
+  [
+   "tudo",
+   538,
+   551
+  ],
+  [
+   "mais",
+   551,
+   560
+  ],
+  [
+   "uma",
+   560,
+   565
+  ],
+  [
+   "vez.",
+   565,
+   578
+  ],
+  [
+   "Não",
+   596,
+   599
+  ],
+  [
+   "é",
+   599,
+   604
+  ],
+  [
+   "pra",
+   604,
+   607
+  ],
+  [
+   "pagar",
+   607,
+   615
+  ],
+  [
+   "a",
+   615,
+   620
+  ],
+  [
+   "ceia.",
+   620,
+   632
+  ],
+  [
+   "É",
+   647,
+   652
+  ],
+  [
+   "pra",
+   652,
+   656
+  ],
+  [
+   "você",
+   656,
+   668
+  ],
+  [
+   "chegar",
+   668,
+   677
+  ],
+  [
+   "nela",
+   677,
+   688
+  ],
+  [
+   "com",
+   688,
+   692
+  ],
+  [
+   "mais",
+   692,
+   697
+  ],
+  [
+   "disposição!",
+   697,
+   718
+  ],
+  [
+   "Chame",
+   734,
+   742
+  ],
+  [
+   "a",
+   742,
+   746
+  ],
+  [
+   "família,",
+   746,
+   755
+  ],
+  [
+   "salve",
+   771,
+   779
+  ],
+  [
+   "este",
+   779,
+   785
+  ],
+  [
+   "reel",
+   785,
+   794
+  ],
+  [
+   "e",
+   794,
+   806
+  ],
+  [
+   "siga",
+   806,
+   820
+  ],
+  [
+   "a",
+   820,
+   823
+  ],
+  [
+   "Treino",
+   823,
+   831
+  ],
+  [
+   "na",
+   831,
+   835
+  ],
+  [
+   "Sala.",
+   835,
+   845
+  ],
+  [
+   "Feliz",
+   850,
+   860
+  ],
+  [
+   "Natal!",
+   860,
+   878
+  ]
+ ]
+}

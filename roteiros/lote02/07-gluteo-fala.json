@@ -1,0 +1,602 @@
+{
+ "nome": "gluteo-fala",
+ "capa": {
+  "selo": "O GLÚTEO FALA",
+  "l1": "VOCÊ SENTA",
+  "l2": "EM MIM!",
+  "fundo": "petroleo",
+  "parte": "gluteo",
+  "humor": "bravo"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Oi, eu sou o seu glúteo. O maior músculo do seu corpo, e você só me usa de almofada!",
+   "parte": "gluteo",
+   "humor": "bravo",
+   "top": "O MAIOR MÚSCULO",
+   "balao": "Almofada, não!",
+   "bem": "almofada"
+  },
+  {
+   "t": "parte",
+   "n": "Eu te levanto da cadeira, subo a escada e ajudo a segurar o seu quadril.",
+   "parte": "gluteo",
+   "humor": "feliz",
+   "sofa": "bravo",
+   "top": "EU FAÇO DE TUDO",
+   "balao": "Ele é meu!",
+   "bem": "quadril"
+  },
+  {
+   "t": "ex",
+   "n": "Quer me acordar? Faça a ponte. Deite, dobre os joelhos e suba o quadril.",
+   "ex": "ponte",
+   "top": "PONTE DE GLÚTEO",
+   "nota": "suba o quadril",
+   "em": "suba"
+  },
+  {
+   "t": "ex",
+   "n": "Lá em cima, aperte por dois segundos. Desça devagar. Três séries de doze.",
+   "ex": "ponte",
+   "top": "APERTE 2 SEGUNDOS",
+   "num": "3 x 12"
+  },
+  {
+   "t": "ex",
+   "n": "Ficou fácil? Estique uma perna e faça oito de cada lado.",
+   "ex": "ponteUni",
+   "top": "FICOU FÁCIL?",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "parte",
+   "n": "Só não force a lombar. Quem trabalha sou eu, não as suas costas!",
+   "parte": "gluteo",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "quem",
+   "top": "NÃO FORCE A LOMBAR"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra fazer hoje à noite e siga a Treino na Sala!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Saudade..."
+  }
+ ],
+ "legenda": "Você sabia que o glúteo máximo é considerado o maior músculo do corpo? 🍑\n\nEle trabalha quando você levanta, sobe escada e caminha.\n\nComo fazer a ponte:\nDeitado, joelhos dobrados, suba o quadril.\nAperte por 2 segundos e desça devagar.\n3 séries de 12. Ficou fácil? Uma perna só, 8 de cada lado.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#gluteo #pontedegluteo #treinoemcasa #bumbum #exercicioemcasa",
+ "tags": "#gluteo #pontedegluteo #treinoemcasa #bumbum #exercicioemcasa",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/07-gluteo-fala.mp3",
+ "falas": [
+  [
+   0.07999999999998408,
+   5.255851000000007
+  ],
+  [
+   5.705850999999996,
+   10.21623599999998
+  ],
+  [
+   10.666235999999913,
+   15.32777799999991
+  ],
+  [
+   15.777777999999898,
+   20.57891199999989
+  ],
+  [
+   21.02891199999982,
+   24.455147999999838
+  ],
+  [
+   24.905147999999826,
+   28.921586999999818
+  ],
+  [
+   29.37158699999975,
+   32.379681999999775
+  ]
+ ],
+ "total": 1016,
+ "inicios": [
+  0,
+  167,
+  315,
+  469,
+  626,
+  743,
+  877
+ ],
+ "palavras": [
+  [
+   "Oi,",
+   2,
+   10
+  ],
+  [
+   "eu",
+   14,
+   17
+  ],
+  [
+   "sou",
+   17,
+   26
+  ],
+  [
+   "o",
+   26,
+   31
+  ],
+  [
+   "seu",
+   31,
+   34
+  ],
+  [
+   "glúteo.",
+   34,
+   53
+  ],
+  [
+   "O",
+   59,
+   62
+  ],
+  [
+   "maior",
+   62,
+   68
+  ],
+  [
+   "músculo",
+   68,
+   82
+  ],
+  [
+   "do",
+   82,
+   86
+  ],
+  [
+   "seu",
+   86,
+   91
+  ],
+  [
+   "corpo,",
+   91,
+   105
+  ],
+  [
+   "e",
+   105,
+   113
+  ],
+  [
+   "você",
+   113,
+   119
+  ],
+  [
+   "só",
+   119,
+   125
+  ],
+  [
+   "me",
+   125,
+   129
+  ],
+  [
+   "usa",
+   129,
+   133
+  ],
+  [
+   "de",
+   133,
+   137
+  ],
+  [
+   "almofada!",
+   137,
+   154
+  ],
+  [
+   "Eu",
+   171,
+   173
+  ],
+  [
+   "te",
+   173,
+   177
+  ],
+  [
+   "levanto",
+   177,
+   188
+  ],
+  [
+   "da",
+   188,
+   191
+  ],
+  [
+   "cadeira,",
+   191,
+   207
+  ],
+  [
+   "subo",
+   215,
+   229
+  ],
+  [
+   "a",
+   229,
+   232
+  ],
+  [
+   "escada",
+   232,
+   248
+  ],
+  [
+   "e",
+   248,
+   260
+  ],
+  [
+   "ajudo",
+   260,
+   269
+  ],
+  [
+   "a",
+   269,
+   272
+  ],
+  [
+   "segurar",
+   272,
+   287
+  ],
+  [
+   "o",
+   287,
+   292
+  ],
+  [
+   "seu",
+   292,
+   293
+  ],
+  [
+   "quadril.",
+   293,
+   305
+  ],
+  [
+   "Quer",
+   320,
+   322
+  ],
+  [
+   "me",
+   322,
+   326
+  ],
+  [
+   "acordar?",
+   326,
+   341
+  ],
+  [
+   "Faça",
+   354,
+   360
+  ],
+  [
+   "a",
+   360,
+   365
+  ],
+  [
+   "ponte.",
+   365,
+   377
+  ],
+  [
+   "Deite,",
+   377,
+   406
+  ],
+  [
+   "dobre",
+   406,
+   409
+  ],
+  [
+   "os",
+   409,
+   416
+  ],
+  [
+   "joelhos",
+   416,
+   428
+  ],
+  [
+   "e",
+   428,
+   434
+  ],
+  [
+   "suba",
+   434,
+   445
+  ],
+  [
+   "o",
+   445,
+   446
+  ],
+  [
+   "quadril.",
+   446,
+   458
+  ],
+  [
+   "Lá",
+   473,
+   477
+  ],
+  [
+   "em",
+   477,
+   482
+  ],
+  [
+   "cima,",
+   482,
+   494
+  ],
+  [
+   "aperte",
+   499,
+   510
+  ],
+  [
+   "por",
+   510,
+   515
+  ],
+  [
+   "dois",
+   515,
+   520
+  ],
+  [
+   "segundos.",
+   520,
+   535
+  ],
+  [
+   "Desça",
+   542,
+   550
+  ],
+  [
+   "devagar.",
+   550,
+   568
+  ],
+  [
+   "Três",
+   578,
+   585
+  ],
+  [
+   "séries",
+   585,
+   597
+  ],
+  [
+   "de",
+   597,
+   601
+  ],
+  [
+   "doze.",
+   601,
+   617
+  ],
+  [
+   "Ficou",
+   631,
+   637
+  ],
+  [
+   "fácil?",
+   637,
+   652
+  ],
+  [
+   "Estique",
+   662,
+   669
+  ],
+  [
+   "uma",
+   669,
+   676
+  ],
+  [
+   "perna",
+   676,
+   686
+  ],
+  [
+   "e",
+   686,
+   689
+  ],
+  [
+   "faça",
+   689,
+   697
+  ],
+  [
+   "oito",
+   697,
+   707
+  ],
+  [
+   "de",
+   707,
+   713
+  ],
+  [
+   "cada",
+   713,
+   718
+  ],
+  [
+   "lado.",
+   718,
+   730
+  ],
+  [
+   "Só",
+   747,
+   752
+  ],
+  [
+   "não",
+   752,
+   757
+  ],
+  [
+   "force",
+   757,
+   766
+  ],
+  [
+   "a",
+   766,
+   770
+  ],
+  [
+   "lombar.",
+   770,
+   789
+  ],
+  [
+   "Quem",
+   789,
+   792
+  ],
+  [
+   "trabalha",
+   792,
+   806
+  ],
+  [
+   "sou",
+   806,
+   814
+  ],
+  [
+   "eu,",
+   814,
+   823
+  ],
+  [
+   "não",
+   828,
+   831
+  ],
+  [
+   "as",
+   831,
+   838
+  ],
+  [
+   "suas",
+   838,
+   841
+  ],
+  [
+   "costas!",
+   841,
+   862
+  ],
+  [
+   "Salve",
+   881,
+   890
+  ],
+  [
+   "pra",
+   890,
+   895
+  ],
+  [
+   "fazer",
+   895,
+   902
+  ],
+  [
+   "hoje",
+   902,
+   909
+  ],
+  [
+   "à",
+   909,
+   912
+  ],
+  [
+   "noite",
+   912,
+   920
+  ],
+  [
+   "e",
+   920,
+   931
+  ],
+  [
+   "siga",
+   931,
+   944
+  ],
+  [
+   "a",
+   944,
+   946
+  ],
+  [
+   "Treino",
+   946,
+   953
+  ],
+  [
+   "na",
+   953,
+   957
+  ],
+  [
+   "Sala!",
+   957,
+   966
+  ]
+ ]
+}

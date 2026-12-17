@@ -1,0 +1,685 @@
+{
+ "nome": "joelho-fala",
+ "capa": {
+  "selo": "O JOELHO FALA",
+  "l1": "PARE DE ME",
+  "l2": "POUPAR!",
+  "fundo": "azul",
+  "parte": "joelho",
+  "humor": "dor"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Oi, eu sou o seu joelho. E a gente precisa conversar!",
+   "parte": "joelho",
+   "humor": "bravo",
+   "top": "SEU JOELHO",
+   "balao": "Ei, você!",
+   "bem": "gente"
+  },
+  {
+   "t": "parte",
+   "n": "Você acha que me ajuda ficando parado. Só que quem me segura são os músculos da sua coxa.",
+   "parte": "joelho",
+   "humor": "triste",
+   "humor2": "bravo",
+   "em2": "so",
+   "sofa": "folgado",
+   "top": "QUEM ME SEGURA?",
+   "balao": "Fica aqui comigo",
+   "bem": "parado"
+  },
+  {
+   "t": "ex",
+   "n": "Quando a coxa é fraca, sobra mais trabalho pra mim em cada escada e em cada levantada.",
+   "ex": "sentarLevantar",
+   "top": "COXA FRACA",
+   "nota": "sobra pro joelho",
+   "em": "sobra",
+   "marca": "erro",
+   "aceso": [
+    "quadriceps"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Então faça isto: sente e levante do sofá, bem devagar. Três séries de dez.",
+   "ex": "sentarLevantar",
+   "top": "SENTE E LEVANTE",
+   "num": "3 x 10",
+   "nota": "bem devagar",
+   "em": "devagar",
+   "balao": "Ei!",
+   "bem": "sofa"
+  },
+  {
+   "t": "duo",
+   "n": "Não se jogue no assento. Controle a descida e empurre o chão com o pé inteiro.",
+   "a": [
+    "agachamentoCurto",
+    "SE JOGAR"
+   ],
+   "b": [
+    "agachamento",
+    "CONTROLAR"
+   ],
+   "top": "DESÇA DEVAGAR",
+   "em2": "controle"
+  },
+  {
+   "t": "parte",
+   "n": "Estalo sem dor costuma ser normal. Mas dor, inchaço ou travamento é conversa pra médico ou fisioterapeuta.",
+   "parte": "joelho",
+   "humor": "feliz",
+   "humor2": "dor",
+   "em2": "mas",
+   "top": "ATENÇÃO AOS SINAIS"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra treinar hoje e mande pra quem vive reclamando do joelho. Siga a Treino na Sala!",
+   "top": "SALVE E MANDE",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Perdi..."
+  }
+ ],
+ "legenda": "Você sabia que a coxa forte ajuda a proteger o joelho? 🦵\n\nO quadríceps divide a carga com a articulação toda vez que você sobe escada ou levanta de uma cadeira.\n\nComo fazer: sente e levante do sofá devagar, 3 séries de 10, com o pé inteiro no chão.\n\nDor, inchaço ou travamento? Procure um médico ou fisioterapeuta.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n#joelho #treinoemcasa #quadriceps #saude #exercicioemcasa",
+ "tags": "#joelho #treinoemcasa #quadriceps #saude #exercicioemcasa",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/02-joelho-fala.mp3",
+ "falas": [
+  [
+   0.0799999999999983,
+   3.565532999999995
+  ],
+  [
+   4.015532999999991,
+   8.892812
+  ],
+  [
+   9.342811999999995,
+   14.607732999999996
+  ],
+  [
+   15.057732999999999,
+   21.048503999999994
+  ],
+  [
+   21.498503999999997,
+   26.397460999999993
+  ],
+  [
+   26.847460999999996,
+   33.88256299999999
+  ],
+  [
+   34.33256299999999,
+   39.825918999999985
+  ]
+ ],
+ "total": 1240,
+ "inicios": [
+  0,
+  116,
+  276,
+  447,
+  640,
+  801,
+  1025
+ ],
+ "palavras": [
+  [
+   "Oi,",
+   2,
+   8
+  ],
+  [
+   "eu",
+   15,
+   20
+  ],
+  [
+   "sou",
+   20,
+   25
+  ],
+  [
+   "o",
+   25,
+   29
+  ],
+  [
+   "seu",
+   29,
+   31
+  ],
+  [
+   "joelho.",
+   31,
+   48
+  ],
+  [
+   "E",
+   52,
+   58
+  ],
+  [
+   "a",
+   58,
+   60
+  ],
+  [
+   "gente",
+   60,
+   64
+  ],
+  [
+   "precisa",
+   64,
+   83
+  ],
+  [
+   "conversar!",
+   83,
+   108
+  ],
+  [
+   "Você",
+   120,
+   125
+  ],
+  [
+   "acha",
+   125,
+   132
+  ],
+  [
+   "que",
+   132,
+   137
+  ],
+  [
+   "me",
+   137,
+   140
+  ],
+  [
+   "ajuda",
+   140,
+   147
+  ],
+  [
+   "ficando",
+   147,
+   158
+  ],
+  [
+   "parado.",
+   158,
+   173
+  ],
+  [
+   "Só",
+   179,
+   191
+  ],
+  [
+   "que",
+   191,
+   194
+  ],
+  [
+   "quem",
+   194,
+   200
+  ],
+  [
+   "me",
+   200,
+   203
+  ],
+  [
+   "segura",
+   203,
+   214
+  ],
+  [
+   "são",
+   214,
+   221
+  ],
+  [
+   "os",
+   221,
+   225
+  ],
+  [
+   "músculos",
+   225,
+   238
+  ],
+  [
+   "da",
+   238,
+   244
+  ],
+  [
+   "sua",
+   244,
+   249
+  ],
+  [
+   "coxa.",
+   249,
+   264
+  ],
+  [
+   "Quando",
+   280,
+   284
+  ],
+  [
+   "a",
+   284,
+   289
+  ],
+  [
+   "coxa",
+   289,
+   297
+  ],
+  [
+   "é",
+   297,
+   302
+  ],
+  [
+   "fraca,",
+   302,
+   314
+  ],
+  [
+   "sobra",
+   326,
+   336
+  ],
+  [
+   "mais",
+   336,
+   346
+  ],
+  [
+   "trabalho",
+   346,
+   358
+  ],
+  [
+   "pra",
+   358,
+   364
+  ],
+  [
+   "mim",
+   364,
+   371
+  ],
+  [
+   "em",
+   371,
+   376
+  ],
+  [
+   "cada",
+   376,
+   385
+  ],
+  [
+   "escada",
+   385,
+   402
+  ],
+  [
+   "e",
+   402,
+   407
+  ],
+  [
+   "em",
+   407,
+   409
+  ],
+  [
+   "cada",
+   409,
+   415
+  ],
+  [
+   "levantada.",
+   415,
+   436
+  ],
+  [
+   "Então",
+   452,
+   455
+  ],
+  [
+   "faça",
+   455,
+   462
+  ],
+  [
+   "isto:",
+   462,
+   475
+  ],
+  [
+   "sente",
+   490,
+   501
+  ],
+  [
+   "e",
+   501,
+   510
+  ],
+  [
+   "levante",
+   510,
+   520
+  ],
+  [
+   "do",
+   520,
+   524
+  ],
+  [
+   "sofá,",
+   524,
+   538
+  ],
+  [
+   "bem",
+   544,
+   556
+  ],
+  [
+   "devagar.",
+   556,
+   572
+  ],
+  [
+   "Três",
+   592,
+   600
+  ],
+  [
+   "séries",
+   600,
+   612
+  ],
+  [
+   "de",
+   612,
+   617
+  ],
+  [
+   "dez.",
+   617,
+   631
+  ],
+  [
+   "Não",
+   645,
+   650
+  ],
+  [
+   "se",
+   650,
+   656
+  ],
+  [
+   "jogue",
+   656,
+   665
+  ],
+  [
+   "no",
+   665,
+   670
+  ],
+  [
+   "assento.",
+   670,
+   682
+  ],
+  [
+   "Controle",
+   696,
+   708
+  ],
+  [
+   "a",
+   708,
+   713
+  ],
+  [
+   "descida",
+   713,
+   729
+  ],
+  [
+   "e",
+   729,
+   734
+  ],
+  [
+   "empurre",
+   734,
+   749
+  ],
+  [
+   "o",
+   749,
+   753
+  ],
+  [
+   "chão",
+   753,
+   759
+  ],
+  [
+   "com",
+   759,
+   766
+  ],
+  [
+   "o",
+   766,
+   770
+  ],
+  [
+   "pé",
+   770,
+   775
+  ],
+  [
+   "inteiro.",
+   775,
+   787
+  ],
+  [
+   "Estalo",
+   805,
+   814
+  ],
+  [
+   "sem",
+   814,
+   820
+  ],
+  [
+   "dor",
+   820,
+   829
+  ],
+  [
+   "costuma",
+   829,
+   839
+  ],
+  [
+   "ser",
+   839,
+   844
+  ],
+  [
+   "normal.",
+   844,
+   855
+  ],
+  [
+   "Mas",
+   855,
+   878
+  ],
+  [
+   "dor,",
+   878,
+   889
+  ],
+  [
+   "inchaço",
+   889,
+   917
+  ],
+  [
+   "ou",
+   917,
+   924
+  ],
+  [
+   "travamento",
+   924,
+   943
+  ],
+  [
+   "é",
+   943,
+   951
+  ],
+  [
+   "conversa",
+   951,
+   964
+  ],
+  [
+   "pra",
+   964,
+   967
+  ],
+  [
+   "médico",
+   967,
+   979
+  ],
+  [
+   "ou",
+   979,
+   988
+  ],
+  [
+   "fisioterapeuta.",
+   988,
+   1014
+  ],
+  [
+   "Salve",
+   1030,
+   1040
+  ],
+  [
+   "pra",
+   1040,
+   1045
+  ],
+  [
+   "treinar",
+   1045,
+   1054
+  ],
+  [
+   "hoje",
+   1054,
+   1064
+  ],
+  [
+   "e",
+   1064,
+   1072
+  ],
+  [
+   "mande",
+   1072,
+   1085
+  ],
+  [
+   "pra",
+   1085,
+   1087
+  ],
+  [
+   "quem",
+   1087,
+   1093
+  ],
+  [
+   "vive",
+   1093,
+   1099
+  ],
+  [
+   "reclamando",
+   1099,
+   1126
+  ],
+  [
+   "do",
+   1126,
+   1130
+  ],
+  [
+   "joelho.",
+   1130,
+   1145
+  ],
+  [
+   "Siga",
+   1159,
+   1163
+  ],
+  [
+   "a",
+   1163,
+   1168
+  ],
+  [
+   "Treino",
+   1168,
+   1175
+  ],
+  [
+   "na",
+   1175,
+   1179
+  ],
+  [
+   "Sala!",
+   1179,
+   1190
+  ]
+ ]
+}

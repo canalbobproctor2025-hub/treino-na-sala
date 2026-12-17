@@ -1,0 +1,581 @@
+{
+ "nome": "muito-tempo-sentado",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "8 HORAS",
+  "l2": "SENTADO?",
+  "fundo": "petroleo",
+  "ex": "sentada"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Quantas horas você vai ficar sentado hoje?",
+   "ex": "sentada",
+   "top": "QUANTAS HORAS?",
+   "balao": "Todas!",
+   "bem": "sentado"
+  },
+  {
+   "t": "numero",
+   "n": "Num estudo, homens passaram oito horas e meia sentados, sem parar.",
+   "top": "Num estudo, eles ficaram",
+   "num": "8h30",
+   "txt": "sentados, sem parar",
+   "fonte": "Gao e colegas, 2024 (18 homens)",
+   "em": "oito",
+   "sofa": "folgado"
+  },
+  {
+   "t": "ex",
+   "n": "Em outro dia, os mesmos homens levantavam a cada quarenta e cinco minutos, pra caminhar ou agachar um pouco.",
+   "ex": "caminhar",
+   "top": "A CADA 45 MINUTOS",
+   "nota": "caminhar ou agachar",
+   "em": "caminhar",
+   "ex2": "agachamento",
+   "em2": "agachar"
+  },
+  {
+   "t": "numero",
+   "n": "Resultado: o açúcar no sangue ficou mais baixo com as pausas do que no dia inteiro parado.",
+   "top": "Com as pausas, a glicose ficou",
+   "num": "MAIS BAIXA",
+   "txt": "do que no dia inteiro parado",
+   "fonte": "Gao e colegas, 2024",
+   "em": "mais",
+   "parte": "coracao"
+  },
+  {
+   "t": "ex",
+   "n": "Faça assim: coloque um alarme. Tocou, levante e faça dez agachamentos.",
+   "ex": "agachamento",
+   "top": "TOCOU O ALARME",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Não pode agachar? Marche no lugar por um minuto. O importante é quebrar o tempo parado.",
+   "ex": "marcha",
+   "top": "OU MARCHE",
+   "num": "1 MINUTO",
+   "sofa": "bravo",
+   "balao": "Volta aqui!",
+   "bem": "importante"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem trabalha sentado e siga a Treino na Sala!",
+   "top": "MANDE PRA UM COLEGA",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que levantar um pouco a cada 45 minutos já muda a glicose? 🪑\n\nUm estudo de 2024 comparou 8h30 sentado direto com o mesmo tempo quebrado por pausas curtas. Com as pausas, o açúcar no sangue ficou mais baixo. Foram só 18 homens, então é um sinal, não uma receita.\n\nComo fazer: alarme a cada 45 minutos e 10 agachamentos ou 1 minuto de marcha.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#sedentarismo #homeoffice #treinoemcasa #agachamento #vocesabia",
+ "tags": "#sedentarismo #homeoffice #treinoemcasa #agachamento #vocesabia",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote02/03-muito-tempo-sentado.mp3",
+ "falas": [
+  [
+   0.0799999999999983,
+   2.218028000000004
+  ],
+  [
+   2.6680280000000067,
+   7.632065000000011
+  ],
+  [
+   8.082065000000014,
+   14.784945000000008
+  ],
+  [
+   15.23494500000001,
+   20.979480000000024
+  ],
+  [
+   21.42948000000004,
+   27.515171000000038
+  ],
+  [
+   27.965171000000055,
+   34.11830000000003
+  ],
+  [
+   34.56830000000005,
+   37.90396800000008
+  ]
+ ],
+ "total": 1182,
+ "inicios": [
+  0,
+  76,
+  238,
+  453,
+  638,
+  834,
+  1033
+ ],
+ "palavras": [
+  [
+   "Quantas",
+   2,
+   11
+  ],
+  [
+   "horas",
+   11,
+   18
+  ],
+  [
+   "você",
+   18,
+   27
+  ],
+  [
+   "vai",
+   27,
+   29
+  ],
+  [
+   "ficar",
+   29,
+   36
+  ],
+  [
+   "sentado",
+   36,
+   50
+  ],
+  [
+   "hoje?",
+   50,
+   63
+  ],
+  [
+   "Num",
+   80,
+   85
+  ],
+  [
+   "estudo,",
+   85,
+   103
+  ],
+  [
+   "homens",
+   113,
+   125
+  ],
+  [
+   "passaram",
+   125,
+   140
+  ],
+  [
+   "oito",
+   140,
+   154
+  ],
+  [
+   "horas",
+   154,
+   167
+  ],
+  [
+   "e",
+   167,
+   172
+  ],
+  [
+   "meia",
+   172,
+   179
+  ],
+  [
+   "sentados,",
+   179,
+   198
+  ],
+  [
+   "sem",
+   205,
+   215
+  ],
+  [
+   "parar.",
+   215,
+   226
+  ],
+  [
+   "Em",
+   242,
+   246
+  ],
+  [
+   "outro",
+   246,
+   253
+  ],
+  [
+   "dia,",
+   253,
+   266
+  ],
+  [
+   "os",
+   284,
+   289
+  ],
+  [
+   "mesmos",
+   289,
+   305
+  ],
+  [
+   "homens",
+   305,
+   319
+  ],
+  [
+   "levantavam",
+   319,
+   336
+  ],
+  [
+   "a",
+   336,
+   340
+  ],
+  [
+   "cada",
+   340,
+   347
+  ],
+  [
+   "quarenta",
+   347,
+   354
+  ],
+  [
+   "e",
+   354,
+   360
+  ],
+  [
+   "cinco",
+   360,
+   367
+  ],
+  [
+   "minutos,",
+   367,
+   382
+  ],
+  [
+   "pra",
+   382,
+   391
+  ],
+  [
+   "caminhar",
+   391,
+   407
+  ],
+  [
+   "ou",
+   407,
+   417
+  ],
+  [
+   "agachar",
+   417,
+   430
+  ],
+  [
+   "um",
+   430,
+   435
+  ],
+  [
+   "pouco.",
+   435,
+   443
+  ],
+  [
+   "Resultado:",
+   457,
+   476
+  ],
+  [
+   "o",
+   493,
+   497
+  ],
+  [
+   "açúcar",
+   497,
+   508
+  ],
+  [
+   "no",
+   508,
+   514
+  ],
+  [
+   "sangue",
+   514,
+   528
+  ],
+  [
+   "ficou",
+   528,
+   536
+  ],
+  [
+   "mais",
+   536,
+   545
+  ],
+  [
+   "baixo",
+   545,
+   555
+  ],
+  [
+   "com",
+   555,
+   561
+  ],
+  [
+   "as",
+   561,
+   566
+  ],
+  [
+   "pausas",
+   566,
+   577
+  ],
+  [
+   "do",
+   577,
+   581
+  ],
+  [
+   "que",
+   581,
+   586
+  ],
+  [
+   "no",
+   586,
+   589
+  ],
+  [
+   "dia",
+   589,
+   596
+  ],
+  [
+   "inteiro",
+   596,
+   611
+  ],
+  [
+   "parado.",
+   611,
+   628
+  ],
+  [
+   "Faça",
+   643,
+   655
+  ],
+  [
+   "assim:",
+   655,
+   666
+  ],
+  [
+   "coloque",
+   678,
+   687
+  ],
+  [
+   "um",
+   687,
+   691
+  ],
+  [
+   "alarme.",
+   691,
+   703
+  ],
+  [
+   "Tocou,",
+   716,
+   731
+  ],
+  [
+   "levante",
+   746,
+   763
+  ],
+  [
+   "e",
+   763,
+   774
+  ],
+  [
+   "faça",
+   774,
+   786
+  ],
+  [
+   "dez",
+   786,
+   798
+  ],
+  [
+   "agachamentos.",
+   798,
+   819
+  ],
+  [
+   "Não",
+   839,
+   842
+  ],
+  [
+   "pode",
+   842,
+   853
+  ],
+  [
+   "agachar?",
+   853,
+   869
+  ],
+  [
+   "Marche",
+   886,
+   903
+  ],
+  [
+   "no",
+   903,
+   905
+  ],
+  [
+   "lugar",
+   905,
+   913
+  ],
+  [
+   "por",
+   913,
+   922
+  ],
+  [
+   "um",
+   922,
+   928
+  ],
+  [
+   "minuto.",
+   928,
+   946
+  ],
+  [
+   "O",
+   956,
+   961
+  ],
+  [
+   "importante",
+   961,
+   976
+  ],
+  [
+   "é",
+   976,
+   983
+  ],
+  [
+   "quebrar",
+   983,
+   993
+  ],
+  [
+   "o",
+   993,
+   997
+  ],
+  [
+   "tempo",
+   997,
+   1003
+  ],
+  [
+   "parado.",
+   1003,
+   1021
+  ],
+  [
+   "Mande",
+   1037,
+   1043
+  ],
+  [
+   "pra",
+   1043,
+   1048
+  ],
+  [
+   "quem",
+   1048,
+   1052
+  ],
+  [
+   "trabalha",
+   1052,
+   1066
+  ],
+  [
+   "sentado",
+   1066,
+   1085
+  ],
+  [
+   "e",
+   1085,
+   1094
+  ],
+  [
+   "siga",
+   1094,
+   1105
+  ],
+  [
+   "a",
+   1105,
+   1108
+  ],
+  [
+   "Treino",
+   1108,
+   1118
+  ],
+  [
+   "na",
+   1118,
+   1122
+  ],
+  [
+   "Sala!",
+   1122,
+   1132
+  ]
+ ]
+}

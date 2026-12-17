@@ -13,20 +13,20 @@ const lim = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const pop = (f: number, de = 0) => spring({ frame: f - de + (de <= 0 ? 7 : 0), fps: FPS, config: { damping: 12, stiffness: 170 } });
 const EX = CHAO + 18;
 
-const Entra: React.FC<{ f: number; de?: number; children: React.ReactNode }> = ({ f, de = 0, children }) => f < de ? null : <div style={{ transform: `scale(${pop(f, de)})` }}>{children}</div>;
-const Topo: React.FC<{ top?: number; children: React.ReactNode }> = ({ top = 225, children }) => (
+export const Entra: React.FC<{ f: number; de?: number; children: React.ReactNode }> = ({ f, de = 0, children }) => f < de ? null : <div style={{ transform: `scale(${pop(f, de)})` }}>{children}</div>;
+export const Topo: React.FC<{ top?: number; children: React.ReactNode }> = ({ top = 225, children }) => (
   <div style={{ position: "absolute", top, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 20 }}>{children}</div>
 );
-const Numero: React.FC<{ tam?: number; cor?: string; children: React.ReactNode }> = ({ tam = 120, cor = C.coral, children }) => (
+export const Numero: React.FC<{ tam?: number; cor?: string; children: React.ReactNode }> = ({ tam = 120, cor = C.coral, children }) => (
   <div style={{ fontFamily: fonteTitulo, fontSize: tam, lineHeight: 1, color: cor, WebkitTextStroke: `${tam / 7}px #fff`, paintOrder: "stroke fill" }}>{children}</div>
 );
-const Balao: React.FC<{ x: number; y: number; f: number; de?: number; children: React.ReactNode }> = ({ x, y, f, de = 8, children }) => f < de ? null : (
+export const Balao: React.FC<{ x: number; y: number; f: number; de?: number; children: React.ReactNode }> = ({ x, y, f, de = 8, children }) => f < de ? null : (
   <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, -100%) scale(${pop(f, de)}) rotate(-3deg)`, transformOrigin: "50% 100%" }}>
     <div style={{ background: "#fff", border: `7px solid ${C.escuro}`, borderRadius: 34, padding: "14px 30px", fontFamily: fonteTitulo, fontSize: 52, color: C.escuro, whiteSpace: "nowrap" }}>{children}</div>
     <svg width={50} height={36} style={{ display: "block", margin: "-8px auto 0" }}><path d="M6 0 L25 32 L44 0" fill="#fff" stroke={C.escuro} strokeWidth={7} /></svg>
   </div>
 );
-const Cartao: React.FC<{ w?: number; children: React.ReactNode }> = ({ w = 820, children }) => (
+export const Cartao: React.FC<{ w?: number; children: React.ReactNode }> = ({ w = 820, children }) => (
   <div style={{ width: w, background: "#fff", borderRadius: 40, padding: "30px 40px", boxShadow: "0 14px 0 rgba(37,22,64,.18)", fontFamily: fonteTexto, fontWeight: 900, color: C.escuro }}>{children}</div>
 );
 
@@ -158,7 +158,7 @@ const CENAS: React.FC<P1>[] = [
 ];
 
 /** Legenda: até 3 palavras por vez, com a palavra falada em destaque */
-const Legenda: React.FC<{ palavras: [string, number, number][]; f: number; ini: number }> = ({ palavras, f, ini }) => {
+export const Legenda: React.FC<{ palavras: [string, number, number][]; f: number; ini: number }> = ({ palavras, f, ini }) => {
   const grupos: [string, number, number][][] = [];
   for (const p of palavras) {
     const g = grupos[grupos.length - 1];

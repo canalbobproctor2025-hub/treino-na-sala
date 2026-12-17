@@ -1,0 +1,562 @@
+{
+ "nome": "desafio-familia",
+ "capa": {
+  "selo": "DESAFIO EM FAMÍLIA",
+  "l1": "QUEM",
+  "l2": "AGUENTA MAIS?",
+  "fundo": "coral",
+  "ex": "cadeirinha"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Quem aguenta mais na sua família? Hoje a gente descobre!",
+   "top": "DESAFIO EM FAMÍLIA",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu sou o juiz",
+   "bem": "descobre"
+  },
+  {
+   "t": "ex",
+   "n": "Prova um: cadeirinha na parede. Costas coladas. Valendo!",
+   "ex": "cadeirinha",
+   "top": "PROVA 1: CADEIRINHA",
+   "crono": true
+  },
+  {
+   "t": "ex",
+   "n": "Prova dois: prancha. O quadril caiu, está fora!",
+   "ex": "prancha",
+   "top": "PROVA 2: PRANCHA",
+   "crono": true,
+   "balao": "Caiu!",
+   "bem": "fora"
+  },
+  {
+   "t": "ex",
+   "n": "Prova três: um pé só, de olhos abertos. Encostou o outro no chão, perdeu.",
+   "ex": "equilibrio",
+   "top": "PROVA 3: UM PÉ SÓ",
+   "crono": true
+  },
+  {
+   "t": "lista",
+   "n": "Cada prova vale um ponto. Empatou? Decide na cadeirinha de novo.",
+   "top": "O PLACAR",
+   "itens": [
+    "Cadeirinha: 1 ponto",
+    "Prancha: 1 ponto",
+    "Um pé só: 1 ponto",
+    "Empate: cadeirinha"
+   ],
+   "ems": [
+    "cada",
+    "prova",
+    "ponto",
+    "empatou"
+   ],
+   "sofa": "folgado"
+  },
+  {
+   "t": "nina",
+   "n": "Quem perder lava a louça da ceia!",
+   "top": "QUEM PERDER...",
+   "gesto": "vibra",
+   "sofa": "susto",
+   "balao": "Eu nem tenho mão!",
+   "bem": "louca"
+  },
+  {
+   "t": "nina",
+   "n": "E cada um no seu limite. Vovó, vovô e criança podem, com alguém por perto.",
+   "top": "CADA UM NO SEU RITMO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Marque a família e comente quem ganhou. Siga a Treino na Sala!",
+   "top": "QUEM GANHOU?",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que dá pra transformar treino em gincana de Natal? 🎄🏆\n\nProva 1: cadeirinha na parede\nProva 2: prancha\nProva 3: um pé só\nCada prova vale 1 ponto. Quem perder lava a louça!\n\nCada um no seu limite, e com alguém por perto de idosos e crianças.\n\nQuem ganhou aí? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#familia #desafio #natal #treinoemcasa #brincadeira",
+ "tags": "#familia #desafio #natal #treinoemcasa #brincadeira",
+ "festa": true,
+ "tema": 3,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/34-desafio-familia.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.378731000000016
+  ],
+  [
+   3.8287310000000616,
+   7.787620000000061
+  ],
+  [
+   8.237620000000106,
+   11.870477000000164
+  ],
+  [
+   12.32047700000021,
+   18.237529000000222
+  ],
+  [
+   18.687529000000268,
+   22.5426080000002
+  ],
+  [
+   22.99260800000002,
+   25.154898000000003
+  ],
+  [
+   25.60489800000005,
+   30.95467100000019
+  ],
+  [
+   31.404671000000235,
+   34.96909300000016
+  ]
+ ],
+ "total": 1094,
+ "inicios": [
+  0,
+  110,
+  243,
+  365,
+  556,
+  685,
+  764,
+  938
+ ],
+ "palavras": [
+  [
+   "Quem",
+   2,
+   6
+  ],
+  [
+   "aguenta",
+   6,
+   16
+  ],
+  [
+   "mais",
+   16,
+   23
+  ],
+  [
+   "na",
+   23,
+   27
+  ],
+  [
+   "sua",
+   27,
+   31
+  ],
+  [
+   "família?",
+   31,
+   44
+  ],
+  [
+   "Hoje",
+   57,
+   62
+  ],
+  [
+   "a",
+   62,
+   67
+  ],
+  [
+   "gente",
+   67,
+   71
+  ],
+  [
+   "descobre!",
+   71,
+   99
+  ],
+  [
+   "Prova",
+   115,
+   122
+  ],
+  [
+   "um:",
+   122,
+   136
+  ],
+  [
+   "cadeirinha",
+   136,
+   148
+  ],
+  [
+   "na",
+   148,
+   152
+  ],
+  [
+   "parede.",
+   152,
+   168
+  ],
+  [
+   "Costas",
+   174,
+   187
+  ],
+  [
+   "coladas.",
+   187,
+   205
+  ],
+  [
+   "Valendo!",
+   211,
+   227
+  ],
+  [
+   "Prova",
+   247,
+   254
+  ],
+  [
+   "dois:",
+   254,
+   276
+  ],
+  [
+   "prancha.",
+   276,
+   289
+  ],
+  [
+   "O",
+   302,
+   304
+  ],
+  [
+   "quadril",
+   304,
+   311
+  ],
+  [
+   "caiu,",
+   311,
+   326
+  ],
+  [
+   "está",
+   331,
+   336
+  ],
+  [
+   "fora!",
+   336,
+   350
+  ],
+  [
+   "Prova",
+   370,
+   380
+  ],
+  [
+   "três:",
+   380,
+   403
+  ],
+  [
+   "um",
+   403,
+   408
+  ],
+  [
+   "pé",
+   408,
+   413
+  ],
+  [
+   "só,",
+   413,
+   424
+  ],
+  [
+   "de",
+   424,
+   429
+  ],
+  [
+   "olhos",
+   429,
+   434
+  ],
+  [
+   "abertos.",
+   434,
+   451
+  ],
+  [
+   "Encostou",
+   473,
+   490
+  ],
+  [
+   "o",
+   490,
+   496
+  ],
+  [
+   "outro",
+   496,
+   503
+  ],
+  [
+   "no",
+   503,
+   508
+  ],
+  [
+   "chão,",
+   508,
+   518
+  ],
+  [
+   "perdeu.",
+   530,
+   547
+  ],
+  [
+   "Cada",
+   561,
+   564
+  ],
+  [
+   "prova",
+   564,
+   571
+  ],
+  [
+   "vale",
+   571,
+   578
+  ],
+  [
+   "um",
+   578,
+   581
+  ],
+  [
+   "ponto.",
+   581,
+   592
+  ],
+  [
+   "Empatou?",
+   605,
+   623
+  ],
+  [
+   "Decide",
+   635,
+   643
+  ],
+  [
+   "na",
+   643,
+   647
+  ],
+  [
+   "cadeirinha",
+   647,
+   658
+  ],
+  [
+   "de",
+   658,
+   662
+  ],
+  [
+   "novo.",
+   662,
+   670
+  ],
+  [
+   "Quem",
+   690,
+   694
+  ],
+  [
+   "perder",
+   694,
+   704
+  ],
+  [
+   "lava",
+   704,
+   716
+  ],
+  [
+   "a",
+   716,
+   724
+  ],
+  [
+   "louça",
+   724,
+   734
+  ],
+  [
+   "da",
+   734,
+   738
+  ],
+  [
+   "ceia!",
+   738,
+   752
+  ],
+  [
+   "E",
+   769,
+   771
+  ],
+  [
+   "cada",
+   771,
+   784
+  ],
+  [
+   "um",
+   784,
+   793
+  ],
+  [
+   "no",
+   793,
+   796
+  ],
+  [
+   "seu",
+   796,
+   800
+  ],
+  [
+   "limite.",
+   800,
+   810
+  ],
+  [
+   "Vovó,",
+   810,
+   827
+  ],
+  [
+   "vovô",
+   827,
+   845
+  ],
+  [
+   "e",
+   845,
+   850
+  ],
+  [
+   "criança",
+   850,
+   863
+  ],
+  [
+   "podem,",
+   863,
+   883
+  ],
+  [
+   "com",
+   883,
+   896
+  ],
+  [
+   "alguém",
+   896,
+   906
+  ],
+  [
+   "por",
+   906,
+   912
+  ],
+  [
+   "perto.",
+   912,
+   925
+  ],
+  [
+   "Marque",
+   942,
+   950
+  ],
+  [
+   "a",
+   950,
+   953
+  ],
+  [
+   "família",
+   953,
+   966
+  ],
+  [
+   "e",
+   966,
+   972
+  ],
+  [
+   "comente",
+   972,
+   983
+  ],
+  [
+   "quem",
+   983,
+   988
+  ],
+  [
+   "ganhou.",
+   988,
+   1000
+  ],
+  [
+   "Siga",
+   1010,
+   1016
+  ],
+  [
+   "a",
+   1016,
+   1018
+  ],
+  [
+   "Treino",
+   1018,
+   1027
+  ],
+  [
+   "na",
+   1027,
+   1031
+  ],
+  [
+   "Sala!",
+   1031,
+   1043
+  ]
+ ]
+}

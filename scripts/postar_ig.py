@@ -316,6 +316,9 @@ def agendado():
     """Chamado pelos disparos agendados. O GitHub atrasa ou pula disparos, então o robô recupera:
     posta se hoje saíram menos posts do que horários já passados, com no mínimo 50 min entre posts."""
     agora = datetime.now()
+    inicio = os.environ.get("INICIO")  # ex.: "2026-12-18 08:00": antes disso o relógio não posta nada
+    if inicio and agora < datetime.fromisoformat(inicio):
+        return print(f"Em dia: a postagem automática começa em {inicio}.")
     hoje = agora.strftime("%Y-%m-%d")
     devidos = sum(1 for h in HORARIOS if agora.strftime("%H:%M") >= h)
     datas = sorted(v["publicado_em"] for v in ler_json(REGISTRO).values() if v.get("publicado_em"))

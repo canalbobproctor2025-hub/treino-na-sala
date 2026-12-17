@@ -1,0 +1,565 @@
+{
+ "nome": "erros-flexao",
+ "capa": {
+  "selo": "ERRADO x CERTO",
+  "l1": "PARE DE FAZER",
+  "l2": "FLEXÃO ASSIM",
+  "fundo": "petroleo",
+  "ex": "flexaoCabeca"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Pare de fazer flexão assim! São três erros que quase todo mundo comete.",
+   "ex": "flexaoCabeca",
+   "top": "PARE AGORA!",
+   "marca": "erro",
+   "nota": "3 erros",
+   "em": "tres"
+  },
+  {
+   "t": "duo",
+   "n": "Erro um: a cabeça cai. Olhe pro chão, um pouco à frente das mãos.",
+   "a": [
+    "flexaoCabeca",
+    "CABEÇA CAI"
+   ],
+   "b": [
+    "flexao",
+    "OLHAR NO CHÃO"
+   ],
+   "top": "ERRO 1",
+   "em2": "olhe"
+  },
+  {
+   "t": "duo",
+   "n": "Erro dois: o quadril despenca. Aperte o bumbum e a barriga o tempo todo.",
+   "a": [
+    "pranchaCaida",
+    "QUADRIL CAI"
+   ],
+   "b": [
+    "flexao",
+    "CORPO RETO"
+   ],
+   "top": "ERRO 2",
+   "em2": "aperte"
+  },
+  {
+   "t": "ex",
+   "n": "Erro três: cotovelo muito aberto. Aponte pra trás, na diagonal, como uma flecha.",
+   "ex": "flexao",
+   "top": "ERRO 3: COTOVELO",
+   "nota": "na diagonal",
+   "em": "diagonal",
+   "marca": "certo"
+  },
+  {
+   "t": "nina",
+   "n": "Não conseguiu manter a postura? Sem vergonha: volte pros joelhos.",
+   "top": "SEM VERGONHA",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Ou pra mim",
+   "bem": "joelhos"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco flexões boas de joelhos ensinam mais do que vinte tortas.",
+   "ex": "flexaoJoelho",
+   "top": "5 BOAS",
+   "nota": "melhor que 20 tortas",
+   "em": "vinte",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Comente qual erro era o seu e siga a Treino na Sala!",
+   "top": "QUAL ERA O SEU?",
+   "em": "comente",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que a cabeça também erra na flexão? 😳\n\n1. Cabeça caindo: olhe pro chão, um pouco à frente das mãos.\n2. Quadril caindo: aperte o bumbum e a barriga.\n3. Cotovelo aberto: aponte pra trás, na diagonal.\n\nPerdeu a postura? Volte pros joelhos. 5 boas ensinam mais do que 20 tortas.\n\nQual era o seu erro? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n#flexao #errosnotreino #treinoemcasa #peito #exercicioemcasa",
+ "tags": "#flexao #errosnotreino #treinoemcasa #peito #exercicioemcasa",
+ "tema": 4,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/40-erros-flexao.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.051949999999806
+  ],
+  [
+   4.501949999999852,
+   8.902879999999868
+  ],
+  [
+   9.352879999999914,
+   14.951927999999953
+  ],
+  [
+   15.401927999999998,
+   21.46553300000005
+  ],
+  [
+   21.915533000000096,
+   26.605011999999988
+  ],
+  [
+   27.055011999999806,
+   31.12027299999977
+  ],
+  [
+   31.570272999999816,
+   34.677574999999706
+  ]
+ ],
+ "total": 1085,
+ "inicios": [
+  0,
+  131,
+  276,
+  458,
+  653,
+  807,
+  943
+ ],
+ "palavras": [
+  [
+   "Pare",
+   2,
+   5
+  ],
+  [
+   "de",
+   5,
+   8
+  ],
+  [
+   "fazer",
+   8,
+   13
+  ],
+  [
+   "flexão",
+   13,
+   28
+  ],
+  [
+   "assim!",
+   28,
+   37
+  ],
+  [
+   "São",
+   46,
+   53
+  ],
+  [
+   "três",
+   53,
+   65
+  ],
+  [
+   "erros",
+   65,
+   79
+  ],
+  [
+   "que",
+   79,
+   83
+  ],
+  [
+   "quase",
+   83,
+   91
+  ],
+  [
+   "todo",
+   91,
+   96
+  ],
+  [
+   "mundo",
+   96,
+   104
+  ],
+  [
+   "comete.",
+   104,
+   117
+  ],
+  [
+   "Erro",
+   135,
+   145
+  ],
+  [
+   "um:",
+   145,
+   162
+  ],
+  [
+   "a",
+   162,
+   163
+  ],
+  [
+   "cabeça",
+   163,
+   170
+  ],
+  [
+   "cai.",
+   170,
+   188
+  ],
+  [
+   "Olhe",
+   197,
+   202
+  ],
+  [
+   "pro",
+   202,
+   208
+  ],
+  [
+   "chão,",
+   208,
+   218
+  ],
+  [
+   "um",
+   218,
+   226
+  ],
+  [
+   "pouco",
+   226,
+   232
+  ],
+  [
+   "à",
+   232,
+   237
+  ],
+  [
+   "frente",
+   237,
+   244
+  ],
+  [
+   "das",
+   244,
+   251
+  ],
+  [
+   "mãos.",
+   251,
+   266
+  ],
+  [
+   "Erro",
+   281,
+   288
+  ],
+  [
+   "dois:",
+   288,
+   314
+  ],
+  [
+   "o",
+   314,
+   316
+  ],
+  [
+   "quadril",
+   316,
+   326
+  ],
+  [
+   "despenca.",
+   326,
+   346
+  ],
+  [
+   "Aperte",
+   364,
+   383
+  ],
+  [
+   "o",
+   383,
+   387
+  ],
+  [
+   "bumbum",
+   387,
+   396
+  ],
+  [
+   "e",
+   396,
+   400
+  ],
+  [
+   "a",
+   400,
+   403
+  ],
+  [
+   "barriga",
+   403,
+   416
+  ],
+  [
+   "o",
+   416,
+   421
+  ],
+  [
+   "tempo",
+   421,
+   430
+  ],
+  [
+   "todo.",
+   430,
+   443
+  ],
+  [
+   "Erro",
+   462,
+   468
+  ],
+  [
+   "três:",
+   468,
+   494
+  ],
+  [
+   "cotovelo",
+   494,
+   512
+  ],
+  [
+   "muito",
+   512,
+   524
+  ],
+  [
+   "aberto.",
+   524,
+   543
+  ],
+  [
+   "Aponte",
+   559,
+   570
+  ],
+  [
+   "pra",
+   570,
+   577
+  ],
+  [
+   "trás,",
+   577,
+   587
+  ],
+  [
+   "na",
+   587,
+   593
+  ],
+  [
+   "diagonal,",
+   593,
+   606
+  ],
+  [
+   "como",
+   606,
+   620
+  ],
+  [
+   "uma",
+   620,
+   626
+  ],
+  [
+   "flecha.",
+   626,
+   641
+  ],
+  [
+   "Não",
+   657,
+   660
+  ],
+  [
+   "conseguiu",
+   660,
+   674
+  ],
+  [
+   "manter",
+   674,
+   680
+  ],
+  [
+   "a",
+   680,
+   685
+  ],
+  [
+   "postura?",
+   685,
+   698
+  ],
+  [
+   "Sem",
+   716,
+   725
+  ],
+  [
+   "vergonha:",
+   725,
+   745
+  ],
+  [
+   "volte",
+   758,
+   770
+  ],
+  [
+   "pros",
+   770,
+   778
+  ],
+  [
+   "joelhos.",
+   778,
+   792
+  ],
+  [
+   "Cinco",
+   812,
+   819
+  ],
+  [
+   "flexões",
+   819,
+   836
+  ],
+  [
+   "boas",
+   836,
+   851
+  ],
+  [
+   "de",
+   851,
+   855
+  ],
+  [
+   "joelhos",
+   855,
+   871
+  ],
+  [
+   "ensinam",
+   871,
+   882
+  ],
+  [
+   "mais",
+   882,
+   889
+  ],
+  [
+   "do",
+   889,
+   894
+  ],
+  [
+   "que",
+   894,
+   898
+  ],
+  [
+   "vinte",
+   898,
+   908
+  ],
+  [
+   "tortas.",
+   908,
+   931
+  ],
+  [
+   "Comente",
+   947,
+   956
+  ],
+  [
+   "qual",
+   956,
+   962
+  ],
+  [
+   "erro",
+   962,
+   970
+  ],
+  [
+   "era",
+   970,
+   974
+  ],
+  [
+   "o",
+   974,
+   977
+  ],
+  [
+   "seu",
+   977,
+   987
+  ],
+  [
+   "e",
+   987,
+   999
+  ],
+  [
+   "siga",
+   999,
+   1009
+  ],
+  [
+   "a",
+   1009,
+   1012
+  ],
+  [
+   "Treino",
+   1012,
+   1018
+  ],
+  [
+   "na",
+   1018,
+   1022
+  ],
+  [
+   "Sala!",
+   1022,
+   1034
+  ]
+ ]
+}

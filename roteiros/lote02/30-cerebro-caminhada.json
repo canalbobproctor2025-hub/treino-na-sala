@@ -1,0 +1,631 @@
+{
+ "nome": "cerebro-caminhada",
+ "capa": {
+  "selo": "O CÉREBRO FALA",
+  "l1": "CAMINHAR",
+  "l2": "ME FAZ BEM",
+  "fundo": "azul",
+  "parte": "cerebro",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ei, eu sou o seu cérebro. Quando você caminha, quem ganha sou eu!",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "top": "SEU CÉREBRO",
+   "balao": "Eba, caminhada!",
+   "bem": "caminha"
+  },
+  {
+   "t": "numero",
+   "n": "Num estudo, cento e vinte idosos foram divididos em dois grupos, por um ano.",
+   "top": "Participaram",
+   "num": "120 IDOSOS",
+   "txt": "durante 1 ano",
+   "fonte": "Erickson e colegas, PNAS, 2011",
+   "em": "cento",
+   "ex": "caminhar"
+  },
+  {
+   "t": "numero",
+   "n": "Quem caminhou teve um aumento de dois por cento numa área ligada à memória. Quem só alongou teve queda.",
+   "top": "Hipocampo, área ligada à memória",
+   "num": "+2%",
+   "txt": "em quem caminhou; no outro grupo, diminuiu",
+   "fonte": "Erickson e colegas, PNAS, 2011 (120 idosos)",
+   "em": "dois",
+   "parte": "cerebro"
+  },
+  {
+   "t": "parte",
+   "n": "Parece pouco? Nessa idade, o normal é essa área diminuir um pouco a cada ano!",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "sofa": "susto",
+   "balao": "Eu encolho?",
+   "bem": "diminuir",
+   "top": "PARECE POUCO?"
+  },
+  {
+   "t": "ex",
+   "n": "Eles caminhavam três vezes por semana. Comece com dez minutos e vá aumentando.",
+   "ex": "caminhar",
+   "top": "3x POR SEMANA",
+   "num": "10 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Não dá pra sair? Marche na sala, ouvindo a sua música preferida.",
+   "ex": "marcha",
+   "top": "OU NA SALA",
+   "nota": "com música",
+   "em": "musica"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra alguém que você quer ver bem por muitos anos. Siga a Treino na Sala!",
+   "top": "MANDE PRA QUEM AMA",
+   "em": "mande",
+   "bem": "siga"
+  }
+ ],
+ "legenda": "Você sabia que caminhar também mexe com o cérebro? 🧠\n\nNum estudo com 120 idosos, quem caminhou 3 vezes por semana por 1 ano teve aumento de cerca de 2% no hipocampo, área ligada à memória. No grupo que só alongou, ela diminuiu.\n\nComo começar: 10 minutos, 3 vezes por semana, aumentando aos poucos. Vale marchar na sala.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#cerebro #memoria #caminhada #treinoemcasa #vocesabia",
+ "tags": "#cerebro #memoria #caminhada #treinoemcasa #vocesabia",
+ "tema": 4,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote02/30-cerebro-caminhada.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   5.4912930000000415
+  ],
+  [
+   5.941293000000087,
+   11.132086999999956
+  ],
+  [
+   11.582087000000001,
+   18.45399199999997
+  ],
+  [
+   18.903992000000017,
+   23.926054999999906
+  ],
+  [
+   24.37605499999995,
+   29.570408999999927
+  ],
+  [
+   30.020408999999745,
+   34.19879899999978
+  ],
+  [
+   34.648798999999826,
+   39.26943399999982
+  ]
+ ],
+ "total": 1223,
+ "inicios": [
+  0,
+  174,
+  343,
+  563,
+  727,
+  896,
+  1035
+ ],
+ "palavras": [
+  [
+   "Ei,",
+   2,
+   8
+  ],
+  [
+   "eu",
+   20,
+   27
+  ],
+  [
+   "sou",
+   27,
+   38
+  ],
+  [
+   "o",
+   38,
+   43
+  ],
+  [
+   "seu",
+   43,
+   45
+  ],
+  [
+   "cérebro.",
+   45,
+   64
+  ],
+  [
+   "Quando",
+   76,
+   86
+  ],
+  [
+   "você",
+   86,
+   102
+  ],
+  [
+   "caminha,",
+   102,
+   120
+  ],
+  [
+   "quem",
+   127,
+   131
+  ],
+  [
+   "ganha",
+   131,
+   146
+  ],
+  [
+   "sou",
+   146,
+   154
+  ],
+  [
+   "eu!",
+   154,
+   163
+  ],
+  [
+   "Num",
+   178,
+   182
+  ],
+  [
+   "estudo,",
+   182,
+   200
+  ],
+  [
+   "cento",
+   200,
+   211
+  ],
+  [
+   "e",
+   211,
+   223
+  ],
+  [
+   "vinte",
+   223,
+   234
+  ],
+  [
+   "idosos",
+   234,
+   251
+  ],
+  [
+   "foram",
+   251,
+   260
+  ],
+  [
+   "divididos",
+   260,
+   275
+  ],
+  [
+   "em",
+   275,
+   282
+  ],
+  [
+   "dois",
+   282,
+   291
+  ],
+  [
+   "grupos,",
+   291,
+   305
+  ],
+  [
+   "por",
+   305,
+   316
+  ],
+  [
+   "um",
+   316,
+   322
+  ],
+  [
+   "ano.",
+   322,
+   331
+  ],
+  [
+   "Quem",
+   347,
+   351
+  ],
+  [
+   "caminhou",
+   351,
+   364
+  ],
+  [
+   "teve",
+   364,
+   377
+  ],
+  [
+   "um",
+   377,
+   382
+  ],
+  [
+   "aumento",
+   382,
+   389
+  ],
+  [
+   "de",
+   389,
+   401
+  ],
+  [
+   "dois",
+   401,
+   409
+  ],
+  [
+   "por",
+   409,
+   418
+  ],
+  [
+   "cento",
+   418,
+   427
+  ],
+  [
+   "numa",
+   427,
+   441
+  ],
+  [
+   "área",
+   441,
+   449
+  ],
+  [
+   "ligada",
+   449,
+   459
+  ],
+  [
+   "à",
+   459,
+   464
+  ],
+  [
+   "memória.",
+   464,
+   478
+  ],
+  [
+   "Quem",
+   495,
+   502
+  ],
+  [
+   "só",
+   502,
+   511
+  ],
+  [
+   "alongou",
+   511,
+   524
+  ],
+  [
+   "teve",
+   524,
+   538
+  ],
+  [
+   "queda.",
+   538,
+   550
+  ],
+  [
+   "Parece",
+   567,
+   574
+  ],
+  [
+   "pouco?",
+   574,
+   591
+  ],
+  [
+   "Nessa",
+   611,
+   621
+  ],
+  [
+   "idade,",
+   621,
+   635
+  ],
+  [
+   "o",
+   637,
+   638
+  ],
+  [
+   "normal",
+   638,
+   646
+  ],
+  [
+   "é",
+   646,
+   653
+  ],
+  [
+   "essa",
+   653,
+   659
+  ],
+  [
+   "área",
+   659,
+   665
+  ],
+  [
+   "diminuir",
+   665,
+   678
+  ],
+  [
+   "um",
+   678,
+   684
+  ],
+  [
+   "pouco",
+   684,
+   694
+  ],
+  [
+   "a",
+   694,
+   698
+  ],
+  [
+   "cada",
+   698,
+   704
+  ],
+  [
+   "ano!",
+   704,
+   715
+  ],
+  [
+   "Eles",
+   731,
+   735
+  ],
+  [
+   "caminhavam",
+   735,
+   750
+  ],
+  [
+   "três",
+   750,
+   761
+  ],
+  [
+   "vezes",
+   761,
+   772
+  ],
+  [
+   "por",
+   772,
+   779
+  ],
+  [
+   "semana.",
+   779,
+   792
+  ],
+  [
+   "Comece",
+   808,
+   823
+  ],
+  [
+   "com",
+   823,
+   829
+  ],
+  [
+   "dez",
+   829,
+   840
+  ],
+  [
+   "minutos",
+   840,
+   854
+  ],
+  [
+   "e",
+   854,
+   863
+  ],
+  [
+   "vá",
+   863,
+   866
+  ],
+  [
+   "aumentando.",
+   866,
+   885
+  ],
+  [
+   "Não",
+   901,
+   904
+  ],
+  [
+   "dá",
+   904,
+   907
+  ],
+  [
+   "pra",
+   907,
+   910
+  ],
+  [
+   "sair?",
+   910,
+   921
+  ],
+  [
+   "Marche",
+   940,
+   951
+  ],
+  [
+   "na",
+   951,
+   953
+  ],
+  [
+   "sala,",
+   953,
+   967
+  ],
+  [
+   "ouvindo",
+   973,
+   984
+  ],
+  [
+   "a",
+   984,
+   988
+  ],
+  [
+   "sua",
+   988,
+   992
+  ],
+  [
+   "música",
+   992,
+   1006
+  ],
+  [
+   "preferida.",
+   1006,
+   1024
+  ],
+  [
+   "Mande",
+   1039,
+   1044
+  ],
+  [
+   "pra",
+   1044,
+   1049
+  ],
+  [
+   "alguém",
+   1049,
+   1058
+  ],
+  [
+   "que",
+   1058,
+   1063
+  ],
+  [
+   "você",
+   1063,
+   1069
+  ],
+  [
+   "quer",
+   1069,
+   1074
+  ],
+  [
+   "ver",
+   1074,
+   1079
+  ],
+  [
+   "bem",
+   1079,
+   1090
+  ],
+  [
+   "por",
+   1090,
+   1095
+  ],
+  [
+   "muitos",
+   1095,
+   1109
+  ],
+  [
+   "anos.",
+   1109,
+   1124
+  ],
+  [
+   "Siga",
+   1137,
+   1144
+  ],
+  [
+   "a",
+   1144,
+   1146
+  ],
+  [
+   "Treino",
+   1144,
+   1155
+  ],
+  [
+   "na",
+   1155,
+   1159
+  ],
+  [
+   "Sala!",
+   1159,
+   1172
+  ]
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "nome": "coracao-um-minuto",
+ "capa": {
+  "selo": "O CORAÇÃO FALA",
+  "l1": "SÓ 1 MINUTO",
+  "l2": "JÁ CONTA",
+  "fundo": "coral",
+  "parte": "coracao",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Oi, eu sou o seu coração. Me dá só um minutinho?",
+   "parte": "coracao",
+   "humor": "feliz",
+   "top": "SEU CORAÇÃO",
+   "balao": "Um minutinho!",
+   "bem": "minutinho"
+  },
+  {
+   "t": "numero",
+   "n": "Um estudo acompanhou vinte e cinco mil pessoas que não faziam exercício.",
+   "top": "Acompanharam",
+   "num": "25 MIL",
+   "txt": "pessoas que não treinavam",
+   "fonte": "Stamatakis e colegas, Nature Medicine, 2022",
+   "em": "vinte",
+   "ex": "sentada"
+  },
+  {
+   "t": "parte",
+   "n": "Algumas tinham momentos de esforço no dia: uma subida rápida, uma corridinha pro ônibus, uma compra pesada.",
+   "parte": "coracao",
+   "humor": "feliz",
+   "sofa": "susto",
+   "top": "ESFORÇO DO DIA A DIA",
+   "balao": "Corridinha?!",
+   "bem": "corridinha"
+  },
+  {
+   "t": "barras",
+   "n": "Quem tinha uns três momentos desses, de um a dois minutos, morreu menos no período do que quem não tinha nenhum.",
+   "top": "Risco de morrer no período",
+   "itens": [
+    [
+     "Nenhum momento",
+     100,
+     "maior"
+    ],
+    [
+     "Três por dia",
+     61,
+     "uns 40% menor"
+    ]
+   ],
+   "fonte": "Stamatakis e colegas, 2022. Mostra ligação, não prova causa",
+   "ems": [
+    "quem",
+    "morreu"
+   ],
+   "ex": "joelhoAlto"
+  },
+  {
+   "t": "ex",
+   "n": "Em casa, faça um minuto de joelho alto, três vezes por dia.",
+   "ex": "joelhoAlto",
+   "top": "1 MINUTO",
+   "num": "3x POR DIA"
+  },
+  {
+   "t": "ex",
+   "n": "Ou polichinelo, se o joelho e o vizinho de baixo deixarem!",
+   "ex": "polichinelo",
+   "top": "OU POLICHINELO",
+   "sofa": "bravo",
+   "balao": "Olha o barulho!",
+   "bem": "vizinho"
+  },
+  {
+   "t": "parte",
+   "n": "Está parado há muito tempo ou sente dor no peito? Fale com um médico antes.",
+   "parte": "coracao",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "fale",
+   "top": "DOR NO PEITO?"
+  },
+  {
+   "t": "fim",
+   "n": "Salve e siga a Treino na Sala. Seu coração agradece!",
+   "em": "salve",
+   "bem": "siga",
+   "balao": "Meu não..."
+  }
+ ],
+ "legenda": "Você sabia que 1 minuto de esforço já conta? ❤️\n\nNum estudo com 25 mil pessoas que não treinavam, quem tinha uns 3 momentos intensos por dia, de 1 a 2 minutos, teve risco de morte cerca de 40% menor no período. É uma ligação, não uma prova de causa.\n\nComo fazer: 1 minuto de joelho alto, 3 vezes por dia.\n\nParado há muito tempo ou com dor no peito? Fale com um médico antes.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n#coracao #saude #treinoemcasa #vocesabia #sedentarismo",
+ "tags": "#coracao #saude #treinoemcasa #vocesabia #sedentarismo",
+ "tema": 1,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote02/12-coracao-um-minuto.mp3",
+ "falas": [
+  [
+   0.08000000000004093,
+   3.2525400000000673
+  ],
+  [
+   3.7025400000001127,
+   8.069479000000115
+  ],
+  [
+   8.51947900000016,
+   16.402019000000223
+  ],
+  [
+   16.852019000000155,
+   23.32467200000019
+  ],
+  [
+   23.774672000000237,
+   28.15387800000019
+  ],
+  [
+   28.603878000000236,
+   31.82319800000016
+  ],
+  [
+   32.27319800000021,
+   37.50938900000017
+  ],
+  [
+   37.9593890000001,
+   41.44213300000001
+  ]
+ ],
+ "total": 1288,
+ "inicios": [
+  0,
+  107,
+  251,
+  501,
+  709,
+  854,
+  964,
+  1134
+ ],
+ "palavras": [
+  [
+   "Oi,",
+   2,
+   10
+  ],
+  [
+   "eu",
+   19,
+   22
+  ],
+  [
+   "sou",
+   22,
+   29
+  ],
+  [
+   "o",
+   29,
+   34
+  ],
+  [
+   "seu",
+   34,
+   35
+  ],
+  [
+   "coração.",
+   34,
+   49
+  ],
+  [
+   "Me",
+   61,
+   66
+  ],
+  [
+   "dá",
+   66,
+   70
+  ],
+  [
+   "só",
+   70,
+   76
+  ],
+  [
+   "um",
+   76,
+   80
+  ],
+  [
+   "minutinho?",
+   80,
+   94
+  ],
+  [
+   "Um",
+   111,
+   114
+  ],
+  [
+   "estudo",
+   114,
+   123
+  ],
+  [
+   "acompanhou",
+   123,
+   140
+  ],
+  [
+   "vinte",
+   140,
+   147
+  ],
+  [
+   "e",
+   147,
+   153
+  ],
+  [
+   "cinco",
+   153,
+   159
+  ],
+  [
+   "mil",
+   159,
+   177
+  ],
+  [
+   "pessoas",
+   177,
+   190
+  ],
+  [
+   "que",
+   190,
+   197
+  ],
+  [
+   "não",
+   197,
+   204
+  ],
+  [
+   "faziam",
+   204,
+   217
+  ],
+  [
+   "exercício.",
+   217,
+   240
+  ],
+  [
+   "Algumas",
+   256,
+   274
+  ],
+  [
+   "tinham",
+   274,
+   285
+  ],
+  [
+   "momentos",
+   285,
+   297
+  ],
+  [
+   "de",
+   297,
+   303
+  ],
+  [
+   "esforço",
+   303,
+   316
+  ],
+  [
+   "no",
+   316,
+   320
+  ],
+  [
+   "dia:",
+   320,
+   329
+  ],
+  [
+   "uma",
+   347,
+   352
+  ],
+  [
+   "subida",
+   352,
+   365
+  ],
+  [
+   "rápida,",
+   365,
+   385
+  ],
+  [
+   "uma",
+   397,
+   400
+  ],
+  [
+   "corridinha",
+   400,
+   417
+  ],
+  [
+   "pro",
+   417,
+   425
+  ],
+  [
+   "ônibus,",
+   425,
+   440
+  ],
+  [
+   "uma",
+   449,
+   457
+  ],
+  [
+   "compra",
+   457,
+   466
+  ],
+  [
+   "pesada.",
+   466,
+   490
+  ],
+  [
+   "Quem",
+   506,
+   509
+  ],
+  [
+   "tinha",
+   509,
+   518
+  ],
+  [
+   "uns",
+   518,
+   524
+  ],
+  [
+   "três",
+   524,
+   532
+  ],
+  [
+   "momentos",
+   532,
+   546
+  ],
+  [
+   "desses,",
+   546,
+   562
+  ],
+  [
+   "de",
+   571,
+   578
+  ],
+  [
+   "um",
+   578,
+   586
+  ],
+  [
+   "a",
+   586,
+   589
+  ],
+  [
+   "dois",
+   589,
+   595
+  ],
+  [
+   "minutos,",
+   595,
+   608
+  ],
+  [
+   "morreu",
+   623,
+   632
+  ],
+  [
+   "menos",
+   632,
+   643
+  ],
+  [
+   "no",
+   643,
+   650
+  ],
+  [
+   "período",
+   650,
+   659
+  ],
+  [
+   "do",
+   659,
+   664
+  ],
+  [
+   "que",
+   664,
+   667
+  ],
+  [
+   "quem",
+   667,
+   676
+  ],
+  [
+   "não",
+   676,
+   680
+  ],
+  [
+   "tinha",
+   680,
+   687
+  ],
+  [
+   "nenhum.",
+   687,
+   698
+  ],
+  [
+   "Em",
+   713,
+   717
+  ],
+  [
+   "casa,",
+   717,
+   728
+  ],
+  [
+   "faça",
+   737,
+   746
+  ],
+  [
+   "um",
+   746,
+   756
+  ],
+  [
+   "minuto",
+   756,
+   773
+  ],
+  [
+   "de",
+   773,
+   777
+  ],
+  [
+   "joelho",
+   777,
+   787
+  ],
+  [
+   "alto,",
+   787,
+   797
+  ],
+  [
+   "três",
+   797,
+   811
+  ],
+  [
+   "vezes",
+   811,
+   824
+  ],
+  [
+   "por",
+   824,
+   832
+  ],
+  [
+   "dia.",
+   832,
+   842
+  ],
+  [
+   "Ou",
+   858,
+   862
+  ],
+  [
+   "polichinelo,",
+   862,
+   884
+  ],
+  [
+   "se",
+   890,
+   893
+  ],
+  [
+   "o",
+   893,
+   896
+  ],
+  [
+   "joelho",
+   896,
+   908
+  ],
+  [
+   "e",
+   908,
+   911
+  ],
+  [
+   "o",
+   911,
+   913
+  ],
+  [
+   "vizinho",
+   913,
+   923
+  ],
+  [
+   "de",
+   923,
+   926
+  ],
+  [
+   "baixo",
+   926,
+   934
+  ],
+  [
+   "deixarem!",
+   934,
+   952
+  ],
+  [
+   "Está",
+   968,
+   972
+  ],
+  [
+   "parado",
+   972,
+   983
+  ],
+  [
+   "há",
+   983,
+   987
+  ],
+  [
+   "muito",
+   987,
+   999
+  ],
+  [
+   "tempo",
+   999,
+   1013
+  ],
+  [
+   "ou",
+   1013,
+   1021
+  ],
+  [
+   "sente",
+   1021,
+   1028
+  ],
+  [
+   "dor",
+   1028,
+   1037
+  ],
+  [
+   "no",
+   1037,
+   1042
+  ],
+  [
+   "peito?",
+   1042,
+   1054
+  ],
+  [
+   "Fale",
+   1069,
+   1078
+  ],
+  [
+   "com",
+   1078,
+   1084
+  ],
+  [
+   "um",
+   1084,
+   1090
+  ],
+  [
+   "médico",
+   1090,
+   1102
+  ],
+  [
+   "antes.",
+   1102,
+   1117
+  ],
+  [
+   "Salve",
+   1139,
+   1154
+  ],
+  [
+   "e",
+   1154,
+   1161
+  ],
+  [
+   "siga",
+   1161,
+   1167
+  ],
+  [
+   "a",
+   1167,
+   1174
+  ],
+  [
+   "Treino",
+   1174,
+   1180
+  ],
+  [
+   "na",
+   1180,
+   1185
+  ],
+  [
+   "Sala.",
+   1185,
+   1197
+  ],
+  [
+   "Seu",
+   1208,
+   1210
+  ],
+  [
+   "coração",
+   1210,
+   1219
+  ],
+  [
+   "agradece!",
+   1219,
+   1241
+  ]
+ ]
+}
