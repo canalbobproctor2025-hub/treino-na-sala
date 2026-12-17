@@ -1,0 +1,8 @@
+NOME (campo "Nome", ajuda na busca):
+Treino na Sala | Treino em casa
+
+BIO (até 150 caracteres):
+🏠 Treino em casa, sem aparelho
+📅 Desafios de 30 dias, do zero
+🛋️ Vença o sofá com a Nina
+👇 Siga e comece hoje

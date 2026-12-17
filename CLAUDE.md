@@ -18,6 +18,12 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - Segredos só no `.env` (o usuário cola) e nos segredos do GitHub. Nunca mostrar nem commitar.
 - @treinonasala (sem o _) é outra página de treinos; não confundir nas legendas e artes.
 
+## Personagens e vídeo (Remotion) — proposta de 17/12/2026, aguardando aprovação do usuário
+- **Nina**, treinadora: pele morena, coque cacheado, faixa verde-limão, top coral, calça violeta. **Sofazão**, o sofá folgado que tenta fazer desistir.
+- Código: `src/Nina.tsx` (NinaLado para exercícios, NinaFrente para falas), `src/Sofazao.tsx`, `src/Sala.tsx`, `src/exercicios.ts`
+  (poses: flexão e agachamento; cada exercício novo entra aqui), `src/corpo.tsx` (articulações e músculo aceso), `src/Artes.tsx` (Capa, Perfil, Folha, Teste).
+- Artes prontas em `identidade/` (foto-perfil, modelo-capa, personagens, teste-movimento, bio.txt).
+
 ## Status
 - [x] 17/12/2026: pasta criada e pesquisa de virais feita
 - [x] Nome e @: Treino na Sala, @treinonasala_; o usuário informou que ligou a Página do Facebook (confirmado pela API)
@@ -30,5 +36,6 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [x] Testes `verificar` e `simular` na nuvem OK
 - [ ] Ligar o relógio só com reels aprovados na fila: `gh workflow enable relogio.yml` e `gh workflow run relogio.yml` (desativado em 17/12/2026: o cron de hora em hora o ligaria sozinho)
 - [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
-- [ ] Personagem e identidade visual, voz do Dark Planner, 1 reel piloto aprovado
+- [ ] Usuário aprovar personagem e identidade (proposta pronta)
+- [ ] Voz do Dark Planner e 1 reel piloto aprovado
 - [ ] Primeiro lote, ebook e página de venda
