@@ -24,7 +24,8 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [x] Robô instalado e testado com a fila vazia
 - [ ] Usuário: entrar no Facebook no navegador do app e colocar FB_APP_SECRET no `.env`
 - [ ] Token da Página: gerar no Explorer, `configurar treinonasala_`, `verificar`
-- [ ] Repositório público no GitHub (pedir OK) + segredos IG_USER_ID e IG_TOKEN
+- [x] Repositório público `canalbobproctor2025-hub/treino-na-sala` criado (17/12/2026)
+- [ ] Segredos IG_USER_ID e IG_TOKEN no GitHub
 - [ ] Testes `verificar`/`simular` na nuvem e ligar o relógio
 - [ ] Personagem e identidade visual, voz do Dark Planner, 1 reel piloto aprovado
 - [ ] Primeiro lote, ebook e página de venda
