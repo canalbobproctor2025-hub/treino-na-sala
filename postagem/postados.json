@@ -1,7 +1,7 @@
 {
  "lote01/01-piloto-flexao": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "status": "falhou",
-  "tentativas": 1
+  "tentativas": 2
  }
 }
