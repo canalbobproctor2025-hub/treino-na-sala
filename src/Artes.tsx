@@ -80,7 +80,7 @@ export const Capa: React.FC<CapaProps> = ({ selo, linha1, linha2, exercicio, mus
       <Tela>
         {Array.from({ length: 14 }, (_, i) => <path key={i} transform={`rotate(${i * 25.7} 540 1180)`} d="M540 1180 L440 -500 H640 Z" fill="#fff" opacity={0.07} />)}
         <ellipse cx={540} cy={1440} rx={500} ry={74} fill={C.escuro} opacity={0.25} />
-        <g transform={exercicio === "flexao" ? "translate(110 1440) scale(1.27)" : "translate(590 1440) scale(1.3)"}>
+        <g transform={exercicio === "flexao" ? "translate(110 1440) scale(1.27)" : "translate(580 1440) scale(1.0)"}>
           <NinaLado pose={exercicio === "flexao" ? flexao(0.25) : agachamento(1)} f={4} aceso={musculos} humor="forca" />
         </g>
       </Tela>
