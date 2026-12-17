@@ -23,6 +23,9 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - Código: `src/Nina.tsx` (NinaLado para exercícios, NinaFrente para falas), `src/Sofazao.tsx`, `src/Sala.tsx`, `src/exercicios.ts`
   (poses: flexão e agachamento; cada exercício novo entra aqui), `src/corpo.tsx` (articulações e músculo aceso), `src/Artes.tsx` (Capa, Perfil, Folha, Teste).
 - Capa nunca com fundo violeta (a calça da Nina some).
+- Voz da Nina no Dark Planner: `430558c8-10b3-46d9-804f-e0c14afdd431` "Roberta - Casual, Engaging and Clear".
+- Reel: `roteiros/<nome>.json` (narracao, legenda) -> 1 áudio com `--srt` em `public/audio/<nome>.mp3` -> `python scripts/sincronizar.py roteiros/<nome>.json`
+  -> `npx remotion render src/index.ts Desafio out/bruto.mp4` -> ffmpeg com loudnorm -14 e yuv420p. Cenas do piloto em `src/Desafio.tsx`.
 - Artes prontas em `identidade/` (foto-perfil, modelo-capa, personagens, teste-movimento, bio.txt).
 
 ## Status
@@ -38,5 +41,6 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [ ] Ligar o relógio só com reels aprovados na fila: `gh workflow enable relogio.yml` e `gh workflow run relogio.yml` (desativado em 17/12/2026: o cron de hora em hora o ligaria sozinho)
 - [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
 - [x] Personagens e identidade aprovados; roteiro do piloto em `roteiros/piloto-flexao.md`
-- [ ] Voz do Dark Planner e 1 reel piloto aprovado
+- [x] Voz escolhida pelo usuário: Roberta
+- [ ] Reel piloto (`out/piloto-flexao.mp4`) feito, aguardando aprovação do usuário
 - [ ] Primeiro lote, ebook e página de venda

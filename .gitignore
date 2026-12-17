@@ -6,3 +6,5 @@ out/
 audios/
 public/audio/
 __pycache__/
+*.mp3
+*.wav

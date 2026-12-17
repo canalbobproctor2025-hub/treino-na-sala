@@ -31,3 +31,21 @@ export const Sofazao: React.FC<{ f: number; humor?: "folgado" | "bravo" | "derro
     </g>
   );
 };
+
+/** Sofazão de lado (vira apoio para as mãos). Origem = chão, na frente do assento; assento a 165 de altura. */
+export const SofazaoLado: React.FC<{ f: number; peso?: number }> = ({ f, peso = 0 }) => {
+  const a = peso * 8;
+  return (
+    <g>
+      <rect x={20} y={-34} width={26} height={34} rx={7} fill={C.pisoEscuro} /><rect x={352} y={-34} width={26} height={34} rx={7} fill={C.pisoEscuro} />
+      <path d="M290 -30 V-330 Q294 -392 352 -392 Q402 -392 402 -330 V-30 Z" fill="url(#sofaE)" />
+      <rect x={0} y={-100} width={384} height={72} rx={20} fill={C.petroleoEscuro} />
+      <path d={`M-6 ${-140 + a} Q-6 ${-165 + a} 22 ${-165 + a} H304 V-92 H22 Q-6 -92 -6 -112 Z`} fill="url(#sofa)" />
+      <g transform="translate(348 -318)">
+        {[-20, 24].map((x) => <g key={x}><ellipse cx={x} cy={0} rx={17} ry={22} fill="#fff" /><circle cx={x - 6} cy={4} r={8} fill={C.escuro} /></g>)}
+        <path d={`M-42 -${32 + a} L-12 -28 M46 -${32 + a} L18 -28`} stroke={C.escuro} strokeWidth={8} strokeLinecap="round" />
+        <path d={`M-22 46 q8 ${-10 + Math.sin(f / 3) * 4} 16 0 t16 0 t16 0`} stroke={C.escuro} strokeWidth={7} fill="none" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+};
