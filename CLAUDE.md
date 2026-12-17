@@ -42,5 +42,6 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
 - [x] Personagens e identidade aprovados; roteiro do piloto em `roteiros/piloto-flexao.md`
 - [x] Voz escolhida pelo usuário: Roberta
-- [ ] Reel piloto (`out/piloto-flexao.mp4`) feito, aguardando aprovação do usuário
+- [x] Reel piloto (`out/piloto-flexao.mp4`) aprovado pelo usuário em 17/12/2026: é o padrão de qualidade e entra no lote 1
+- [ ] Lote 1: temas em `roteiros/lote-01.md`, aguardando o usuário escolher
 - [ ] Primeiro lote, ebook e página de venda
