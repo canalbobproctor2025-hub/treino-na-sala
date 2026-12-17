@@ -28,6 +28,15 @@ Objetivo: crescer e vender infoprodutos (ebook).
   -> `npx remotion render src/index.ts Desafio out/bruto.mp4` -> ffmpeg com loudnorm -14 e yuv420p. Cenas do piloto em `src/Desafio.tsx`.
 - Artes prontas em `identidade/` (foto-perfil, modelo-capa, personagens, teste-movimento, bio.txt).
 
+## Lotes com 1 áudio só (padrão desde o lote 02)
+- Roteiros em `roteiros/<lote>a.py`, `<lote>b.py` na linguagem de `roteiros/dsl.py`; motor em `src/Reel.tsx` (composições Reel e CapaReel),
+  exercícios em `src/biblioteca.ts`, partes do corpo falantes em `src/Corpinho.tsx`.
+- `python scripts/lote.py roteiros|narrar|cortar|ouvir|render <lote>` nesta ordem (explicação no topo do arquivo). `render <lote> 03,14` refaz só esses.
+- `scripts/folha.py` monta a folha de conferência (1 quadro por cena). Conferir todos antes de subir.
+- Subir: `python scripts/postar_ig.py nuvem`, commit, push. A fila segue a ordem `<lote>/NN`; não há data por reel, só a ordem (5 por dia).
+  Temas com data (Natal, segunda-feira) dependem da posição certa na fila.
+- O robô manda o vídeo por link público do Release (`video_url`); o envio direto (rupload) falha muito com ProcessingFailedError e ficou de reserva.
+
 ## Status
 - [x] 17/12/2026: pasta criada e pesquisa de virais feita
 - [x] Nome e @: Treino na Sala, @treinonasala_; o usuário informou que ligou a Página do Facebook (confirmado pela API)
@@ -38,10 +47,11 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [x] Segredo IG_USER_ID no GitHub
 - [x] Segredo IG_TOKEN no GitHub (o usuário cola; `COPIAR-TOKEN.cmd` copia do `.env`; repetir ao renovar o token)
 - [x] Testes `verificar` e `simular` na nuvem OK
-- [ ] Ligar o relógio só com reels aprovados na fila: `gh workflow enable relogio.yml` e `gh workflow run relogio.yml` (desativado em 17/12/2026: o cron de hora em hora o ligaria sozinho)
 - [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
 - [x] Personagens e identidade aprovados; roteiro do piloto em `roteiros/piloto-flexao.md`
 - [x] Voz escolhida pelo usuário: Roberta
 - [x] Reel piloto (`out/piloto-flexao.mp4`) aprovado pelo usuário em 17/12/2026: é o padrão de qualidade e entra no lote 1
-- [ ] Lote 1: temas em `roteiros/lote-01.md`, aguardando o usuário escolher
-- [ ] Primeiro lote, ebook e página de venda
+- [x] Piloto publicado pela nuvem em 17/12/2026 (lote01), primeiro post real
+- [x] Lote 02: 50 reels (18/12/2026 8h a 27/12/2026 21h), 1 áudio só; relógio ligado com INICIO no `relogio.yml`
+- [ ] Próximo lote (lote03) na fila até 27/12/2026, começando pelo dia 28/12
+- [ ] Ebook e página de venda

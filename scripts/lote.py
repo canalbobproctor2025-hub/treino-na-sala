@@ -4,11 +4,10 @@
   python scripts/lote.py narrar LOTE        # 1 áudio com todos (gasta 1 da cota; não repete se já existir)
   python scripts/lote.py cortar LOTE        # 1 mp3 por reel + início de cada cena (pelas pausas)
   python scripts/lote.py ouvir LOTE         # Whisper local: tempo de cada palavra e conferência da fala
-  python scripts/lote.py render LOTE [NN]   # vídeo + capa + legenda em postagem/fila/LOTE (retomável)
+  python scripts/lote.py render LOTE [NN,NN] # (com números, refaz esses) vídeo + capa + legenda em postagem/fila/LOTE (retomável)
 """
 import json
 import re
-import shutil
 import subprocess
 import sys
 import unicodedata
@@ -235,19 +234,19 @@ def rodar(cmd):
     raise RuntimeError("desisti: " + " ".join(map(str, cmd))[:200])
 
 
-def um(lote, arq):
+def um(lote, arq, refazer=False):
     fila, tmp = RAIZ / "postagem/fila" / lote, RAIZ / "out" / lote
     mp4, png = fila / f"{arq.stem}.mp4", fila / f"{arq.stem}.png"
     (fila / f"{arq.stem}.txt").write_text(ler(arq)["legenda"], encoding="utf-8")
     if not png.exists():
         rodar([NPX, "remotion", "still", "src/index.ts", "CapaReel", str(png), f"--props={arq}", "--log=error"])
-    if not mp4.exists():
+    if refazer or not mp4.exists():
         bruto, final = tmp / f"{arq.stem}.bruto.mp4", tmp / f"{arq.stem}.mp4"
         rodar([NPX, "remotion", "render", "src/index.ts", "Reel", str(bruto), f"--props={arq}", "--log=error"])
         rodar(["ffmpeg", "-v", "error", "-y", "-i", str(bruto), "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "2800k", "-bufsize", "5600k", "-pix_fmt", "yuv420p", "-profile:v", "high",
                "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(final)])
         bruto.unlink()
-        shutil.move(final, mp4)
+        final.replace(mp4)
     print("pronto", arq.stem, flush=True)
 
 
@@ -255,7 +254,7 @@ def render(lote, so=None):
     (RAIZ / "postagem/fila" / lote).mkdir(parents=True, exist_ok=True)
     (RAIZ / "out" / lote).mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(2) as p:
-        list(p.map(lambda a: um(lote, a), [a for a in receitas(lote) if not so or a.stem[:2] in so.split(",")]))
+        list(p.map(lambda a: um(lote, a, bool(so)), [a for a in receitas(lote) if not so or a.stem[:2] in so.split(",")]))
     print("TUDO PRONTO")
 
 

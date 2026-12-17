@@ -104,7 +104,7 @@ export const EX: Record<string, Exercicio> = {
   equilibrio: { nome: "EQUILÍBRIO", pose: equilibrio, x: 520, e: 1.02, ac: ["panturrilha", "gluteo"], parado: true },
   crianca: { nome: "POSTURA DA CRIANÇA", pose: crianca, x: 270, e: 1.25, ac: ["costas"], parado: true, humor: "pisca" },
   flexorQuadril: { nome: "ALONGAR O QUADRIL", pose: flexorQuadril, x: 560, e: 1.14, ac: ["quadriceps"], ciclo: 120 },
-  deitada: { nome: "DESCANSO", pose: deitada, x: 250, e: 1.16, ac: [], parado: true, humor: "pisca" },
+  deitada: { nome: "DESCANSO", pose: deitada, x: 290, e: 1.16, ac: [], parado: true, humor: "pisca" },
   polichinelo: { nome: "POLICHINELO", frente: (t) => ({ braco: mix(14, 158, t), abre: mix(0, 92, t), pulo: Math.sin(Math.PI * t) * 26 }), x: 540, e: 0.98, ac: [], ciclo: 24 },
   lateral: { nome: "ELEVAÇÃO LATERAL", frente: (t) => ({ braco: mix(12, 84, t), abre: 8, item: "garrafa" }), x: 540, e: 1.0, ac: ["ombro"] },
 };

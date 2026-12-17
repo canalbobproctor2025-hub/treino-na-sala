@@ -92,7 +92,7 @@ const Visual: React.FC<{ c: Cena; f: number; d: number; q: (em: string | undefin
     <Topo top={205}><Entra f={f}><Cartao w={880}><div style={{ fontSize: 42, textAlign: "center", lineHeight: 1.15 }}>{c.top}</div>
       {its.map(([nome, v, rot], k) => { const de = q(c.ems?.[k], 12 + k * 30), p = interpolate(f, [de, de + 20], [0, 1], lim), cc = [C.coral, C.petroleo, C.violeta][k % 3]; return <div key={k} style={{ marginTop: 14, opacity: f < de ? 0.25 : 1 }}><div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", fontSize: 38 }}><span>{nome}</span><span style={{ fontFamily: fonteTitulo, fontSize: 62, lineHeight: 1, color: cc }}>{p > 0.5 ? rot : ""}</span></div><div style={{ height: 34, borderRadius: 17, background: "#F0E6F8", overflow: "hidden", marginTop: 6 }}><div style={{ width: `${(v / mx) * 100 * p}%`, height: "100%", borderRadius: 17, background: cc }} /></div></div>; })}
       <div style={{ fontSize: 25, opacity: 0.6, marginTop: 16, textAlign: "center" }}>{c.fonte}</div></Cartao></Entra></Topo></>; }
-  if (c.t === "numero") { const de = q(c.em, 4); return <>{svg(apoio)}
+  if (c.t === "numero") { const de = Math.min(q(c.em, 4), d * 0.45); return <>{svg(apoio)}
     <Topo top={205}><Entra f={f}><Cartao w={860}><div style={{ fontSize: 38, textAlign: "center" }}>{c.top}</div>
       <div style={{ fontFamily: fonteTitulo, fontSize: c.num!.length > 8 ? 110 : 150, lineHeight: 1.08, color: C.coral, textAlign: "center", opacity: f < de ? 0 : 1, transform: `scale(${interpolate(f, [de, de + 5, de + 10], [0.5, 1.12, 1], lim)})` }}>{c.num}</div>
       <div style={{ fontSize: 36, textAlign: "center", lineHeight: 1.15 }}>{c.txt}</div><div style={{ fontSize: 25, opacity: 0.6, marginTop: 14, textAlign: "center" }}>{c.fonte}</div></Cartao></Entra></Topo></>; }
@@ -108,7 +108,7 @@ export const Reel: React.FC<ReelProps> = ({ cenas, tema, festa, audio, inicios =
   const ini = inicios[i] ?? 0, d = (inicios[i + 1] ?? total) - ini;
   const base = cenas.slice(0, i).reduce((s, x) => s + x.n.split(/\s+/).filter(Boolean).length, 0);
   const minhas = palavras.slice(base, base + c.n.split(/\s+/).filter(Boolean).length);
-  const q = (em: string | undefined, padrao: number) => { if (!em) return padrao; const k = minhas.findIndex(([p]) => liso(p).startsWith(liso(em))); return k < 0 ? padrao : minhas[k][1] - ini; };
+  const q = (em: string | undefined, padrao: number) => { if (!em) return padrao; const k = minhas.findIndex(([p]) => liso(p).startsWith(liso(em))); return k < 0 ? padrao : Math.max(6, Math.min(minhas[k][1] - ini, d - 55)); }; // nunca nos últimos 1,8 s: precisa dar tempo de ler
   const falando = palavras.some(([, a, b]) => f >= a && f < b);
   const passa = i > 0 && f - ini < 7 ? interpolate(f - ini, [0, 7], [-10, 110], lim) : null;
   return (
