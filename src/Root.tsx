@@ -9,6 +9,6 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Folha" component={Folha} width={1600} height={1500} />
     <Still id="Perfil" component={Perfil} width={1080} height={1080} />
     <Still id="Capa" component={Capa} width={1080} height={1920}
-      defaultProps={{ selo: "DESAFIO 30 DIAS", linha1: "FLEXÃO", linha2: "DO ZERO", exercicio: "flexao" as const, musculos: ["triceps" as const, "peito" as const], fundo: C.violeta }} />
+      defaultProps={{ selo: "DESAFIO 30 DIAS", linha1: "FLEXÃO", linha2: "DO ZERO", exercicio: "flexao" as const, musculos: ["triceps" as const, "peito" as const], fundo: C.petroleo }} />
   </>
 );
