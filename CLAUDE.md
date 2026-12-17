@@ -20,12 +20,15 @@ Objetivo: crescer e vender infoprodutos (ebook).
 
 ## Status
 - [x] 17/12/2026: pasta criada e pesquisa de virais feita
-- [x] Nome e @: Treino na Sala, @treinonasala_; o usuário informou que ligou a Página do Facebook (falta confirmar pela API)
+- [x] Nome e @: Treino na Sala, @treinonasala_; o usuário informou que ligou a Página do Facebook (confirmado pela API)
 - [x] Robô instalado e testado com a fila vazia
-- [ ] Usuário: entrar no Facebook no navegador do app e colocar FB_APP_SECRET no `.env`
-- [ ] Token da Página: gerar no Explorer, `configurar treinonasala_`, `verificar`
+- [x] Login na Meta e FB_APP_SECRET no `.env`
+- [x] Token da Página no `.env` (não expira; acesso aos dados até 03/2027) e `verificar` OK
 - [x] Repositório público `canalbobproctor2025-hub/treino-na-sala` criado (17/12/2026)
-- [ ] Segredos IG_USER_ID e IG_TOKEN no GitHub
-- [ ] Testes `verificar`/`simular` na nuvem e ligar o relógio
+- [x] Segredo IG_USER_ID no GitHub
+- [x] Segredo IG_TOKEN no GitHub (o usuário cola; `COPIAR-TOKEN.cmd` copia do `.env`; repetir ao renovar o token)
+- [x] Testes `verificar` e `simular` na nuvem OK
+- [ ] Ligar o relógio (`gh workflow run relogio.yml`) só com reels aprovados na fila
+- [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
 - [ ] Personagem e identidade visual, voz do Dark Planner, 1 reel piloto aprovado
 - [ ] Primeiro lote, ebook e página de venda
