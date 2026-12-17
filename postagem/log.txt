@@ -5,3 +5,5 @@
 [2026-12-17 17:48:16] lote01/01-piloto-flexao: a Meta recusou o envio (tentativa 2); espero 2 min.
 [2026-12-17 17:50:49] lote01/01-piloto-flexao: a Meta recusou o envio (tentativa 3); espero 2 min.
 [2026-12-17 17:53:22] lote01/01-piloto-flexao: FALHOU (upload do vídeo falhou: HTTP 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}). Fica no topo da fila para o próximo horário.
+[2026-12-17 18:02:05] lote01/01-piloto-flexao: enviando vídeo...
+[2026-12-17 18:02:56] lote01/01-piloto-flexao: PUBLICADO https://www.instagram.com/reel/DhEGPNKBWBl/

@@ -1,7 +1,11 @@
 {
  "lote01/01-piloto-flexao": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "17998336751862635",
+  "container_em": 1797541367.105254,
+  "link": "https://www.instagram.com/reel/DhEGPNKBWBl/",
+  "media_id": "18086930204751726",
+  "publicado_em": "2026-12-17T18:02:56",
+  "status": "publicado",
   "tentativas": 2
  }
 }
