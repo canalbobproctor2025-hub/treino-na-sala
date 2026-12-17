@@ -333,6 +333,30 @@ def agendado():
     postar()
 
 
+def enviar(api, chave, arq, legenda, thumb):
+    """Na nuvem o Instagram busca o vídeo pelo link público do Release (o rupload falha muito com ProcessingFailedError).
+    Se o link falhar, usa o envio direto, insistindo 3 vezes."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if NUVEM and repo:
+        try:
+            lote, nome = chave.split("/")
+            extra = {"thumb_offset": str(thumb)} if thumb else {}
+            c = api.post(f"{api.ig}/media", media_type="REELS", caption=legenda, share_to_feed="true",
+                         video_url=f"https://github.com/{repo}/releases/download/{lote}/{nome}.mp4", **extra)["id"]
+            api.esperar(c)
+            return c
+        except RuntimeError as e:
+            log(f"{chave}: envio por link falhou ({e}); tento o envio direto.")
+    for tentativa in range(1, 4):
+        try:
+            return api.criar_container(arq, legenda, thumb)
+        except RuntimeError as e:
+            if tentativa == 3 or "ProcessingFailed" not in str(e):
+                raise
+            log(f"{chave}: a Meta recusou o envio (tentativa {tentativa}); espero 2 min.")
+            time.sleep(120)
+
+
 def postar():
     reg = ler_json(REGISTRO)
     pend = pendentes(reg)
@@ -353,15 +377,7 @@ def postar():
         if not container or time.time() - item.get("container_em", 0) > 20 * 3600:
             log(f"{chave}: enviando vídeo...")
             arq, thumb = preparar(chave, mp4, capa)
-            for tentativa in range(1, 5):  # o rupload da Meta às vezes recusa tudo por alguns minutos
-                try:
-                    container = api.criar_container(arq, legenda, thumb)
-                    break
-                except RuntimeError as e:
-                    if tentativa == 4 or "ProcessingFailed" not in str(e):
-                        raise
-                    log(f"{chave}: a Meta recusou o envio (tentativa {tentativa}); espero 2 min.")
-                    time.sleep(120)
+            container = enviar(api, chave, arq, legenda, thumb)
             item.update(status="enviado", container=container, container_em=time.time())
             reg[chave] = item
             salvar_json(REGISTRO, reg)
