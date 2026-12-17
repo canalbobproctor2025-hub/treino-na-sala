@@ -28,7 +28,7 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [x] Segredo IG_USER_ID no GitHub
 - [x] Segredo IG_TOKEN no GitHub (o usuário cola; `COPIAR-TOKEN.cmd` copia do `.env`; repetir ao renovar o token)
 - [x] Testes `verificar` e `simular` na nuvem OK
-- [ ] Ligar o relógio (`gh workflow run relogio.yml`) só com reels aprovados na fila
+- [ ] Ligar o relógio só com reels aprovados na fila: `gh workflow enable relogio.yml` e `gh workflow run relogio.yml` (desativado em 17/12/2026: o cron de hora em hora o ligaria sozinho)
 - [ ] Usuário: ativar 2FA no GitHub até 26/01/2027 (senão a conta de todos os canais fica restrita)
 - [ ] Personagem e identidade visual, voz do Dark Planner, 1 reel piloto aprovado
 - [ ] Primeiro lote, ebook e página de venda
