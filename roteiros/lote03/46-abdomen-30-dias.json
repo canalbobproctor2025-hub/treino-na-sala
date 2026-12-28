@@ -1,0 +1,537 @@
+{
+ "nome": "abdomen-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "ABDÔMEN",
+  "l2": "FORTE",
+  "fundo": "azul",
+  "ex": "inseto"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Trinta dias pra ter um abdômen mais forte, sem nenhum abdominal tradicional!",
+   "ex": "inseto",
+   "top": "ABDÔMEN FORTE",
+   "nota": "sem abdominal comum",
+   "em": "nenhum"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: inseto morto. Três séries de seis em cada lado.",
+   "ex": "inseto",
+   "semana": [
+    1,
+    "3 x 6 CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: some a prancha. Três de vinte segundos.",
+   "ex": "prancha",
+   "semana": [
+    2,
+    "+ 3 x 20 s"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: some a elevação de pernas. Três de oito.",
+   "ex": "infra",
+   "semana": [
+    3,
+    "+ 3 x 8"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: some a prancha tocando o ombro. Três de dez.",
+   "ex": "toqueOmbro",
+   "semana": [
+    4,
+    "+ 3 x 10"
+   ]
+  },
+  {
+   "t": "parte",
+   "n": "Eu vou ficar forte! Aparecer já é outra história: depende de comida, sono e genética.",
+   "parte": "barriga",
+   "humor": "feliz",
+   "top": "FORTE, SIM!",
+   "sofa": "folgado",
+   "balao": "Eu gosto assim",
+   "bem": "historia"
+  },
+  {
+   "t": "fim",
+   "n": "Salve o desafio! O corpo inteiro em trinta dias é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE O DESAFIO"
+  }
+ ],
+ "legenda": "Você sabia que dá pra fortalecer o abdômen sem o abdominal tradicional? 🧱\n\nSemana 1: inseto morto, 3 x 6 cada\nSemana 2: + prancha, 3 x 20 segundos\nSemana 3: + elevação de pernas, 3 x 8\nSemana 4: + prancha tocando o ombro, 3 x 10\n\nDia sim, dia não. A lombar saiu do chão? Diminua o movimento.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#desafio30dias #abdomen #core #treinoemcasa #prancha",
+ "tags": "#desafio30dias #abdomen #core #treinoemcasa #prancha",
+ "tema": 0,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/46-abdomen-30-dias.mp3",
+ "inicios": [
+  0,
+  144,
+  293,
+  419,
+  544,
+  678,
+  881
+ ],
+ "total": 1135,
+ "palavras": [
+  [
+   "Trinta",
+   2,
+   9
+  ],
+  [
+   "dias",
+   9,
+   23
+  ],
+  [
+   "pra",
+   23,
+   28
+  ],
+  [
+   "ter",
+   28,
+   33
+  ],
+  [
+   "um",
+   33,
+   36
+  ],
+  [
+   "abdômen",
+   36,
+   49
+  ],
+  [
+   "mais",
+   49,
+   56
+  ],
+  [
+   "forte,",
+   56,
+   73
+  ],
+  [
+   "sem",
+   73,
+   86
+  ],
+  [
+   "nenhum",
+   86,
+   98
+  ],
+  [
+   "abdominal",
+   98,
+   115
+  ],
+  [
+   "tradicional!",
+   115,
+   124
+  ],
+  [
+   "Semana",
+   148,
+   158
+  ],
+  [
+   "um:",
+   158,
+   178
+  ],
+  [
+   "inseto",
+   178,
+   188
+  ],
+  [
+   "morto.",
+   188,
+   205
+  ],
+  [
+   "Três",
+   205,
+   223
+  ],
+  [
+   "séries",
+   223,
+   235
+  ],
+  [
+   "de",
+   235,
+   240
+  ],
+  [
+   "seis",
+   240,
+   252
+  ],
+  [
+   "em",
+   252,
+   259
+  ],
+  [
+   "cada",
+   259,
+   267
+  ],
+  [
+   "lado.",
+   267,
+   281
+  ],
+  [
+   "Semana",
+   298,
+   308
+  ],
+  [
+   "dois:",
+   308,
+   322
+  ],
+  [
+   "some",
+   322,
+   336
+  ],
+  [
+   "a",
+   336,
+   339
+  ],
+  [
+   "prancha.",
+   339,
+   352
+  ],
+  [
+   "Três",
+   352,
+   371
+  ],
+  [
+   "de",
+   371,
+   376
+  ],
+  [
+   "vinte",
+   376,
+   386
+  ],
+  [
+   "segundos.",
+   386,
+   402
+  ],
+  [
+   "Semana",
+   424,
+   431
+  ],
+  [
+   "três:",
+   431,
+   454
+  ],
+  [
+   "some",
+   454,
+   470
+  ],
+  [
+   "a",
+   470,
+   477
+  ],
+  [
+   "elevação",
+   477,
+   491
+  ],
+  [
+   "de",
+   491,
+   494
+  ],
+  [
+   "pernas.",
+   494,
+   505
+  ],
+  [
+   "Três",
+   505,
+   516
+  ],
+  [
+   "de",
+   516,
+   521
+  ],
+  [
+   "oito.",
+   521,
+   535
+  ],
+  [
+   "Semana",
+   549,
+   557
+  ],
+  [
+   "quatro:",
+   557,
+   581
+  ],
+  [
+   "some",
+   581,
+   587
+  ],
+  [
+   "a",
+   587,
+   592
+  ],
+  [
+   "prancha",
+   592,
+   602
+  ],
+  [
+   "tocando",
+   602,
+   613
+  ],
+  [
+   "o",
+   613,
+   619
+  ],
+  [
+   "ombro.",
+   619,
+   626
+  ],
+  [
+   "Três",
+   626,
+   644
+  ],
+  [
+   "de",
+   644,
+   650
+  ],
+  [
+   "dez.",
+   650,
+   669
+  ],
+  [
+   "Eu",
+   683,
+   685
+  ],
+  [
+   "vou",
+   685,
+   689
+  ],
+  [
+   "ficar",
+   689,
+   695
+  ],
+  [
+   "forte!",
+   695,
+   712
+  ],
+  [
+   "Aparecer",
+   731,
+   746
+  ],
+  [
+   "já",
+   746,
+   754
+  ],
+  [
+   "é",
+   754,
+   756
+  ],
+  [
+   "outra",
+   756,
+   763
+  ],
+  [
+   "história:",
+   763,
+   781
+  ],
+  [
+   "depende",
+   789,
+   800
+  ],
+  [
+   "de",
+   800,
+   806
+  ],
+  [
+   "comida,",
+   806,
+   816
+  ],
+  [
+   "sono",
+   830,
+   839
+  ],
+  [
+   "e",
+   839,
+   850
+  ],
+  [
+   "genética.",
+   850,
+   866
+  ],
+  [
+   "Salve",
+   886,
+   896
+  ],
+  [
+   "o",
+   896,
+   899
+  ],
+  [
+   "desafio!",
+   899,
+   919
+  ],
+  [
+   "O",
+   927,
+   929
+  ],
+  [
+   "corpo",
+   929,
+   937
+  ],
+  [
+   "inteiro",
+   937,
+   952
+  ],
+  [
+   "em",
+   952,
+   956
+  ],
+  [
+   "trinta",
+   956,
+   965
+  ],
+  [
+   "dias",
+   965,
+   979
+  ],
+  [
+   "é",
+   979,
+   988
+  ],
+  [
+   "o",
+   988,
+   990
+  ],
+  [
+   "ebook",
+   990,
+   999
+  ],
+  [
+   "Trinta",
+   999,
+   1012
+  ],
+  [
+   "Dias",
+   1012,
+   1024
+  ],
+  [
+   "Contra",
+   1024,
+   1034
+  ],
+  [
+   "o",
+   1034,
+   1039
+  ],
+  [
+   "Sofá,",
+   1039,
+   1052
+  ],
+  [
+   "no",
+   1060,
+   1063
+  ],
+  [
+   "link",
+   1063,
+   1072
+  ],
+  [
+   "da",
+   1072,
+   1078
+  ],
+  [
+   "bio.",
+   1078,
+   1087
+  ]
+ ]
+}

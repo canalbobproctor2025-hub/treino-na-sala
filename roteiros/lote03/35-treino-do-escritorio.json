@@ -1,0 +1,554 @@
+{
+ "nome": "treino-do-escritorio",
+ "capa": {
+  "selo": "NO TRABALHO",
+  "l1": "TREINE SEM",
+  "l2": "NINGUÉM NOTAR",
+  "fundo": "coral",
+  "ex": "sentadaEstica"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Dá pra treinar na reunião, e ninguém vai perceber!",
+   "ex": "sentadaEstica",
+   "top": "TREINO SECRETO",
+   "balao": "Shhh!",
+   "bem": "ninguem"
+  },
+  {
+   "t": "ex",
+   "n": "Um: estique a perna embaixo da mesa e segure cinco segundos. Oito de cada lado.",
+   "ex": "sentadaEstica",
+   "top": "1. EMBAIXO DA MESA",
+   "num": "8 CADA LADO",
+   "nota": "segure 5 segundos",
+   "em": "segure"
+  },
+  {
+   "t": "parte",
+   "n": "Dois: aperte o bumbum por cinco segundos e solte. Dez vezes, com cara de quem está ouvindo!",
+   "parte": "gluteo",
+   "humor": "feliz",
+   "top": "2. APERTE E SOLTE",
+   "balao": "Cara de sério",
+   "bem": "cara"
+  },
+  {
+   "t": "ex",
+   "n": "Três: esperando o café, suba na ponta do pé. Quinze vezes.",
+   "ex": "panturrilha",
+   "top": "3. NO CAFÉ",
+   "num": "15 x"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: toda vez que levantar, sente e levante mais cinco.",
+   "ex": "sentarLevantar",
+   "top": "4. MAIS CINCO",
+   "num": "5 x",
+   "nota": "toda vez",
+   "em": "toda"
+  },
+  {
+   "t": "nina",
+   "n": "Isso não substitui o treino, mas quebra o dia inteiro parado.",
+   "top": "QUEBRE O DIA PARADO",
+   "gesto": "cintura",
+   "sofa": "derrotado",
+   "balao": "Até no trabalho?",
+   "bem": "parado"
+  },
+  {
+   "t": "fim",
+   "n": "Marque o colega de reunião! E em casa, use o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MARQUE O COLEGA"
+  }
+ ],
+ "legenda": "Você sabia que dá pra se mexer até na reunião? 🤫\n\n1. Esticar a perna embaixo da mesa: 8 de cada lado\n2. Apertar o glúteo por 5 segundos: 10\n3. Ponta do pé no café: 15\n4. Levantou? Sente e levante mais 5\n\nNão substitui o treino, mas quebra o dia parado.\n\nMarca o colega 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#homeoffice #trabalho #treinoemcasa #sedentarismo #escritorio",
+ "tags": "#homeoffice #trabalho #treinoemcasa #sedentarismo #escritorio",
+ "tema": 4,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/35-treino-do-escritorio.mp3",
+ "inicios": [
+  0,
+  85,
+  244,
+  464,
+  613,
+  753,
+  859
+ ],
+ "total": 1094,
+ "palavras": [
+  [
+   "Dá",
+   2,
+   5
+  ],
+  [
+   "pra",
+   5,
+   9
+  ],
+  [
+   "treinar",
+   9,
+   17
+  ],
+  [
+   "na",
+   17,
+   20
+  ],
+  [
+   "reunião,",
+   20,
+   32
+  ],
+  [
+   "e",
+   39,
+   44
+  ],
+  [
+   "ninguém",
+   44,
+   52
+  ],
+  [
+   "vai",
+   52,
+   60
+  ],
+  [
+   "perceber!",
+   60,
+   71
+  ],
+  [
+   "Um:",
+   90,
+   115
+  ],
+  [
+   "estique",
+   115,
+   120
+  ],
+  [
+   "a",
+   120,
+   125
+  ],
+  [
+   "perna",
+   125,
+   133
+  ],
+  [
+   "embaixo",
+   133,
+   144
+  ],
+  [
+   "da",
+   144,
+   149
+  ],
+  [
+   "mesa",
+   149,
+   160
+  ],
+  [
+   "e",
+   160,
+   168
+  ],
+  [
+   "segure",
+   168,
+   176
+  ],
+  [
+   "cinco",
+   176,
+   186
+  ],
+  [
+   "segundos.",
+   186,
+   200
+  ],
+  [
+   "Oito",
+   200,
+   211
+  ],
+  [
+   "de",
+   211,
+   215
+  ],
+  [
+   "cada",
+   215,
+   220
+  ],
+  [
+   "lado.",
+   220,
+   232
+  ],
+  [
+   "Dois:",
+   249,
+   277
+  ],
+  [
+   "aperte",
+   277,
+   288
+  ],
+  [
+   "o",
+   288,
+   292
+  ],
+  [
+   "bumbum",
+   292,
+   299
+  ],
+  [
+   "por",
+   299,
+   306
+  ],
+  [
+   "cinco",
+   306,
+   317
+  ],
+  [
+   "segundos",
+   317,
+   334
+  ],
+  [
+   "e",
+   334,
+   341
+  ],
+  [
+   "solte.",
+   341,
+   359
+  ],
+  [
+   "Dez",
+   359,
+   376
+  ],
+  [
+   "vezes,",
+   376,
+   388
+  ],
+  [
+   "com",
+   403,
+   407
+  ],
+  [
+   "cara",
+   407,
+   417
+  ],
+  [
+   "de",
+   417,
+   421
+  ],
+  [
+   "quem",
+   421,
+   425
+  ],
+  [
+   "está",
+   425,
+   432
+  ],
+  [
+   "ouvindo!",
+   432,
+   451
+  ],
+  [
+   "Três:",
+   468,
+   497
+  ],
+  [
+   "esperando",
+   497,
+   510
+  ],
+  [
+   "o",
+   510,
+   515
+  ],
+  [
+   "café,",
+   515,
+   524
+  ],
+  [
+   "suba",
+   524,
+   538
+  ],
+  [
+   "na",
+   538,
+   541
+  ],
+  [
+   "ponta",
+   541,
+   551
+  ],
+  [
+   "do",
+   551,
+   555
+  ],
+  [
+   "pé.",
+   555,
+   562
+  ],
+  [
+   "Quinze",
+   562,
+   580
+  ],
+  [
+   "vezes.",
+   580,
+   595
+  ],
+  [
+   "Quatro:",
+   617,
+   646
+  ],
+  [
+   "toda",
+   646,
+   654
+  ],
+  [
+   "vez",
+   654,
+   662
+  ],
+  [
+   "que",
+   662,
+   667
+  ],
+  [
+   "levantar,",
+   667,
+   685
+  ],
+  [
+   "sente",
+   696,
+   702
+  ],
+  [
+   "e",
+   702,
+   708
+  ],
+  [
+   "levante",
+   708,
+   718
+  ],
+  [
+   "mais",
+   718,
+   725
+  ],
+  [
+   "cinco.",
+   725,
+   744
+  ],
+  [
+   "Isso",
+   757,
+   761
+  ],
+  [
+   "não",
+   761,
+   765
+  ],
+  [
+   "substitui",
+   765,
+   780
+  ],
+  [
+   "o",
+   780,
+   782
+  ],
+  [
+   "treino,",
+   782,
+   793
+  ],
+  [
+   "mas",
+   794,
+   798
+  ],
+  [
+   "quebra",
+   798,
+   814
+  ],
+  [
+   "o",
+   814,
+   817
+  ],
+  [
+   "dia",
+   817,
+   821
+  ],
+  [
+   "inteiro",
+   821,
+   832
+  ],
+  [
+   "parado.",
+   832,
+   848
+  ],
+  [
+   "Marque",
+   863,
+   872
+  ],
+  [
+   "o",
+   872,
+   874
+  ],
+  [
+   "colega",
+   874,
+   884
+  ],
+  [
+   "de",
+   884,
+   887
+  ],
+  [
+   "reunião!",
+   887,
+   901
+  ],
+  [
+   "E",
+   914,
+   916
+  ],
+  [
+   "em",
+   916,
+   920
+  ],
+  [
+   "casa,",
+   920,
+   932
+  ],
+  [
+   "use",
+   932,
+   945
+  ],
+  [
+   "o",
+   945,
+   950
+  ],
+  [
+   "ebook",
+   950,
+   961
+  ],
+  [
+   "Trinta",
+   961,
+   975
+  ],
+  [
+   "Dias",
+   975,
+   989
+  ],
+  [
+   "Contra",
+   989,
+   998
+  ],
+  [
+   "o",
+   998,
+   1002
+  ],
+  [
+   "Sofá,",
+   1002,
+   1015
+  ],
+  [
+   "no",
+   1021,
+   1024
+  ],
+  [
+   "link",
+   1024,
+   1033
+  ],
+  [
+   "da",
+   1033,
+   1037
+  ],
+  [
+   "bio.",
+   1037,
+   1045
+  ]
+ ]
+}

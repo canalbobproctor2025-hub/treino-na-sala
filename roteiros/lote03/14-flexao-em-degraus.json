@@ -1,0 +1,553 @@
+{
+ "nome": "flexao-em-degraus",
+ "capa": {
+  "selo": "NÃO SAI NENHUMA?",
+  "l1": "FLEXÃO EM",
+  "l2": "4 DEGRAUS",
+  "fundo": "coral",
+  "ex": "flexaoJoelho"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Não sai nenhuma flexão? É que você começou pelo último degrau!",
+   "ex": "flexaoCabeca",
+   "top": "NÃO SAI NENHUMA?",
+   "marca": "erro",
+   "nota": "é o último degrau",
+   "em": "ultimo"
+  },
+  {
+   "t": "ex",
+   "n": "Degrau um: na parede. Chegou a três séries de doze? Suba!",
+   "ex": "flexaoParede",
+   "top": "DEGRAU 1: PAREDE",
+   "num": "3 x 12"
+  },
+  {
+   "t": "ex",
+   "n": "Degrau dois: mãos no sofá. Quanto mais baixo o apoio, mais pesado fica.",
+   "ex": "flexaoSofa",
+   "top": "DEGRAU 2: SOFÁ",
+   "num": "3 x 10",
+   "balao": "Sou um degrau?",
+   "bem": "apoio"
+  },
+  {
+   "t": "ex",
+   "n": "Degrau três: joelhos no chão, com o corpo reto do joelho até a cabeça.",
+   "ex": "flexaoJoelho",
+   "top": "DEGRAU 3: JOELHOS",
+   "num": "3 x 8",
+   "nota": "corpo reto",
+   "em": "reto"
+  },
+  {
+   "t": "ex",
+   "n": "Degrau quatro: a flexão completa. Uma já é vitória!",
+   "ex": "flexao",
+   "top": "DEGRAU 4: COMPLETA",
+   "num": "1 JÁ VALE"
+  },
+  {
+   "t": "nina",
+   "n": "Treine três vezes por semana e só suba quando ficar fácil. Sem pular degrau!",
+   "top": "SEM PULAR DEGRAU",
+   "gesto": "forte",
+   "sofa": "susto",
+   "balao": "Ela vai longe",
+   "bem": "pular"
+  },
+  {
+   "t": "fim",
+   "n": "Em qual degrau você está? Comente! E suba todos com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL É O SEU DEGRAU?"
+  }
+ ],
+ "legenda": "Você sabia que quanto mais alto o apoio das mãos, mais leve fica a flexão? 🪜\n\nDegrau 1: parede, 3 x 12\nDegrau 2: sofá, 3 x 10\nDegrau 3: joelhos no chão, 3 x 8\nDegrau 4: completa\n\nSó suba quando ficar fácil. 3 vezes por semana.\n\nEm qual degrau você está? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#flexao #iniciante #treinoemcasa #peito #progressao",
+ "tags": "#flexao #iniciante #treinoemcasa #peito #progressao",
+ "tema": 3,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/14-flexao-em-degraus.mp3",
+ "inicios": [
+  0,
+  118,
+  257,
+  472,
+  640,
+  765,
+  925
+ ],
+ "total": 1187,
+ "palavras": [
+  [
+   "Não",
+   2,
+   5
+  ],
+  [
+   "sai",
+   5,
+   12
+  ],
+  [
+   "nenhuma",
+   12,
+   25
+  ],
+  [
+   "flexão?",
+   25,
+   44
+  ],
+  [
+   "É",
+   54,
+   58
+  ],
+  [
+   "que",
+   58,
+   61
+  ],
+  [
+   "você",
+   61,
+   68
+  ],
+  [
+   "começou",
+   68,
+   77
+  ],
+  [
+   "pelo",
+   77,
+   85
+  ],
+  [
+   "último",
+   85,
+   94
+  ],
+  [
+   "degrau!",
+   94,
+   104
+  ],
+  [
+   "Degrau",
+   122,
+   130
+  ],
+  [
+   "um:",
+   130,
+   139
+  ],
+  [
+   "na",
+   139,
+   143
+  ],
+  [
+   "parede.",
+   143,
+   158
+  ],
+  [
+   "Chegou",
+   167,
+   177
+  ],
+  [
+   "a",
+   177,
+   181
+  ],
+  [
+   "três",
+   181,
+   189
+  ],
+  [
+   "séries",
+   189,
+   198
+  ],
+  [
+   "de",
+   198,
+   202
+  ],
+  [
+   "doze?",
+   202,
+   226
+  ],
+  [
+   "Suba!",
+   226,
+   247
+  ],
+  [
+   "Degrau",
+   263,
+   269
+  ],
+  [
+   "dois:",
+   269,
+   298
+  ],
+  [
+   "mãos",
+   298,
+   310
+  ],
+  [
+   "no",
+   310,
+   316
+  ],
+  [
+   "sofá.",
+   316,
+   334
+  ],
+  [
+   "Quanto",
+   353,
+   358
+  ],
+  [
+   "mais",
+   358,
+   370
+  ],
+  [
+   "baixo",
+   370,
+   386
+  ],
+  [
+   "o",
+   386,
+   392
+  ],
+  [
+   "apoio,",
+   392,
+   407
+  ],
+  [
+   "mais",
+   416,
+   427
+  ],
+  [
+   "pesado",
+   427,
+   445
+  ],
+  [
+   "fica.",
+   445,
+   455
+  ],
+  [
+   "Degrau",
+   476,
+   484
+  ],
+  [
+   "três:",
+   484,
+   514
+  ],
+  [
+   "joelhos",
+   514,
+   524
+  ],
+  [
+   "no",
+   524,
+   529
+  ],
+  [
+   "chão,",
+   529,
+   542
+  ],
+  [
+   "com",
+   542,
+   554
+  ],
+  [
+   "o",
+   554,
+   560
+  ],
+  [
+   "corpo",
+   560,
+   569
+  ],
+  [
+   "reto",
+   569,
+   585
+  ],
+  [
+   "do",
+   585,
+   589
+  ],
+  [
+   "joelho",
+   589,
+   599
+  ],
+  [
+   "até",
+   599,
+   607
+  ],
+  [
+   "a",
+   607,
+   613
+  ],
+  [
+   "cabeça.",
+   613,
+   625
+  ],
+  [
+   "Degrau",
+   645,
+   652
+  ],
+  [
+   "quatro:",
+   652,
+   676
+  ],
+  [
+   "a",
+   676,
+   677
+  ],
+  [
+   "flexão",
+   677,
+   691
+  ],
+  [
+   "completa.",
+   691,
+   704
+  ],
+  [
+   "Uma",
+   718,
+   725
+  ],
+  [
+   "já",
+   725,
+   731
+  ],
+  [
+   "é",
+   731,
+   735
+  ],
+  [
+   "vitória!",
+   735,
+   752
+  ],
+  [
+   "Treine",
+   769,
+   777
+  ],
+  [
+   "três",
+   777,
+   791
+  ],
+  [
+   "vezes",
+   791,
+   804
+  ],
+  [
+   "por",
+   804,
+   811
+  ],
+  [
+   "semana",
+   811,
+   824
+  ],
+  [
+   "e",
+   824,
+   837
+  ],
+  [
+   "só",
+   837,
+   841
+  ],
+  [
+   "suba",
+   841,
+   852
+  ],
+  [
+   "quando",
+   852,
+   856
+  ],
+  [
+   "ficar",
+   856,
+   864
+  ],
+  [
+   "fácil.",
+   864,
+   879
+  ],
+  [
+   "Sem",
+   879,
+   892
+  ],
+  [
+   "pular",
+   892,
+   902
+  ],
+  [
+   "degrau!",
+   902,
+   914
+  ],
+  [
+   "Em",
+   929,
+   932
+  ],
+  [
+   "qual",
+   932,
+   936
+  ],
+  [
+   "degrau",
+   936,
+   946
+  ],
+  [
+   "você",
+   946,
+   952
+  ],
+  [
+   "está?",
+   952,
+   962
+  ],
+  [
+   "Comente!",
+   976,
+   994
+  ],
+  [
+   "E",
+   1006,
+   1012
+  ],
+  [
+   "suba",
+   1012,
+   1018
+  ],
+  [
+   "todos",
+   1018,
+   1031
+  ],
+  [
+   "com",
+   1031,
+   1042
+  ],
+  [
+   "o",
+   1042,
+   1045
+  ],
+  [
+   "ebook",
+   1045,
+   1055
+  ],
+  [
+   "Trinta",
+   1055,
+   1069
+  ],
+  [
+   "Dias",
+   1069,
+   1082
+  ],
+  [
+   "Contra",
+   1082,
+   1091
+  ],
+  [
+   "o",
+   1091,
+   1095
+  ],
+  [
+   "Sofá,",
+   1095,
+   1107
+  ],
+  [
+   "no",
+   1112,
+   1115
+  ],
+  [
+   "link",
+   1115,
+   1124
+  ],
+  [
+   "da",
+   1124,
+   1130
+  ],
+  [
+   "bio.",
+   1130,
+   1138
+  ]
+ ]
+}

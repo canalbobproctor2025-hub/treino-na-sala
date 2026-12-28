@@ -1,0 +1,517 @@
+{
+ "nome": "abdomen-quatro",
+ "capa": {
+  "selo": "SEM APARELHO",
+  "l1": "ABDÔMEN",
+  "l2": "EM 4 PASSOS",
+  "fundo": "azul",
+  "ex": "tesoura"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Quatro exercícios de abdômen, no tapete da sala. Bora queimar?",
+   "ex": "tesoura",
+   "top": "ABDÔMEN EM CASA",
+   "nota": "4 exercícios",
+   "em": "quatro"
+  },
+  {
+   "t": "ex",
+   "n": "Um: inseto morto. Desça o braço e a perna contrária, com a lombar no chão.",
+   "ex": "inseto",
+   "top": "1. INSETO MORTO",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: bicicleta, sem pressa e sem puxar o pescoço.",
+   "ex": "bicicleta",
+   "top": "2. BICICLETA",
+   "num": "10 CADA LADO",
+   "nota": "não puxe o pescoço",
+   "em": "puxar"
+  },
+  {
+   "t": "ex",
+   "n": "Três: tesoura. Pernas esticadas, trocando no ar por vinte segundos.",
+   "ex": "tesoura",
+   "top": "3. TESOURA",
+   "num": "20 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: prancha. Vinte segundos, respirando.",
+   "ex": "prancha",
+   "top": "4. PRANCHA",
+   "crono": true
+  },
+  {
+   "t": "parte",
+   "n": "A lombar saiu do chão? Suba mais as pernas. Quem tem que trabalhar sou eu!",
+   "parte": "barriga",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "quem",
+   "top": "LOMBAR SUBIU?",
+   "balao": "Sou eu!",
+   "bem": "eu"
+  },
+  {
+   "t": "fim",
+   "n": "Repita três vezes e salve! O plano do corpo todo é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "REPITA 3 VEZES"
+  }
+ ],
+ "legenda": "Você sabia que a lombar descolando do chão é sinal de que o abdômen cansou? 🔥\n\n1. Inseto morto: 8 de cada lado\n2. Bicicleta: 10 de cada lado\n3. Tesoura: 20 segundos\n4. Prancha: 20 segundos\n\n3 voltas, 3 vezes por semana. Descolou a lombar? Suba mais as pernas.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#abdomen #core #treinoemcasa #abdominal #semaparelho",
+ "tags": "#abdomen #core #treinoemcasa #abdominal #semaparelho",
+ "tema": 2,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/13-abdomen-quatro.mp3",
+ "inicios": [
+  0,
+  131,
+  298,
+  431,
+  619,
+  728,
+  882
+ ],
+ "total": 1144,
+ "palavras": [
+  [
+   "Quatro",
+   2,
+   10
+  ],
+  [
+   "exercícios",
+   10,
+   25
+  ],
+  [
+   "de",
+   25,
+   31
+  ],
+  [
+   "abdômen,",
+   31,
+   48
+  ],
+  [
+   "no",
+   48,
+   61
+  ],
+  [
+   "tapete",
+   61,
+   73
+  ],
+  [
+   "da",
+   73,
+   77
+  ],
+  [
+   "sala.",
+   77,
+   90
+  ],
+  [
+   "Bora",
+   99,
+   107
+  ],
+  [
+   "queimar?",
+   107,
+   118
+  ],
+  [
+   "Um:",
+   135,
+   141
+  ],
+  [
+   "inseto",
+   159,
+   165
+  ],
+  [
+   "morto.",
+   165,
+   187
+  ],
+  [
+   "Desça",
+   194,
+   205
+  ],
+  [
+   "o",
+   205,
+   207
+  ],
+  [
+   "braço",
+   207,
+   219
+  ],
+  [
+   "e",
+   219,
+   222
+  ],
+  [
+   "a",
+   222,
+   225
+  ],
+  [
+   "perna",
+   225,
+   233
+  ],
+  [
+   "contrária,",
+   233,
+   251
+  ],
+  [
+   "com",
+   251,
+   259
+  ],
+  [
+   "a",
+   259,
+   266
+  ],
+  [
+   "lombar",
+   266,
+   274
+  ],
+  [
+   "no",
+   274,
+   279
+  ],
+  [
+   "chão.",
+   279,
+   288
+  ],
+  [
+   "Dois:",
+   302,
+   318
+  ],
+  [
+   "bicicleta,",
+   329,
+   350
+  ],
+  [
+   "sem",
+   350,
+   357
+  ],
+  [
+   "pressa",
+   357,
+   375
+  ],
+  [
+   "e",
+   375,
+   382
+  ],
+  [
+   "sem",
+   382,
+   389
+  ],
+  [
+   "puxar",
+   389,
+   400
+  ],
+  [
+   "o",
+   400,
+   403
+  ],
+  [
+   "pescoço.",
+   403,
+   420
+  ],
+  [
+   "Três:",
+   436,
+   449
+  ],
+  [
+   "tesoura.",
+   460,
+   480
+  ],
+  [
+   "Pernas",
+   496,
+   503
+  ],
+  [
+   "esticadas,",
+   503,
+   523
+  ],
+  [
+   "trocando",
+   541,
+   551
+  ],
+  [
+   "no",
+   551,
+   560
+  ],
+  [
+   "ar",
+   560,
+   566
+  ],
+  [
+   "por",
+   566,
+   573
+  ],
+  [
+   "vinte",
+   573,
+   584
+  ],
+  [
+   "segundos.",
+   584,
+   601
+  ],
+  [
+   "Quatro:",
+   624,
+   637
+  ],
+  [
+   "prancha.",
+   649,
+   661
+  ],
+  [
+   "Vinte",
+   661,
+   677
+  ],
+  [
+   "segundos,",
+   677,
+   691
+  ],
+  [
+   "respirando.",
+   691,
+   716
+  ],
+  [
+   "A",
+   732,
+   738
+  ],
+  [
+   "lombar",
+   738,
+   743
+  ],
+  [
+   "saiu",
+   743,
+   750
+  ],
+  [
+   "do",
+   750,
+   753
+  ],
+  [
+   "chão?",
+   753,
+   763
+  ],
+  [
+   "Suba",
+   776,
+   786
+  ],
+  [
+   "mais",
+   786,
+   792
+  ],
+  [
+   "as",
+   792,
+   796
+  ],
+  [
+   "pernas.",
+   796,
+   811
+  ],
+  [
+   "Quem",
+   823,
+   829
+  ],
+  [
+   "tem",
+   829,
+   835
+  ],
+  [
+   "que",
+   835,
+   838
+  ],
+  [
+   "trabalhar",
+   838,
+   848
+  ],
+  [
+   "sou",
+   848,
+   859
+  ],
+  [
+   "eu!",
+   859,
+   869
+  ],
+  [
+   "Repita",
+   887,
+   896
+  ],
+  [
+   "três",
+   896,
+   905
+  ],
+  [
+   "vezes",
+   905,
+   919
+  ],
+  [
+   "e",
+   919,
+   925
+  ],
+  [
+   "salve!",
+   925,
+   944
+  ],
+  [
+   "O",
+   957,
+   963
+  ],
+  [
+   "plano",
+   963,
+   970
+  ],
+  [
+   "do",
+   970,
+   974
+  ],
+  [
+   "corpo",
+   974,
+   985
+  ],
+  [
+   "todo",
+   985,
+   998
+  ],
+  [
+   "é",
+   998,
+   1004
+  ],
+  [
+   "o",
+   1004,
+   1007
+  ],
+  [
+   "ebook",
+   1007,
+   1017
+  ],
+  [
+   "Trinta",
+   1017,
+   1027
+  ],
+  [
+   "Dias",
+   1027,
+   1039
+  ],
+  [
+   "Contra",
+   1039,
+   1048
+  ],
+  [
+   "o",
+   1048,
+   1051
+  ],
+  [
+   "Sofá,",
+   1051,
+   1064
+  ],
+  [
+   "no",
+   1070,
+   1073
+  ],
+  [
+   "link",
+   1073,
+   1082
+  ],
+  [
+   "da",
+   1082,
+   1088
+  ],
+  [
+   "bio.",
+   1088,
+   1096
+  ]
+ ]
+}

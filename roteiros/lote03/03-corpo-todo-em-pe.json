@@ -1,0 +1,517 @@
+{
+ "nome": "corpo-todo-em-pe",
+ "capa": {
+  "selo": "TREINE JUNTO",
+  "l1": "CORPO TODO",
+  "l2": "SEM DEITAR",
+  "fundo": "azul",
+  "ex": "joelhoAlto"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Levante agora e treine comigo! Corpo todo, em pé, sem tapete e sem aparelho.",
+   "top": "TREINE COMIGO",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Agora, agora?",
+   "bem": "agora"
+  },
+  {
+   "t": "ex",
+   "n": "Comece marchando. Suba o joelho e solte os braços.",
+   "ex": "marcha",
+   "top": "1. MARCHA",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Agora, agache. Pé inteiro no chão, peito aberto.",
+   "ex": "agachamento",
+   "top": "2. AGACHAMENTO",
+   "num": "12 x",
+   "nota": "pé inteiro no chão",
+   "em": "pe"
+  },
+  {
+   "t": "ex",
+   "n": "Passo pra trás e desce. Troque a perna a cada vez.",
+   "ex": "afundoTras",
+   "top": "3. AFUNDO",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Abra os braços com as garrafas, até a altura do ombro.",
+   "ex": "lateral",
+   "top": "4. BRAÇOS",
+   "num": "12 x"
+  },
+  {
+   "t": "ex",
+   "n": "E termine com joelho alto. Só mais um pouquinho, não para!",
+   "ex": "joelhoAlto",
+   "top": "5. JOELHO ALTO",
+   "num": "30 SEGUNDOS",
+   "sofa": "bravo",
+   "balao": "Para sim!",
+   "bem": "nao"
+  },
+  {
+   "t": "fim",
+   "n": "Repita três vezes! E pra ter um treino por dia, pegue o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "REPITA 3 VEZES"
+  }
+ ],
+ "legenda": "Você sabia que dá pra treinar o corpo todo sem deitar no chão? 🏠🔥\n\n1. Marcha: 30 segundos\n2. Agachamento: 12\n3. Afundo pra trás: 8 de cada lado\n4. Elevação lateral com garrafas: 12\n5. Joelho alto: 30 segundos\n\nDescanse 1 minuto e repita 3 vezes.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#treinoemcasa #corpotodo #semaparelho #treinorapido #exercicioemcasa",
+ "tags": "#treinoemcasa #corpotodo #semaparelho #treinorapido #exercicioemcasa",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/03-corpo-todo-em-pe.mp3",
+ "inicios": [
+  0,
+  171,
+  283,
+  397,
+  518,
+  636,
+  754
+ ],
+ "total": 1041,
+ "palavras": [
+  [
+   "Levante",
+   2,
+   10
+  ],
+  [
+   "agora",
+   10,
+   16
+  ],
+  [
+   "e",
+   16,
+   22
+  ],
+  [
+   "treine",
+   22,
+   31
+  ],
+  [
+   "comigo!",
+   31,
+   38
+  ],
+  [
+   "Corpo",
+   58,
+   73
+  ],
+  [
+   "todo,",
+   73,
+   86
+  ],
+  [
+   "em",
+   86,
+   101
+  ],
+  [
+   "pé,",
+   101,
+   110
+  ],
+  [
+   "sem",
+   118,
+   125
+  ],
+  [
+   "tapete",
+   125,
+   140
+  ],
+  [
+   "e",
+   140,
+   145
+  ],
+  [
+   "sem",
+   145,
+   148
+  ],
+  [
+   "aparelho.",
+   148,
+   161
+  ],
+  [
+   "Comece",
+   175,
+   184
+  ],
+  [
+   "marchando.",
+   184,
+   201
+  ],
+  [
+   "Suba",
+   212,
+   223
+  ],
+  [
+   "o",
+   223,
+   226
+  ],
+  [
+   "joelho",
+   226,
+   241
+  ],
+  [
+   "e",
+   241,
+   245
+  ],
+  [
+   "solte",
+   245,
+   253
+  ],
+  [
+   "os",
+   253,
+   256
+  ],
+  [
+   "braços.",
+   256,
+   269
+  ],
+  [
+   "Agora,",
+   288,
+   298
+  ],
+  [
+   "agache.",
+   298,
+   317
+  ],
+  [
+   "Pé",
+   325,
+   331
+  ],
+  [
+   "inteiro",
+   331,
+   343
+  ],
+  [
+   "no",
+   343,
+   348
+  ],
+  [
+   "chão,",
+   348,
+   357
+  ],
+  [
+   "peito",
+   365,
+   371
+  ],
+  [
+   "aberto.",
+   371,
+   385
+  ],
+  [
+   "Passo",
+   401,
+   407
+  ],
+  [
+   "pra",
+   407,
+   413
+  ],
+  [
+   "trás",
+   413,
+   425
+  ],
+  [
+   "e",
+   425,
+   436
+  ],
+  [
+   "desce.",
+   436,
+   450
+  ],
+  [
+   "Troque",
+   460,
+   467
+  ],
+  [
+   "a",
+   467,
+   472
+  ],
+  [
+   "perna",
+   472,
+   481
+  ],
+  [
+   "a",
+   481,
+   484
+  ],
+  [
+   "cada",
+   484,
+   491
+  ],
+  [
+   "vez.",
+   491,
+   503
+  ],
+  [
+   "Abra",
+   523,
+   529
+  ],
+  [
+   "os",
+   529,
+   533
+  ],
+  [
+   "braços",
+   533,
+   545
+  ],
+  [
+   "com",
+   545,
+   551
+  ],
+  [
+   "as",
+   551,
+   556
+  ],
+  [
+   "garrafas,",
+   556,
+   575
+  ],
+  [
+   "até",
+   575,
+   590
+  ],
+  [
+   "a",
+   590,
+   596
+  ],
+  [
+   "altura",
+   596,
+   605
+  ],
+  [
+   "do",
+   605,
+   613
+  ],
+  [
+   "ombro.",
+   613,
+   626
+  ],
+  [
+   "E",
+   641,
+   643
+  ],
+  [
+   "termine",
+   643,
+   655
+  ],
+  [
+   "com",
+   655,
+   661
+  ],
+  [
+   "joelho",
+   665,
+   674
+  ],
+  [
+   "alto.",
+   674,
+   686
+  ],
+  [
+   "Só",
+   698,
+   706
+  ],
+  [
+   "mais",
+   706,
+   710
+  ],
+  [
+   "um",
+   710,
+   715
+  ],
+  [
+   "pouquinho,",
+   715,
+   723
+  ],
+  [
+   "não",
+   728,
+   730
+  ],
+  [
+   "para!",
+   730,
+   740
+  ],
+  [
+   "Repita",
+   759,
+   773
+  ],
+  [
+   "três",
+   773,
+   785
+  ],
+  [
+   "vezes!",
+   785,
+   803
+  ],
+  [
+   "E",
+   803,
+   826
+  ],
+  [
+   "pra",
+   826,
+   830
+  ],
+  [
+   "ter",
+   830,
+   836
+  ],
+  [
+   "um",
+   836,
+   839
+  ],
+  [
+   "treino",
+   839,
+   848
+  ],
+  [
+   "por",
+   848,
+   854
+  ],
+  [
+   "dia,",
+   854,
+   868
+  ],
+  [
+   "pegue",
+   878,
+   890
+  ],
+  [
+   "o",
+   890,
+   895
+  ],
+  [
+   "ebook",
+   895,
+   907
+  ],
+  [
+   "Trinta",
+   907,
+   920
+  ],
+  [
+   "Dias",
+   920,
+   931
+  ],
+  [
+   "Contra",
+   931,
+   940
+  ],
+  [
+   "o",
+   940,
+   944
+  ],
+  [
+   "Sofá,",
+   944,
+   958
+  ],
+  [
+   "no",
+   958,
+   967
+  ],
+  [
+   "link",
+   967,
+   976
+  ],
+  [
+   "da",
+   976,
+   982
+  ],
+  [
+   "bio.",
+   982,
+   991
+  ]
+ ]
+}

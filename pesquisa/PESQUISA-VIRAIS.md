@@ -86,3 +86,17 @@ Regras: conferir todo estudo antes de citar; não prometer emagrecimento; não d
 
 Ganchos que se repetem: "PARE de...", "Você passa neste teste?", corpo todo em casa, depois dos 40, joelho e costas, 30 dias de um exercício,
 curiosidade com estudo, parte do corpo que fala. O lote 02 usa só a estrutura; textos, personagens e visual são próprios.
+
+## Terceira busca no Instagram (28/12/2026), base do lote 03
+Só leitura, visualizações do dia. Vi quadros de 2 reels da @alloyworkout (68 s e 54 s); dos demais, só números e legendas.
+| Perfil | Reel (tema) | Views |
+|---|---|---|
+| @ella_treinos (1,3 mi seg.) | corpo todo em casa / exercícios em casa / abdômen / braço com toalha | 5 mi / 4,2 mi / 1,9 mi / 627 mil |
+| @alloyworkout (26,7 mil seg., eram 12,7 mil em 17/12) | "PARE de fazer barra assim" / "Sua barriga não é gordura" / "Nunca faça só agachamento" / elefante destrava a lombar / "Sobe escada e já cansa?" | 2 mi / 1,1 mi / 447 / 417 / 257 mil |
+| @italosilvestretreinador (698 mil seg.) | braço mole, faça em casa / em vez de caminhar 1 hora | 631 mil / 585 mil |
+| @prof.amarelo (380 mil seg.) | panturrilha quicando / dormir em 2 min / força e insulina | 196 / 177 / 104 mil |
+
+### Nossos números (@treinonasala_, 33 reels visíveis do lote 02)
+- Melhores: aquecimento (2.251), agachamento 30 dias (1.832), depois dos 40 (1.495), três pro bumbum (1.417), plano da semana (1.329), erros da flexão (1.326), teste da cadeira (1.323).
+- Piores: caminhada depois da ceia (5), músculo dorme (16), dor no dia seguinte (25), relaxar antes de dormir (116).
+- Leitura: treino prático, erro x certo, desafio e teste vão melhor do que sono e curiosidade. O lote 03 seguiu isso.

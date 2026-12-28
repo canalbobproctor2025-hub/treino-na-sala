@@ -1,0 +1,593 @@
+{
+ "nome": "promessa-que-dura",
+ "capa": {
+  "selo": "PROMESSA DE 2027",
+  "l1": "ESTA NÃO",
+  "l2": "DURA NADA",
+  "fundo": "petroleo",
+  "parte": "cerebro",
+  "humor": "bravo"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Sua promessa de Ano-Novo já nasceu errada. Quem avisa é o seu cérebro!",
+   "parte": "cerebro",
+   "humor": "bravo",
+   "top": "PROMESSA ERRADA",
+   "balao": "Eu avisei!",
+   "bem": "avisa"
+  },
+  {
+   "t": "parte",
+   "n": "Vou treinar todo dia, uma hora! Eu escuto isso e já procuro uma desculpa.",
+   "parte": "cerebro",
+   "humor": "sono",
+   "top": "1 HORA TODO DIA?",
+   "sofa": "folgado",
+   "balao": "Tenho várias!",
+   "bem": "desculpa"
+  },
+  {
+   "t": "duo",
+   "n": "Troque a promessa grande por uma ação pequena, com hora e lugar marcados.",
+   "a": [
+    "sentada",
+    "ENTRAR EM FORMA"
+   ],
+   "b": [
+    "sentarLevantar",
+    "10 DEPOIS DO CAFÉ"
+   ],
+   "top": "TROQUE A PROMESSA",
+   "em2": "acao"
+  },
+  {
+   "t": "ex",
+   "n": "Depois do café, vou levantar do sofá dez vezes. Pronto, isso eu aceito!",
+   "ex": "sentarLevantar",
+   "top": "DEPOIS DO CAFÉ",
+   "num": "10 x"
+  },
+  {
+   "t": "lista",
+   "n": "Escreva agora: o que vou fazer, a que horas e em que lugar da casa.",
+   "top": "ESCREVA AGORA",
+   "itens": [
+    "O que vou fazer",
+    "A que horas",
+    "Em que lugar"
+   ],
+   "ems": [
+    "fazer",
+    "horas",
+    "lugar"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "Falhou um dia? Não recomece na segunda. Continue amanhã!",
+   "top": "FALHOU? CONTINUE",
+   "gesto": "forte",
+   "sofa": "derrotado",
+   "balao": "Lá se vai...",
+   "bem": "continue"
+  },
+  {
+   "t": "fim",
+   "n": "Comente a sua promessa pequena! O passo a passo está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL É A SUA?"
+  }
+ ],
+ "legenda": "Você sabia que promessa com hora e lugar é mais fácil de cumprir? 📝\n\nEm vez de \"vou entrar em forma\", escreva:\nO quê: 10 vezes sentar e levantar\nQuando: depois do café\nOnde: na sala\n\nFalhou um dia? Continue no outro.\n\nEscreve a sua promessa pequena aqui 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#anonovo #habito #treinoemcasa #motivacao #metas",
+ "tags": "#anonovo #habito #treinoemcasa #motivacao #metas",
+ "tema": 1,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/12-promessa-que-dura.mp3",
+ "inicios": [
+  0,
+  158,
+  333,
+  494,
+  652,
+  805,
+  916
+ ],
+ "total": 1164,
+ "palavras": [
+  [
+   "Sua",
+   2,
+   7
+  ],
+  [
+   "promessa",
+   7,
+   22
+  ],
+  [
+   "de",
+   22,
+   29
+  ],
+  [
+   "Ano-Novo",
+   29,
+   46
+  ],
+  [
+   "já",
+   46,
+   53
+  ],
+  [
+   "nasceu",
+   53,
+   64
+  ],
+  [
+   "errada.",
+   64,
+   82
+  ],
+  [
+   "Quem",
+   96,
+   101
+  ],
+  [
+   "avisa",
+   101,
+   112
+  ],
+  [
+   "é",
+   112,
+   117
+  ],
+  [
+   "o",
+   117,
+   120
+  ],
+  [
+   "seu",
+   120,
+   129
+  ],
+  [
+   "cérebro!",
+   129,
+   148
+  ],
+  [
+   "Vou",
+   163,
+   165
+  ],
+  [
+   "treinar",
+   165,
+   173
+  ],
+  [
+   "todo",
+   173,
+   179
+  ],
+  [
+   "dia,",
+   179,
+   194
+  ],
+  [
+   "uma",
+   212,
+   218
+  ],
+  [
+   "hora!",
+   218,
+   232
+  ],
+  [
+   "Eu",
+   249,
+   253
+  ],
+  [
+   "escuto",
+   253,
+   264
+  ],
+  [
+   "isso",
+   264,
+   278
+  ],
+  [
+   "e",
+   278,
+   286
+  ],
+  [
+   "já",
+   286,
+   290
+  ],
+  [
+   "procuro",
+   290,
+   300
+  ],
+  [
+   "uma",
+   300,
+   305
+  ],
+  [
+   "desculpa.",
+   305,
+   323
+  ],
+  [
+   "Troque",
+   337,
+   346
+  ],
+  [
+   "a",
+   346,
+   349
+  ],
+  [
+   "promessa",
+   349,
+   359
+  ],
+  [
+   "grande",
+   359,
+   374
+  ],
+  [
+   "por",
+   374,
+   381
+  ],
+  [
+   "uma",
+   381,
+   386
+  ],
+  [
+   "ação",
+   386,
+   394
+  ],
+  [
+   "pequena,",
+   394,
+   415
+  ],
+  [
+   "com",
+   421,
+   435
+  ],
+  [
+   "hora",
+   435,
+   446
+  ],
+  [
+   "e",
+   446,
+   450
+  ],
+  [
+   "lugar",
+   450,
+   457
+  ],
+  [
+   "marcados.",
+   457,
+   478
+  ],
+  [
+   "Depois",
+   498,
+   503
+  ],
+  [
+   "do",
+   503,
+   508
+  ],
+  [
+   "café,",
+   508,
+   518
+  ],
+  [
+   "vou",
+   528,
+   530
+  ],
+  [
+   "levantar",
+   530,
+   541
+  ],
+  [
+   "do",
+   541,
+   544
+  ],
+  [
+   "sofá",
+   544,
+   552
+  ],
+  [
+   "dez",
+   552,
+   562
+  ],
+  [
+   "vezes.",
+   562,
+   577
+  ],
+  [
+   "Pronto,",
+   587,
+   599
+  ],
+  [
+   "isso",
+   610,
+   617
+  ],
+  [
+   "eu",
+   617,
+   622
+  ],
+  [
+   "aceito!",
+   622,
+   640
+  ],
+  [
+   "Escreva",
+   656,
+   666
+  ],
+  [
+   "agora:",
+   666,
+   679
+  ],
+  [
+   "o",
+   679,
+   695
+  ],
+  [
+   "que",
+   695,
+   700
+  ],
+  [
+   "vou",
+   700,
+   709
+  ],
+  [
+   "fazer,",
+   709,
+   726
+  ],
+  [
+   "a",
+   733,
+   736
+  ],
+  [
+   "que",
+   736,
+   742
+  ],
+  [
+   "horas",
+   742,
+   752
+  ],
+  [
+   "e",
+   752,
+   761
+  ],
+  [
+   "em",
+   761,
+   765
+  ],
+  [
+   "que",
+   765,
+   768
+  ],
+  [
+   "lugar",
+   768,
+   775
+  ],
+  [
+   "da",
+   775,
+   781
+  ],
+  [
+   "casa.",
+   781,
+   791
+  ],
+  [
+   "Falhou",
+   809,
+   816
+  ],
+  [
+   "um",
+   816,
+   821
+  ],
+  [
+   "dia?",
+   821,
+   826
+  ],
+  [
+   "Não",
+   826,
+   849
+  ],
+  [
+   "recomece",
+   849,
+   863
+  ],
+  [
+   "na",
+   863,
+   866
+  ],
+  [
+   "segunda.",
+   866,
+   876
+  ],
+  [
+   "Continue",
+   881,
+   892
+  ],
+  [
+   "amanhã!",
+   892,
+   907
+  ],
+  [
+   "Comente",
+   922,
+   930
+  ],
+  [
+   "a",
+   930,
+   933
+  ],
+  [
+   "sua",
+   933,
+   936
+  ],
+  [
+   "promessa",
+   936,
+   946
+  ],
+  [
+   "pequena!",
+   946,
+   962
+  ],
+  [
+   "O",
+   977,
+   980
+  ],
+  [
+   "passo",
+   980,
+   989
+  ],
+  [
+   "a",
+   989,
+   992
+  ],
+  [
+   "passo",
+   992,
+   1002
+  ],
+  [
+   "está",
+   1002,
+   1009
+  ],
+  [
+   "no",
+   1009,
+   1012
+  ],
+  [
+   "ebook",
+   1012,
+   1023
+  ],
+  [
+   "Trinta",
+   1023,
+   1036
+  ],
+  [
+   "Dias",
+   1036,
+   1050
+  ],
+  [
+   "Contra",
+   1050,
+   1059
+  ],
+  [
+   "o",
+   1059,
+   1063
+  ],
+  [
+   "Sofá,",
+   1063,
+   1076
+  ],
+  [
+   "no",
+   1084,
+   1087
+  ],
+  [
+   "link",
+   1087,
+   1100
+  ],
+  [
+   "da",
+   1100,
+   1106
+  ],
+  [
+   "bio.",
+   1106,
+   1117
+  ]
+ ]
+}

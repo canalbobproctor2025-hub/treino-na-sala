@@ -1,0 +1,505 @@
+{
+ "nome": "ultimo-treino-do-ano",
+ "capa": {
+  "selo": "31 DE DEZEMBRO",
+  "l1": "O ÚLTIMO",
+  "l2": "TREINO DO ANO",
+  "fundo": "coral",
+  "ex": "polichinelo"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "É o último treino do ano! São seis minutos, e você entra na virada de cabeça erguida.",
+   "top": "ÚLTIMO DO ANO",
+   "gesto": "vibra",
+   "sofa": "folgado",
+   "balao": "Ano que vem...",
+   "bem": "virada",
+   "festa": true
+  },
+  {
+   "t": "ex",
+   "n": "Um minuto de polichinelo. Sem pulo? Abra uma perna de cada vez.",
+   "ex": "polichinelo",
+   "top": "MINUTO 1",
+   "nota": "ou sem pulo",
+   "em": "sem"
+  },
+  {
+   "t": "ex",
+   "n": "Um minuto de agachamento, no seu ritmo.",
+   "ex": "agachamento",
+   "top": "MINUTO 2",
+   "nota": "no seu ritmo",
+   "em": "ritmo"
+  },
+  {
+   "t": "ex",
+   "n": "Um minuto de flexão no sofá. Ele também merece se despedir!",
+   "ex": "flexaoSofa",
+   "top": "MINUTO 3",
+   "balao": "Snif...",
+   "bem": "despedir"
+  },
+  {
+   "t": "ex",
+   "n": "Um minuto de escalador, com o bumbum baixo.",
+   "ex": "escalador",
+   "top": "MINUTO 4",
+   "nota": "bumbum baixo",
+   "em": "bumbum"
+  },
+  {
+   "t": "ex",
+   "n": "Um de ponte, e um de prancha, parando quando precisar.",
+   "ex": "ponte",
+   "top": "MINUTOS 5 E 6",
+   "ex2": "prancha",
+   "em2": "prancha"
+  },
+  {
+   "t": "fim",
+   "n": "Feliz Ano-Novo! E dia primeiro tem o ebook Trinta Dias Contra o Sofá, esperando no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "FELIZ ANO-NOVO!",
+   "balao": "Feliz pra quem?",
+   "festa": true
+  }
+ ],
+ "legenda": "Você sabia que 6 minutos já contam como treino? 🎆\n\nO último do ano:\n1. Polichinelo\n2. Agachamento\n3. Flexão no sofá\n4. Escalador\n5. Ponte\n6. Prancha, com pausas\n\n1 minuto de cada. Terminou? Comenta FEITO e feliz Ano-Novo! 🥂\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#anonovo #reveillon #treinoemcasa #treinorapido #ultimotreinodoano",
+ "tags": "#anonovo #reveillon #treinoemcasa #treinorapido #ultimotreinodoano",
+ "tema": 0,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/11-ultimo-treino-do-ano.mp3",
+ "inicios": [
+  0,
+  167,
+  325,
+  405,
+  532,
+  614,
+  719
+ ],
+ "total": 961,
+ "palavras": [
+  [
+   "É",
+   2,
+   5
+  ],
+  [
+   "o",
+   5,
+   11
+  ],
+  [
+   "último",
+   11,
+   20
+  ],
+  [
+   "treino",
+   20,
+   31
+  ],
+  [
+   "do",
+   31,
+   36
+  ],
+  [
+   "ano!",
+   36,
+   47
+  ],
+  [
+   "São",
+   54,
+   62
+  ],
+  [
+   "seis",
+   62,
+   77
+  ],
+  [
+   "minutos,",
+   77,
+   91
+  ],
+  [
+   "e",
+   91,
+   98
+  ],
+  [
+   "você",
+   98,
+   105
+  ],
+  [
+   "entra",
+   105,
+   112
+  ],
+  [
+   "na",
+   112,
+   116
+  ],
+  [
+   "virada",
+   116,
+   128
+  ],
+  [
+   "de",
+   128,
+   133
+  ],
+  [
+   "cabeça",
+   133,
+   139
+  ],
+  [
+   "erguida.",
+   139,
+   156
+  ],
+  [
+   "Um",
+   173,
+   176
+  ],
+  [
+   "minuto",
+   176,
+   185
+  ],
+  [
+   "de",
+   185,
+   190
+  ],
+  [
+   "polichinelo.",
+   190,
+   218
+  ],
+  [
+   "Sem",
+   218,
+   227
+  ],
+  [
+   "pulo?",
+   227,
+   244
+  ],
+  [
+   "Abra",
+   257,
+   266
+  ],
+  [
+   "uma",
+   266,
+   270
+  ],
+  [
+   "perna",
+   270,
+   284
+  ],
+  [
+   "de",
+   284,
+   292
+  ],
+  [
+   "cada",
+   292,
+   299
+  ],
+  [
+   "vez.",
+   299,
+   310
+  ],
+  [
+   "Um",
+   330,
+   334
+  ],
+  [
+   "minuto",
+   334,
+   342
+  ],
+  [
+   "de",
+   342,
+   346
+  ],
+  [
+   "agachamento,",
+   346,
+   362
+  ],
+  [
+   "no",
+   362,
+   372
+  ],
+  [
+   "seu",
+   372,
+   380
+  ],
+  [
+   "ritmo.",
+   380,
+   395
+  ],
+  [
+   "Um",
+   409,
+   414
+  ],
+  [
+   "minuto",
+   414,
+   426
+  ],
+  [
+   "de",
+   426,
+   430
+  ],
+  [
+   "flexão",
+   430,
+   443
+  ],
+  [
+   "no",
+   443,
+   447
+  ],
+  [
+   "sofá.",
+   447,
+   460
+  ],
+  [
+   "Ele",
+   469,
+   474
+  ],
+  [
+   "também",
+   474,
+   486
+  ],
+  [
+   "merece",
+   486,
+   501
+  ],
+  [
+   "se",
+   501,
+   505
+  ],
+  [
+   "despedir!",
+   505,
+   522
+  ],
+  [
+   "Um",
+   536,
+   541
+  ],
+  [
+   "minuto",
+   541,
+   550
+  ],
+  [
+   "de",
+   550,
+   554
+  ],
+  [
+   "escalador,",
+   554,
+   569
+  ],
+  [
+   "com",
+   569,
+   576
+  ],
+  [
+   "o",
+   576,
+   580
+  ],
+  [
+   "bumbum",
+   580,
+   587
+  ],
+  [
+   "baixo.",
+   587,
+   600
+  ],
+  [
+   "Um",
+   618,
+   622
+  ],
+  [
+   "de",
+   622,
+   626
+  ],
+  [
+   "ponte,",
+   626,
+   638
+  ],
+  [
+   "e",
+   638,
+   649
+  ],
+  [
+   "um",
+   649,
+   653
+  ],
+  [
+   "de",
+   653,
+   657
+  ],
+  [
+   "prancha,",
+   657,
+   670
+  ],
+  [
+   "parando",
+   670,
+   686
+  ],
+  [
+   "quando",
+   686,
+   691
+  ],
+  [
+   "precisar.",
+   691,
+   709
+  ],
+  [
+   "Feliz",
+   724,
+   734
+  ],
+  [
+   "Ano-Novo!",
+   734,
+   752
+  ],
+  [
+   "E",
+   752,
+   773
+  ],
+  [
+   "dia",
+   773,
+   778
+  ],
+  [
+   "primeiro",
+   778,
+   790
+  ],
+  [
+   "tem",
+   790,
+   799
+  ],
+  [
+   "o",
+   799,
+   802
+  ],
+  [
+   "ebook",
+   802,
+   813
+  ],
+  [
+   "Trinta",
+   813,
+   824
+  ],
+  [
+   "Dias",
+   824,
+   839
+  ],
+  [
+   "Contra",
+   839,
+   849
+  ],
+  [
+   "o",
+   849,
+   854
+  ],
+  [
+   "Sofá,",
+   854,
+   868
+  ],
+  [
+   "esperando",
+   872,
+   884
+  ],
+  [
+   "no",
+   884,
+   890
+  ],
+  [
+   "link",
+   890,
+   900
+  ],
+  [
+   "da",
+   900,
+   905
+  ],
+  [
+   "bio.",
+   905,
+   913
+  ]
+ ]
+}

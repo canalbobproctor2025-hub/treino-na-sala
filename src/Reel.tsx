@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Etiqueta } from "./Artes";
 import { alto, EX } from "./biblioteca";
 import { Corpinho, HumorParte, Parte } from "./Corpinho";
@@ -16,7 +16,7 @@ export type Cena = {
   t: "ex" | "nina" | "parte" | "duo" | "barras" | "numero" | "lista" | "fim"; n: string;
   ex?: string; ex2?: string; em2?: string; aceso?: Musculo[]; humor?: string; ciclo?: number; ritmo?: boolean; crono?: boolean; conta?: boolean;
   top?: string; cor?: keyof typeof C; num?: string; nota?: string; em?: string; marca?: "certo" | "erro";
-  semana?: [number, string]; gesto?: Gesto; gesto2?: Gesto; sofa?: "folgado" | "bravo" | "derrotado" | "susto"; balao?: string; bem?: string;
+  semana?: [number, string]; gesto?: Gesto; gesto2?: Gesto; sofa?: "folgado" | "bravo" | "derrotado" | "susto"; balao?: string; bem?: string; ebook?: boolean;
   parte?: Parte; humor2?: string; a?: [string, string]; b?: [string, string];
   itens?: ([string, number, string] | string)[]; ems?: string[]; txt?: string; fonte?: string; noite?: boolean; festa?: boolean;
 };
@@ -72,11 +72,17 @@ const Visual: React.FC<{ c: Cena; f: number; d: number; q: (em: string | undefin
   if (c.t === "nina" || c.t === "fim") {
     const fim = c.t === "fim", sf = c.sofa ?? (fim ? "derrotado" : undefined), g2 = c.gesto2 && f > d / 2 ? c.gesto2 : c.gesto ?? (fim ? "vibra" : "cintura");
     const salva = q(c.em, 4), segue = q(c.bem, d * 0.5);
-    const pulo = g2 === "vibra" ? Math.abs(Math.sin(f / 5)) * 34 : 0;
+    const pulo = g2 === "vibra" && !c.ebook ? Math.abs(Math.sin(f / 5)) * 34 : 0;
     const nx = sf ? 300 : 540;
-    return <>{svg(<>{sf && <g transform={`translate(745 ${CHAO + 4}) scale(0.95)`}><Sofazao f={f} humor={sf} fala={c.balao && !fim && f > bemF && f < bemF + 45 ? Math.abs(Math.sin(f / 2.5)) : 0} /></g>}<ellipse cx={nx} cy={CHAO + 24} rx={150} ry={20} fill={C.escuro} opacity={0.2} /><g transform={`translate(${nx} ${EX0 - pulo}) scale(1)`}><NinaFrente gesto={g2} f={f} humor={(c.humor as Humor) ?? "feliz"} fala={fala} /></g></>)}
-      {fim ? <Topo><Entra f={f} de={salva}><Etiqueta cor={C.coral} tam={(c.top ?? "").length > 20 ? 52 : 62}>{c.top ?? "SALVE ESTE REEL"}</Etiqueta></Entra><Entra f={f} de={segue}><Etiqueta cor={C.violeta} tam={58}>SIGA {ARROBA}</Etiqueta></Entra></Topo> : topo}
-      {c.balao && <Balao x={765} y={965} f={f} de={fim ? segue + 12 : bemF}>{c.balao}</Balao>}</>;
+    return <>{svg(<>{sf && <g transform={`translate(745 ${CHAO + 4}) scale(0.95)`}><Sofazao f={f} humor={sf} fala={c.balao && !fim && f > bemF && f < bemF + 45 ? Math.abs(Math.sin(f / 2.5)) : 0} /></g>}<ellipse cx={nx} cy={CHAO + 24} rx={150} ry={20} fill={C.escuro} opacity={0.2} /><g transform={`translate(${nx} ${EX0 - pulo}) scale(${c.ebook ? 0.8 : 1})`}><NinaFrente gesto={g2} f={f} humor={(c.humor as Humor) ?? "feliz"} fala={fala} /></g></>)}
+      {fim && c.ebook ? <><Topo top={205}><Entra f={f}><Etiqueta cor={C.coral} tam={(c.top ?? "").length > 20 ? 48 : 58}>{c.top ?? "SALVE ESTE REEL"}</Etiqueta></Entra>
+        <Entra f={f} de={salva}><div style={{ display: "flex", alignItems: "center", gap: 30, background: "#fff", borderRadius: 34, border: `8px solid ${C.violeta}`, padding: "14px 34px 14px 18px", boxShadow: "0 12px 0 rgba(37,22,64,.25)", transform: `scale(${1 + 0.018 * Math.sin(f / 6)})` }}>
+          <Img src={staticFile("ebook-capa.jpg")} style={{ height: 232, borderRadius: 12, transform: "rotate(-3deg)", boxShadow: "0 8px 18px rgba(37,22,64,.4)" }} />
+          <div style={{ textAlign: "center", fontFamily: fonteTitulo, color: C.escuro, lineHeight: 1.06 }}><div style={{ fontSize: 40, color: C.petroleoEscuro }}>EBOOK</div><div style={{ fontSize: 52 }}>30 DIAS<br />CONTRA O SOFÁ</div><div style={{ fontSize: 56, background: C.lima, borderRadius: 16, padding: "4px 24px 8px", marginTop: 10 }}>LINK NA BIO</div></div>
+        </div></Entra></Topo>
+        <Topo top={1335}><Entra f={f} de={Math.round(d * 0.3)}><Etiqueta cor={C.violeta} tam={44}>SIGA {ARROBA}</Etiqueta></Entra></Topo></>
+        : fim ? <Topo><Entra f={f} de={salva}><Etiqueta cor={C.coral} tam={(c.top ?? "").length > 20 ? 52 : 62}>{c.top ?? "SALVE ESTE REEL"}</Etiqueta></Entra><Entra f={f} de={segue}><Etiqueta cor={C.violeta} tam={58}>SIGA {ARROBA}</Etiqueta></Entra></Topo> : topo}
+      {c.balao && <Balao x={765} y={965} f={f} de={fim ? (c.ebook ? Math.round(d * 0.45) : segue + 12) : bemF}>{c.balao}</Balao>}</>;
   }
   if (c.t === "parte") { const h = (c.humor2 && f > q(c.em2, d / 2) ? c.humor2 : c.humor ?? "feliz") as HumorParte; const px = c.sofa ? 330 : 540; return <>
     {svg(<>{c.sofa && sofaAt(775, 0.82)}<ellipse cx={px} cy={CHAO + 24} rx={170} ry={22} fill={C.escuro} opacity={0.2} /><g transform={`translate(${px} ${EX0}) scale(${c.sofa ? 1.0 : 1.18})`}><Corpinho parte={c.parte!} f={f} humor={h} fala={fala} /></g></>)}{topo}

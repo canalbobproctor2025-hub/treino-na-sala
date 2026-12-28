@@ -4,6 +4,7 @@
   python scripts/lote.py narrar LOTE        # 1 áudio com todos (gasta 1 da cota; não repete se já existir)
   python scripts/lote.py cortar LOTE        # 1 mp3 por reel + início de cada cena (pelas pausas)
   python scripts/lote.py ouvir LOTE         # Whisper local: tempo de cada palavra e conferência da fala
+  python scripts/lote.py capas LOTE         # só as capas (opcional; o render também faz as que faltam)
   python scripts/lote.py render LOTE [NN,NN] # (com números, refaz esses) vídeo + capa + legenda em postagem/fila/LOTE (retomável)
 """
 import json
@@ -22,6 +23,10 @@ ANTES, DEPOIS, VAO = 0.08, 0.15, 0.22
 PAUSA_CENA, PAUSA_VIDEO = ' <break time="1.2s"/> ', ' <break time="3s"/> '
 NPX = "npx.cmd" if sys.platform == "win32" else "npx"
 CTAS = ["💾 Salva pra treinar depois e manda pra quem precisa ver isto.", "📲 Manda pra alguém que vive no sofá e salva pra não perder.", "💚 Segue a @treinonasala_ pra treinar em casa todo dia."]
+
+# Regra do usuário (26/12/2026): do lote03 em diante, todo reel cita o ebook na fala, na tela e na legenda
+EBOOK = ["📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!", "📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!",
+         "📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!", "📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!"]
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -74,17 +79,27 @@ def roteiros(lote):
                 erros.append(f"{onde}: fala longa ({len(c['n'])})")
         if r["cenas"][-1]["t"] != "fim":
             erros.append(f"{r['nome']}: sem cena final")
+        if lote >= "lote03":
+            f = r["cenas"][-1]
+            for trecho in ("ebook", "Trinta Dias Contra o Sofá", "link", "bio"):
+                if trecho not in f["n"]:
+                    erros.append(f"{r['nome']}: cena final sem {trecho!r}")
+            if not f.get("ebook"):
+                erros.append(f"{r['nome']}: cena final sem o ebook na tela")
+            tudo = " ".join(c["n"] for c in r["cenas"]) + r["legenda"]
+            if re.search(r"R\$|preço|desconto|emagre[cç]|perder peso|perca|quilos a menos|garanti", tudo, re.I):
+                erros.append(f"{r['nome']}: preço ou promessa proibida")
         cp = dict(r["capa"])
         cp["fundo"] = "azul" if cp["fundo"] == "violeta" else cp["fundo"]  # regra: capa nunca violeta
         if cp.get("ex") and cp["ex"] not in exs:
             erros.append(f"{r['nome']}: capa {cp['ex']}")
         arq = pasta / f"{n:02d}-{r['nome']}.json"
         novo = {**r, "capa": cp, "tema": (n - 1) % 5, "musica": f"musica/trilha-0{(n - 1) % 4 + 1}.mp3",
-                "legenda": f"{r['legenda']}\n\n{CTAS[n % 3]}\n\n{r['tags']}"}
+                "legenda": f"{r['legenda']}\n\n{CTAS[n % 3]}\n\n" + (EBOOK[n % 4] + "\n\n" if lote >= "lote03" else "") + r["tags"]}
         if arq.exists():  # não perde os tempos se a fala não mudou
             v = ler(arq)
             if [c["n"] for c in v["cenas"]] == [c["n"] for c in novo["cenas"]]:
-                novo.update({k: v[k] for k in ("audio", "inicios", "total", "palavras") if k in v})
+                novo.update({k: v[k] for k in ("audio", "falas", "inicios", "total", "palavras") if k in v})
         gravar(arq, novo)
         tam.append((sum(len(c["n"]) for c in r["cenas"]), r["nome"], len(r["cenas"])))
     print(len(tam), "roteiros |", sum(t[0] for t in tam), "letras | menor", min(tam), "| maior", max(tam))
@@ -170,12 +185,13 @@ def cortar(lote):
         print(f"  {x[0]:.1f} letras/s  {x[1]}  {x[2]}")
 
 
-def ouvir(lote):
+def ouvir(lote, parte="1/1"):  # parte "1/3", "2/3"... divide os reels para rodar em paralelo
     import difflib
     import numpy as np
     from faster_whisper import WhisperModel
-    modelo = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=8)
-    for arq in receitas(lote):
+    modelo = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=8 if parte == "1/1" else 5)
+    k, n = map(int, parte.split("/"))
+    for arq in receitas(lote)[k - 1::n]:
         d = ler(arq)
         if d.get("palavras"):
             continue
@@ -234,15 +250,18 @@ def rodar(cmd):
     raise RuntimeError("desisti: " + " ".join(map(str, cmd))[:200])
 
 
+PACOTE = RAIZ / "out/pacote"  # projeto empacotado 1 vez por rodada: cada reel reaproveita
+
+
 def um(lote, arq, refazer=False):
     fila, tmp = RAIZ / "postagem/fila" / lote, RAIZ / "out" / lote
     mp4, png = fila / f"{arq.stem}.mp4", fila / f"{arq.stem}.png"
     (fila / f"{arq.stem}.txt").write_text(ler(arq)["legenda"], encoding="utf-8")
     if not png.exists():
-        rodar([NPX, "remotion", "still", "src/index.ts", "CapaReel", str(png), f"--props={arq}", "--log=error"])
+        rodar([NPX, "remotion", "still", str(PACOTE), "CapaReel", str(png), f"--props={arq}", "--log=error"])
     if refazer or not mp4.exists():
         bruto, final = tmp / f"{arq.stem}.bruto.mp4", tmp / f"{arq.stem}.mp4"
-        rodar([NPX, "remotion", "render", "src/index.ts", "Reel", str(bruto), f"--props={arq}", "--log=error"])
+        rodar([NPX, "remotion", "render", str(PACOTE), "Reel", str(bruto), f"--props={arq}", "--log=error"])
         rodar(["ffmpeg", "-v", "error", "-y", "-i", str(bruto), "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "2800k", "-bufsize", "5600k", "-pix_fmt", "yuv420p", "-profile:v", "high",
                "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(final)])
         bruto.unlink()
@@ -250,7 +269,17 @@ def um(lote, arq, refazer=False):
     print("pronto", arq.stem, flush=True)
 
 
+def capas(lote):
+    """Só as capas, para conferir antes dos vídeos."""
+    (RAIZ / "postagem/fila" / lote).mkdir(parents=True, exist_ok=True)
+    rodar([NPX, "remotion", "bundle", "src/index.ts", f"--out-dir={PACOTE}", "--log=error"])
+    with ThreadPoolExecutor(4) as p:
+        list(p.map(lambda a: rodar([NPX, "remotion", "still", str(PACOTE), "CapaReel", str(RAIZ / "postagem/fila" / lote / f"{a.stem}.png"), f"--props={a}", "--log=error"]), receitas(lote)))
+    print("CAPAS PRONTAS")
+
+
 def render(lote, so=None):
+    rodar([NPX, "remotion", "bundle", "src/index.ts", f"--out-dir={PACOTE}", "--log=error"])
     (RAIZ / "postagem/fila" / lote).mkdir(parents=True, exist_ok=True)
     (RAIZ / "out" / lote).mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(2) as p:
@@ -259,4 +288,4 @@ def render(lote, so=None):
 
 
 if __name__ == "__main__":
-    {"roteiros": roteiros, "narrar": narrar, "cortar": cortar, "ouvir": ouvir, "render": render}[sys.argv[1]](*sys.argv[2:])
+    {"roteiros": roteiros, "narrar": narrar, "cortar": cortar, "ouvir": ouvir, "capas": capas, "render": render}[sys.argv[1]](*sys.argv[2:])

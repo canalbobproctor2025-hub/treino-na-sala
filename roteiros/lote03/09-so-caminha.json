@@ -1,0 +1,573 @@
+{
+ "nome": "so-caminha",
+ "capa": {
+  "selo": "SÓ CAMINHA?",
+  "l1": "ESTÁ FALTANDO",
+  "l2": "ISTO AQUI",
+  "fundo": "coral",
+  "ex": "caminhar"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você só caminha? Muito bem! Mas está faltando a outra metade.",
+   "ex": "caminhar",
+   "top": "SÓ CAMINHA?",
+   "nota": "falta a outra metade",
+   "em": "faltando"
+  },
+  {
+   "t": "numero",
+   "n": "A Organização Mundial da Saúde recomenda também fortalecer os músculos, dois dias por semana ou mais.",
+   "top": "Além da caminhada, a OMS pede",
+   "num": "2 DIAS",
+   "txt": "de força por semana, ou mais",
+   "fonte": "Organização Mundial da Saúde, 2020",
+   "em": "dois",
+   "parte": "musculo"
+  },
+  {
+   "t": "parte",
+   "n": "Músculo e osso gostam de desafio. A caminhada ajuda, só que a força completa!",
+   "parte": "osso",
+   "humor": "feliz",
+   "top": "FORÇA COMPLETA",
+   "balao": "Me desafia!",
+   "bem": "desafio"
+  },
+  {
+   "t": "ex",
+   "n": "Então, antes de sair, faça dez agachamentos.",
+   "ex": "agachamento",
+   "top": "ANTES DE SAIR",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Dez flexões na parede.",
+   "ex": "flexaoParede",
+   "top": "NA PAREDE",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "E doze pontes. Duas voltas levam uns cinco minutos.",
+   "ex": "ponte",
+   "top": "E PONTE",
+   "num": "12 x",
+   "nota": "2 voltas",
+   "em": "duas"
+  },
+  {
+   "t": "nina",
+   "n": "Depois, vá caminhar feliz. Um não substitui o outro: eles são um casal!",
+   "top": "FORÇA + CAMINHADA",
+   "gesto": "vibra",
+   "sofa": "bravo",
+   "balao": "E eu, solteiro?",
+   "bem": "casal"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem só caminha! O treino de força está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA QUEM ANDA"
+  }
+ ],
+ "legenda": "Você sabia que a OMS recomenda treino de força além da caminhada? 🚶💪\n\nSão 150 minutos ou mais de atividade moderada por semana e força em 2 dias ou mais.\n\nAntes de sair pra caminhar:\n10 agachamentos\n10 flexões na parede\n12 pontes\n2 voltas, uns 5 minutos.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#caminhada #treinodeforca #treinoemcasa #saude #oms",
+ "tags": "#caminhada #treinodeforca #treinoemcasa #saude #oms",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/09-so-caminha.mp3",
+ "inicios": [
+  0,
+  138,
+  370,
+  540,
+  643,
+  697,
+  811,
+  1004
+ ],
+ "total": 1242,
+ "palavras": [
+  [
+   "Você",
+   2,
+   6
+  ],
+  [
+   "só",
+   6,
+   11
+  ],
+  [
+   "caminha?",
+   11,
+   24
+  ],
+  [
+   "Muito",
+   35,
+   41
+  ],
+  [
+   "bem!",
+   41,
+   50
+  ],
+  [
+   "Mas",
+   65,
+   70
+  ],
+  [
+   "está",
+   70,
+   78
+  ],
+  [
+   "faltando",
+   78,
+   95
+  ],
+  [
+   "a",
+   95,
+   99
+  ],
+  [
+   "outra",
+   99,
+   107
+  ],
+  [
+   "metade.",
+   107,
+   126
+  ],
+  [
+   "A",
+   142,
+   144
+  ],
+  [
+   "Organização",
+   144,
+   161
+  ],
+  [
+   "Mundial",
+   161,
+   178
+  ],
+  [
+   "da",
+   178,
+   184
+  ],
+  [
+   "Saúde",
+   184,
+   199
+  ],
+  [
+   "recomenda",
+   199,
+   218
+  ],
+  [
+   "também",
+   218,
+   228
+  ],
+  [
+   "fortalecer",
+   228,
+   253
+  ],
+  [
+   "os",
+   253,
+   257
+  ],
+  [
+   "músculos,",
+   257,
+   274
+  ],
+  [
+   "dois",
+   274,
+   295
+  ],
+  [
+   "dias",
+   295,
+   306
+  ],
+  [
+   "por",
+   306,
+   313
+  ],
+  [
+   "semana",
+   313,
+   330
+  ],
+  [
+   "ou",
+   330,
+   344
+  ],
+  [
+   "mais.",
+   344,
+   353
+  ],
+  [
+   "Músculo",
+   375,
+   385
+  ],
+  [
+   "e",
+   385,
+   391
+  ],
+  [
+   "osso",
+   391,
+   401
+  ],
+  [
+   "gostam",
+   401,
+   417
+  ],
+  [
+   "de",
+   417,
+   421
+  ],
+  [
+   "desafio.",
+   421,
+   441
+  ],
+  [
+   "A",
+   449,
+   452
+  ],
+  [
+   "caminhada",
+   452,
+   466
+  ],
+  [
+   "ajuda,",
+   466,
+   483
+  ],
+  [
+   "só",
+   492,
+   494
+  ],
+  [
+   "que",
+   494,
+   499
+  ],
+  [
+   "a",
+   499,
+   502
+  ],
+  [
+   "força",
+   502,
+   508
+  ],
+  [
+   "completa!",
+   508,
+   523
+  ],
+  [
+   "Então,",
+   544,
+   550
+  ],
+  [
+   "antes",
+   553,
+   559
+  ],
+  [
+   "de",
+   559,
+   565
+  ],
+  [
+   "sair,",
+   565,
+   576
+  ],
+  [
+   "faça",
+   585,
+   591
+  ],
+  [
+   "dez",
+   591,
+   602
+  ],
+  [
+   "agachamentos.",
+   602,
+   626
+  ],
+  [
+   "Dez",
+   648,
+   654
+  ],
+  [
+   "flexões",
+   654,
+   666
+  ],
+  [
+   "na",
+   666,
+   672
+  ],
+  [
+   "parede.",
+   672,
+   688
+  ],
+  [
+   "E",
+   702,
+   704
+  ],
+  [
+   "doze",
+   704,
+   712
+  ],
+  [
+   "pontes.",
+   712,
+   730
+  ],
+  [
+   "Duas",
+   731,
+   738
+  ],
+  [
+   "voltas",
+   738,
+   753
+  ],
+  [
+   "levam",
+   754,
+   761
+  ],
+  [
+   "uns",
+   761,
+   767
+  ],
+  [
+   "cinco",
+   767,
+   779
+  ],
+  [
+   "minutos.",
+   779,
+   794
+  ],
+  [
+   "Depois,",
+   816,
+   827
+  ],
+  [
+   "vá",
+   838,
+   844
+  ],
+  [
+   "caminhar",
+   844,
+   857
+  ],
+  [
+   "feliz.",
+   857,
+   868
+  ],
+  [
+   "Um",
+   868,
+   893
+  ],
+  [
+   "não",
+   893,
+   897
+  ],
+  [
+   "substitui",
+   897,
+   915
+  ],
+  [
+   "o",
+   915,
+   919
+  ],
+  [
+   "outro:",
+   919,
+   929
+  ],
+  [
+   "eles",
+   946,
+   954
+  ],
+  [
+   "são",
+   954,
+   964
+  ],
+  [
+   "um",
+   964,
+   973
+  ],
+  [
+   "casal!",
+   973,
+   994
+  ],
+  [
+   "Mande",
+   1008,
+   1015
+  ],
+  [
+   "pra",
+   1015,
+   1020
+  ],
+  [
+   "quem",
+   1020,
+   1025
+  ],
+  [
+   "só",
+   1025,
+   1029
+  ],
+  [
+   "caminha!",
+   1029,
+   1045
+  ],
+  [
+   "O",
+   1061,
+   1064
+  ],
+  [
+   "treino",
+   1064,
+   1072
+  ],
+  [
+   "de",
+   1072,
+   1076
+  ],
+  [
+   "força",
+   1076,
+   1087
+  ],
+  [
+   "está",
+   1087,
+   1094
+  ],
+  [
+   "no",
+   1094,
+   1097
+  ],
+  [
+   "ebook",
+   1097,
+   1107
+  ],
+  [
+   "Trinta",
+   1107,
+   1121
+  ],
+  [
+   "Dias",
+   1121,
+   1136
+  ],
+  [
+   "Contra",
+   1136,
+   1144
+  ],
+  [
+   "o",
+   1144,
+   1147
+  ],
+  [
+   "Sofá,",
+   1147,
+   1159
+  ],
+  [
+   "no",
+   1166,
+   1170
+  ],
+  [
+   "link",
+   1170,
+   1178
+  ],
+  [
+   "da",
+   1178,
+   1184
+  ],
+  [
+   "bio.",
+   1184,
+   1192
+  ]
+ ]
+}

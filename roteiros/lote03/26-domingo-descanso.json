@@ -1,0 +1,564 @@
+{
+ "nome": "domingo-descanso",
+ "capa": {
+  "selo": "É DOMINGO",
+  "l1": "DESCANSAR",
+  "l2": "É TREINO?",
+  "fundo": "petroleo",
+  "parte": "musculo",
+  "humor": "sono"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Hoje é domingo, e eu tenho um pedido: me deixe em paz!",
+   "parte": "musculo",
+   "humor": "sono",
+   "top": "ME DEIXE EM PAZ",
+   "sofa": "folgado",
+   "balao": "Gostei dele",
+   "bem": "paz"
+  },
+  {
+   "t": "nina",
+   "n": "Pois é, o músculo tem razão. O treino dá o recado, e o descanso faz a obra.",
+   "top": "ELE TEM RAZÃO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "parte",
+   "n": "Depois de um treino forte, eu gosto de um ou dois dias antes de repetir a mesma região.",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "1 OU 2 DIAS",
+   "balao": "Obrigado!",
+   "bem": "dias"
+  },
+  {
+   "t": "ex",
+   "n": "Mas descansar não é virar estátua. Uma caminhada leve cai muito bem.",
+   "ex": "caminhar",
+   "top": "DESCANSO ATIVO",
+   "nota": "caminhada leve",
+   "em": "caminhada"
+  },
+  {
+   "t": "ex",
+   "n": "Ou um minuto de alongamento, antes do almoço.",
+   "ex": "crianca",
+   "top": "OU ALONGUE",
+   "num": "1 MINUTO"
+  },
+  {
+   "t": "nina",
+   "n": "E durma bem hoje. A segunda-feira agradece!",
+   "top": "DURMA BEM",
+   "gesto": "forte",
+   "sofa": "derrotado",
+   "balao": "Amanhã não...",
+   "bem": "segunda",
+   "noite": true
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem nunca descansa! Treino e descanso já vêm marcados no ebook Trinta Dias Contra o Sofá, link na bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO APRESSADO"
+  }
+ ],
+ "legenda": "Você sabia que o descanso faz parte do treino? 😴\n\nDepois de um treino forte, espere 1 ou 2 dias pra repetir a mesma região.\n\nHoje dá pra fazer:\nCaminhada leve\n1 minuto de postura da criança\nDormir mais cedo\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#domingo #descanso #treinoemcasa #musculo #recuperacao",
+ "tags": "#domingo #descanso #treinoemcasa #musculo #recuperacao",
+ "tema": 0,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/26-domingo-descanso.mp3",
+ "inicios": [
+  0,
+  112,
+  292,
+  456,
+  617,
+  710,
+  802
+ ],
+ "total": 1065,
+ "palavras": [
+  [
+   "Hoje",
+   2,
+   7
+  ],
+  [
+   "é",
+   7,
+   11
+  ],
+  [
+   "domingo,",
+   11,
+   27
+  ],
+  [
+   "e",
+   32,
+   36
+  ],
+  [
+   "eu",
+   36,
+   39
+  ],
+  [
+   "tenho",
+   39,
+   43
+  ],
+  [
+   "um",
+   43,
+   47
+  ],
+  [
+   "pedido:",
+   47,
+   66
+  ],
+  [
+   "me",
+   74,
+   79
+  ],
+  [
+   "deixe",
+   79,
+   86
+  ],
+  [
+   "em",
+   86,
+   90
+  ],
+  [
+   "paz!",
+   90,
+   98
+  ],
+  [
+   "Pois",
+   117,
+   122
+  ],
+  [
+   "é,",
+   122,
+   130
+  ],
+  [
+   "o",
+   137,
+   141
+  ],
+  [
+   "músculo",
+   141,
+   149
+  ],
+  [
+   "tem",
+   149,
+   155
+  ],
+  [
+   "razão.",
+   155,
+   170
+  ],
+  [
+   "O",
+   185,
+   188
+  ],
+  [
+   "treino",
+   188,
+   198
+  ],
+  [
+   "dá",
+   198,
+   203
+  ],
+  [
+   "o",
+   203,
+   205
+  ],
+  [
+   "recado,",
+   205,
+   221
+  ],
+  [
+   "e",
+   231,
+   236
+  ],
+  [
+   "o",
+   236,
+   238
+  ],
+  [
+   "descanso",
+   238,
+   255
+  ],
+  [
+   "faz",
+   255,
+   263
+  ],
+  [
+   "a",
+   263,
+   270
+  ],
+  [
+   "obra.",
+   270,
+   280
+  ],
+  [
+   "Depois",
+   297,
+   304
+  ],
+  [
+   "de",
+   304,
+   310
+  ],
+  [
+   "um",
+   310,
+   313
+  ],
+  [
+   "treino",
+   313,
+   320
+  ],
+  [
+   "forte,",
+   320,
+   337
+  ],
+  [
+   "eu",
+   347,
+   349
+  ],
+  [
+   "gosto",
+   349,
+   357
+  ],
+  [
+   "de",
+   357,
+   365
+  ],
+  [
+   "um",
+   365,
+   372
+  ],
+  [
+   "ou",
+   372,
+   376
+  ],
+  [
+   "dois",
+   376,
+   384
+  ],
+  [
+   "dias",
+   384,
+   392
+  ],
+  [
+   "antes",
+   392,
+   400
+  ],
+  [
+   "de",
+   400,
+   404
+  ],
+  [
+   "repetir",
+   404,
+   416
+  ],
+  [
+   "a",
+   416,
+   420
+  ],
+  [
+   "mesma",
+   420,
+   429
+  ],
+  [
+   "região.",
+   429,
+   442
+  ],
+  [
+   "Mas",
+   461,
+   466
+  ],
+  [
+   "descansar",
+   466,
+   485
+  ],
+  [
+   "não",
+   485,
+   499
+  ],
+  [
+   "é",
+   499,
+   506
+  ],
+  [
+   "virar",
+   506,
+   514
+  ],
+  [
+   "estátua.",
+   514,
+   530
+  ],
+  [
+   "Uma",
+   544,
+   548
+  ],
+  [
+   "caminhada",
+   548,
+   561
+  ],
+  [
+   "leve",
+   561,
+   577
+  ],
+  [
+   "cai",
+   577,
+   585
+  ],
+  [
+   "muito",
+   585,
+   596
+  ],
+  [
+   "bem.",
+   596,
+   607
+  ],
+  [
+   "Ou",
+   622,
+   625
+  ],
+  [
+   "um",
+   625,
+   631
+  ],
+  [
+   "minuto",
+   631,
+   640
+  ],
+  [
+   "de",
+   640,
+   643
+  ],
+  [
+   "alongamento,",
+   643,
+   662
+  ],
+  [
+   "antes",
+   667,
+   678
+  ],
+  [
+   "do",
+   678,
+   683
+  ],
+  [
+   "almoço.",
+   683,
+   699
+  ],
+  [
+   "E",
+   714,
+   717
+  ],
+  [
+   "durma",
+   717,
+   724
+  ],
+  [
+   "bem",
+   724,
+   730
+  ],
+  [
+   "hoje.",
+   730,
+   743
+  ],
+  [
+   "A",
+   753,
+   756
+  ],
+  [
+   "segunda-feira",
+   756,
+   770
+  ],
+  [
+   "agradece!",
+   770,
+   790
+  ],
+  [
+   "Mande",
+   806,
+   815
+  ],
+  [
+   "pra",
+   815,
+   820
+  ],
+  [
+   "quem",
+   820,
+   825
+  ],
+  [
+   "nunca",
+   825,
+   835
+  ],
+  [
+   "descansa!",
+   835,
+   857
+  ],
+  [
+   "Treino",
+   866,
+   879
+  ],
+  [
+   "e",
+   879,
+   882
+  ],
+  [
+   "descanso",
+   882,
+   898
+  ],
+  [
+   "já",
+   898,
+   903
+  ],
+  [
+   "vêm",
+   903,
+   908
+  ],
+  [
+   "marcados",
+   908,
+   925
+  ],
+  [
+   "no",
+   925,
+   930
+  ],
+  [
+   "ebook",
+   930,
+   938
+  ],
+  [
+   "Trinta",
+   938,
+   951
+  ],
+  [
+   "Dias",
+   951,
+   962
+  ],
+  [
+   "Contra",
+   962,
+   971
+  ],
+  [
+   "o",
+   971,
+   976
+  ],
+  [
+   "Sofá,",
+   976,
+   989
+  ],
+  [
+   "link",
+   994,
+   1002
+  ],
+  [
+   "na",
+   1002,
+   1009
+  ],
+  [
+   "bio.",
+   1009,
+   1016
+  ]
+ ]
+}

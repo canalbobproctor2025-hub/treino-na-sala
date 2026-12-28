@@ -1,0 +1,553 @@
+{
+ "nome": "ponte-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "PONTE",
+  "l2": "TODO MUNDO FAZ",
+  "fundo": "petroleo",
+  "ex": "ponte"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Um exercício, deitado, por trinta dias. Seu bumbum vai notar!",
+   "ex": "ponte",
+   "top": "DESAFIO DA PONTE",
+   "conta": true
+  },
+  {
+   "t": "parte",
+   "n": "Finalmente se lembraram de mim! Já estava virando almofada.",
+   "parte": "gluteo",
+   "humor": "feliz",
+   "top": "ATÉ QUE ENFIM",
+   "sofa": "bravo",
+   "balao": "Minha almofada!",
+   "bem": "almofada"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: três séries de dez, apertando lá em cima.",
+   "ex": "ponte",
+   "semana": [
+    1,
+    "3 x 10"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: três de quinze, segurando dois segundos.",
+   "ex": "ponte",
+   "semana": [
+    2,
+    "3 x 15"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: uma perna só, três de seis em cada lado.",
+   "ex": "ponteUni",
+   "semana": [
+    3,
+    "3 x 6 CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: três de dez em cada lado. Você chegou!",
+   "ex": "ponteUni",
+   "semana": [
+    4,
+    "3 x 10 CADA"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "Faça dia sim, dia não. Sentiu na lombar? Suba menos e aperte o abdômen.",
+   "top": "DIA SIM, DIA NÃO",
+   "gesto": "aponta"
+  },
+  {
+   "t": "fim",
+   "n": "Salve e comece hoje! Pro corpo todo, tem o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE O DESAFIO"
+  }
+ ],
+ "legenda": "Você sabia que a ponte treina glúteo e parte de trás da coxa sem sobrecarregar o joelho? 🍑\n\nSemana 1: 3 x 10\nSemana 2: 3 x 15, segurando 2 segundos\nSemana 3: uma perna, 3 x 6 cada\nSemana 4: uma perna, 3 x 10 cada\n\nDia sim, dia não. Sentiu a lombar? Suba menos e aperte o abdômen.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#desafio30dias #gluteo #pontedegluteo #treinoemcasa #bumbum",
+ "tags": "#desafio30dias #gluteo #pontedegluteo #treinoemcasa #bumbum",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/23-ponte-30-dias.mp3",
+ "inicios": [
+  0,
+  140,
+  259,
+  379,
+  493,
+  607,
+  739,
+  910
+ ],
+ "total": 1160,
+ "palavras": [
+  [
+   "Um",
+   2,
+   4
+  ],
+  [
+   "exercício,",
+   4,
+   23
+  ],
+  [
+   "deitado,",
+   23,
+   40
+  ],
+  [
+   "por",
+   40,
+   49
+  ],
+  [
+   "trinta",
+   49,
+   64
+  ],
+  [
+   "dias.",
+   64,
+   81
+  ],
+  [
+   "Seu",
+   91,
+   102
+  ],
+  [
+   "bumbum",
+   102,
+   111
+  ],
+  [
+   "vai",
+   111,
+   116
+  ],
+  [
+   "notar!",
+   116,
+   129
+  ],
+  [
+   "Finalmente",
+   145,
+   160
+  ],
+  [
+   "se",
+   160,
+   164
+  ],
+  [
+   "lembraram",
+   164,
+   175
+  ],
+  [
+   "de",
+   175,
+   181
+  ],
+  [
+   "mim!",
+   181,
+   185
+  ],
+  [
+   "Já",
+   195,
+   201
+  ],
+  [
+   "estava",
+   201,
+   213
+  ],
+  [
+   "virando",
+   213,
+   223
+  ],
+  [
+   "almofada.",
+   223,
+   245
+  ],
+  [
+   "Semana",
+   268,
+   275
+  ],
+  [
+   "um:",
+   275,
+   298
+  ],
+  [
+   "três",
+   298,
+   307
+  ],
+  [
+   "séries",
+   307,
+   318
+  ],
+  [
+   "de",
+   318,
+   322
+  ],
+  [
+   "dez,",
+   322,
+   330
+  ],
+  [
+   "apertando",
+   330,
+   348
+  ],
+  [
+   "lá",
+   348,
+   353
+  ],
+  [
+   "em",
+   353,
+   359
+  ],
+  [
+   "cima.",
+   359,
+   368
+  ],
+  [
+   "Semana",
+   387,
+   394
+  ],
+  [
+   "dois:",
+   394,
+   419
+  ],
+  [
+   "três",
+   419,
+   428
+  ],
+  [
+   "de",
+   428,
+   432
+  ],
+  [
+   "quinze,",
+   432,
+   440
+  ],
+  [
+   "segurando",
+   440,
+   458
+  ],
+  [
+   "dois",
+   458,
+   464
+  ],
+  [
+   "segundos.",
+   464,
+   476
+  ],
+  [
+   "Semana",
+   497,
+   508
+  ],
+  [
+   "três:",
+   508,
+   529
+  ],
+  [
+   "uma",
+   529,
+   534
+  ],
+  [
+   "perna",
+   534,
+   541
+  ],
+  [
+   "só,",
+   541,
+   548
+  ],
+  [
+   "três",
+   548,
+   557
+  ],
+  [
+   "de",
+   557,
+   562
+  ],
+  [
+   "seis",
+   562,
+   573
+  ],
+  [
+   "em",
+   573,
+   579
+  ],
+  [
+   "cada",
+   579,
+   584
+  ],
+  [
+   "lado.",
+   584,
+   596
+  ],
+  [
+   "Semana",
+   612,
+   622
+  ],
+  [
+   "quatro:",
+   622,
+   652
+  ],
+  [
+   "três",
+   652,
+   661
+  ],
+  [
+   "de",
+   661,
+   665
+  ],
+  [
+   "dez",
+   665,
+   672
+  ],
+  [
+   "em",
+   672,
+   676
+  ],
+  [
+   "cada",
+   676,
+   682
+  ],
+  [
+   "lado.",
+   682,
+   694
+  ],
+  [
+   "Você",
+   706,
+   713
+  ],
+  [
+   "chegou!",
+   713,
+   725
+  ],
+  [
+   "Faça",
+   743,
+   748
+  ],
+  [
+   "dia",
+   748,
+   754
+  ],
+  [
+   "sim,",
+   754,
+   770
+  ],
+  [
+   "dia",
+   775,
+   778
+  ],
+  [
+   "não.",
+   778,
+   785
+  ],
+  [
+   "Sentiu",
+   794,
+   806
+  ],
+  [
+   "na",
+   806,
+   810
+  ],
+  [
+   "lombar?",
+   810,
+   823
+  ],
+  [
+   "Suba",
+   841,
+   850
+  ],
+  [
+   "menos",
+   850,
+   860
+  ],
+  [
+   "e",
+   860,
+   868
+  ],
+  [
+   "aperte",
+   868,
+   882
+  ],
+  [
+   "o",
+   882,
+   884
+  ],
+  [
+   "abdômen.",
+   884,
+   897
+  ],
+  [
+   "Salve",
+   915,
+   931
+  ],
+  [
+   "e",
+   931,
+   937
+  ],
+  [
+   "comece",
+   937,
+   952
+  ],
+  [
+   "hoje!",
+   952,
+   964
+  ],
+  [
+   "Pro",
+   981,
+   985
+  ],
+  [
+   "corpo",
+   985,
+   993
+  ],
+  [
+   "todo,",
+   993,
+   1007
+  ],
+  [
+   "tem",
+   1007,
+   1016
+  ],
+  [
+   "o",
+   1016,
+   1020
+  ],
+  [
+   "ebook",
+   1020,
+   1027
+  ],
+  [
+   "Trinta",
+   1027,
+   1040
+  ],
+  [
+   "Dias",
+   1040,
+   1052
+  ],
+  [
+   "Contra",
+   1052,
+   1060
+  ],
+  [
+   "o",
+   1060,
+   1070
+  ],
+  [
+   "Sofá,",
+   1070,
+   1081
+  ],
+  [
+   "no",
+   1081,
+   1090
+  ],
+  [
+   "link",
+   1090,
+   1098
+  ],
+  [
+   "da",
+   1098,
+   1104
+  ],
+  [
+   "bio.",
+   1104,
+   1112
+  ]
+ ]
+}

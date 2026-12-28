@@ -1,0 +1,719 @@
+{
+ "nome": "teste-do-chao",
+ "capa": {
+  "selo": "VOCÊ CONSEGUE?",
+  "l1": "O TESTE",
+  "l2": "DO CHÃO",
+  "fundo": "azul",
+  "ex": "agachaSegura"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Você consegue sentar no chão e levantar sem usar as mãos? Faça o teste com cuidado!",
+   "top": "SEM USAR AS MÃOS",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu nem desço",
+   "bem": "levantar"
+  },
+  {
+   "t": "lista",
+   "n": "Comece com dez pontos. Cada mão, braço ou joelho que apoiar tira um ponto.",
+   "top": "CONTE OS PONTOS",
+   "itens": [
+    "Comece com 10 pontos",
+    "Apoiou a mão ou o joelho: menos 1",
+    "Desequilibrou: menos meio ponto"
+   ],
+   "ems": [
+    "dez",
+    "mao",
+    "ponto"
+   ]
+  },
+  {
+   "t": "numero",
+   "n": "Pesquisadores fizeram isso com mais de quatro mil pessoas, de quarenta e seis a setenta e cinco anos.",
+   "top": "Fizeram o teste",
+   "num": "4.282",
+   "txt": "pessoas de 46 a 75 anos",
+   "fonte": "Araújo e colegas, European Journal of Preventive Cardiology, 2025",
+   "em": "quatro",
+   "ex": "caminhar"
+  },
+  {
+   "t": "numero",
+   "n": "Quem tinha nota alta morreu menos nos doze anos seguintes. É uma ligação, não uma sentença!",
+   "top": "Nota alta foi ligada a",
+   "num": "MENOS MORTES",
+   "txt": "em 12 anos. Não prova causa",
+   "fonte": "Araújo e colegas, 2025",
+   "em": "nota",
+   "parte": "coracao"
+  },
+  {
+   "t": "ex",
+   "n": "A nota foi baixa? Ela melhora! Treine sentar e levantar do sofá, dez vezes.",
+   "ex": "sentarLevantar",
+   "top": "DÁ PRA MELHORAR",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "E fique num pé só, trinta segundos de cada lado, perto da parede.",
+   "ex": "equilibrio",
+   "top": "E EQUILÍBRIO",
+   "num": "30 s CADA"
+  },
+  {
+   "t": "nina",
+   "n": "Tem dor no joelho, no quadril ou medo de cair? Não faça sozinho.",
+   "top": "NÃO FAÇA SOZINHO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Comente a sua nota! E suba ela com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL FOI A SUA NOTA?",
+   "balao": "Eu tirei zero"
+  }
+ ],
+ "legenda": "Você sabia que sentar e levantar do chão é um teste usado em pesquisa? 🧎\n\nComece com 10 pontos: cada apoio de mão, braço ou joelho tira 1, e cada desequilíbrio tira meio.\n\nNum estudo com 4.282 pessoas de 46 a 75 anos, notas altas foram ligadas a menos mortes em 12 anos. Não é sentença: força e equilíbrio melhoram com treino.\n\nTem dor ou medo de cair? Não faça sozinho.\n\nQual foi a sua nota? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#teste #equilibrio #longevidade #treinoemcasa #saude",
+ "tags": "#teste #equilibrio #longevidade #treinoemcasa #saude",
+ "tema": 4,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/10-teste-do-chao.mp3",
+ "inicios": [
+  0,
+  162,
+  342,
+  532,
+  744,
+  927,
+  1057,
+  1198
+ ],
+ "total": 1435,
+ "palavras": [
+  [
+   "Você",
+   2,
+   5
+  ],
+  [
+   "consegue",
+   5,
+   16
+  ],
+  [
+   "sentar",
+   16,
+   27
+  ],
+  [
+   "no",
+   27,
+   31
+  ],
+  [
+   "chão",
+   31,
+   37
+  ],
+  [
+   "e",
+   37,
+   41
+  ],
+  [
+   "levantar",
+   41,
+   54
+  ],
+  [
+   "sem",
+   54,
+   58
+  ],
+  [
+   "usar",
+   58,
+   65
+  ],
+  [
+   "as",
+   65,
+   71
+  ],
+  [
+   "mãos?",
+   71,
+   83
+  ],
+  [
+   "Faça",
+   95,
+   110
+  ],
+  [
+   "o",
+   110,
+   116
+  ],
+  [
+   "teste",
+   116,
+   123
+  ],
+  [
+   "com",
+   123,
+   130
+  ],
+  [
+   "cuidado!",
+   130,
+   143
+  ],
+  [
+   "Comece",
+   166,
+   175
+  ],
+  [
+   "com",
+   175,
+   181
+  ],
+  [
+   "dez",
+   181,
+   190
+  ],
+  [
+   "pontos.",
+   190,
+   208
+  ],
+  [
+   "Cada",
+   220,
+   229
+  ],
+  [
+   "mão,",
+   229,
+   239
+  ],
+  [
+   "braço",
+   252,
+   266
+  ],
+  [
+   "ou",
+   266,
+   277
+  ],
+  [
+   "joelho",
+   277,
+   290
+  ],
+  [
+   "que",
+   290,
+   295
+  ],
+  [
+   "apoiar",
+   295,
+   309
+  ],
+  [
+   "tira",
+   309,
+   315
+  ],
+  [
+   "um",
+   315,
+   319
+  ],
+  [
+   "ponto.",
+   319,
+   329
+  ],
+  [
+   "Pesquisadores",
+   346,
+   360
+  ],
+  [
+   "fizeram",
+   360,
+   374
+  ],
+  [
+   "isso",
+   374,
+   382
+  ],
+  [
+   "com",
+   382,
+   388
+  ],
+  [
+   "mais",
+   388,
+   397
+  ],
+  [
+   "de",
+   397,
+   402
+  ],
+  [
+   "quatro",
+   402,
+   414
+  ],
+  [
+   "mil",
+   414,
+   422
+  ],
+  [
+   "pessoas,",
+   422,
+   439
+  ],
+  [
+   "de",
+   451,
+   457
+  ],
+  [
+   "quarenta",
+   457,
+   463
+  ],
+  [
+   "e",
+   463,
+   470
+  ],
+  [
+   "seis",
+   470,
+   477
+  ],
+  [
+   "a",
+   477,
+   482
+  ],
+  [
+   "setenta",
+   482,
+   487
+  ],
+  [
+   "e",
+   487,
+   492
+  ],
+  [
+   "cinco",
+   492,
+   497
+  ],
+  [
+   "anos.",
+   497,
+   517
+  ],
+  [
+   "Quem",
+   537,
+   541
+  ],
+  [
+   "tinha",
+   541,
+   551
+  ],
+  [
+   "nota",
+   551,
+   559
+  ],
+  [
+   "alta",
+   559,
+   571
+  ],
+  [
+   "morreu",
+   571,
+   583
+  ],
+  [
+   "menos",
+   583,
+   595
+  ],
+  [
+   "nos",
+   595,
+   602
+  ],
+  [
+   "doze",
+   602,
+   613
+  ],
+  [
+   "anos",
+   613,
+   620
+  ],
+  [
+   "seguintes.",
+   620,
+   642
+  ],
+  [
+   "É",
+   656,
+   661
+  ],
+  [
+   "uma",
+   661,
+   665
+  ],
+  [
+   "ligação,",
+   665,
+   682
+  ],
+  [
+   "não",
+   691,
+   699
+  ],
+  [
+   "uma",
+   699,
+   708
+  ],
+  [
+   "sentença!",
+   708,
+   731
+  ],
+  [
+   "A",
+   749,
+   751
+  ],
+  [
+   "nota",
+   751,
+   757
+  ],
+  [
+   "foi",
+   757,
+   764
+  ],
+  [
+   "baixa?",
+   764,
+   779
+  ],
+  [
+   "Ela",
+   791,
+   794
+  ],
+  [
+   "melhora!",
+   794,
+   811
+  ],
+  [
+   "Treine",
+   811,
+   838
+  ],
+  [
+   "sentar",
+   838,
+   853
+  ],
+  [
+   "e",
+   853,
+   856
+  ],
+  [
+   "levantar",
+   856,
+   869
+  ],
+  [
+   "do",
+   869,
+   873
+  ],
+  [
+   "sofá,",
+   873,
+   886
+  ],
+  [
+   "dez",
+   886,
+   896
+  ],
+  [
+   "vezes.",
+   896,
+   913
+  ],
+  [
+   "E",
+   932,
+   934
+  ],
+  [
+   "fique",
+   934,
+   939
+  ],
+  [
+   "num",
+   939,
+   943
+  ],
+  [
+   "pé",
+   943,
+   949
+  ],
+  [
+   "só,",
+   949,
+   958
+  ],
+  [
+   "trinta",
+   958,
+   977
+  ],
+  [
+   "segundos",
+   977,
+   990
+  ],
+  [
+   "de",
+   990,
+   996
+  ],
+  [
+   "cada",
+   996,
+   1001
+  ],
+  [
+   "lado,",
+   1001,
+   1013
+  ],
+  [
+   "perto",
+   1013,
+   1024
+  ],
+  [
+   "da",
+   1024,
+   1031
+  ],
+  [
+   "parede.",
+   1031,
+   1048
+  ],
+  [
+   "Tem",
+   1062,
+   1065
+  ],
+  [
+   "dor",
+   1065,
+   1070
+  ],
+  [
+   "no",
+   1070,
+   1074
+  ],
+  [
+   "joelho,",
+   1074,
+   1090
+  ],
+  [
+   "no",
+   1092,
+   1094
+  ],
+  [
+   "quadril",
+   1094,
+   1109
+  ],
+  [
+   "ou",
+   1109,
+   1113
+  ],
+  [
+   "medo",
+   1113,
+   1120
+  ],
+  [
+   "de",
+   1120,
+   1125
+  ],
+  [
+   "cair?",
+   1125,
+   1136
+  ],
+  [
+   "Não",
+   1151,
+   1158
+  ],
+  [
+   "faça",
+   1158,
+   1171
+  ],
+  [
+   "sozinho.",
+   1171,
+   1188
+  ],
+  [
+   "Comente",
+   1203,
+   1218
+  ],
+  [
+   "a",
+   1218,
+   1222
+  ],
+  [
+   "sua",
+   1222,
+   1228
+  ],
+  [
+   "nota!",
+   1228,
+   1243
+  ],
+  [
+   "E",
+   1243,
+   1265
+  ],
+  [
+   "suba",
+   1265,
+   1278
+  ],
+  [
+   "ela",
+   1278,
+   1284
+  ],
+  [
+   "com",
+   1284,
+   1289
+  ],
+  [
+   "o",
+   1289,
+   1292
+  ],
+  [
+   "ebook",
+   1292,
+   1300
+  ],
+  [
+   "Trinta",
+   1300,
+   1313
+  ],
+  [
+   "Dias",
+   1313,
+   1327
+  ],
+  [
+   "Contra",
+   1327,
+   1336
+  ],
+  [
+   "o",
+   1336,
+   1339
+  ],
+  [
+   "Sofá,",
+   1339,
+   1352
+  ],
+  [
+   "no",
+   1358,
+   1361
+  ],
+  [
+   "link",
+   1361,
+   1372
+  ],
+  [
+   "da",
+   1372,
+   1378
+  ],
+  [
+   "bio.",
+   1378,
+   1386
+  ]
+ ]
+}

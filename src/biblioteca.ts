@@ -57,6 +57,19 @@ const sentada = (): PoseLado => ({ quadril: [-196, -218], tronco: 104, pescoco: 
 const errCalcanhar = (t: number): PoseLado => { const p = agachamento(t); return { ...p, quadril: [p.quadril[0] + 60 * t, p.quadril[1] - 14 * t], mao: [p.mao[0] + 60 * t, p.mao[1] - 14 * t], tornozelo: [4 * t, -26 - 44 * t], pe: 38 * t }; };
 const errTronco = (t: number): PoseLado => { const p = agachamento(t), tr = mix(88, 18, t), q = p.quadril, o = ombro(q, tr); return { ...p, tronco: tr, mao: soma(o, [mix(34, 90, t), mix(206, 178, t)]), cabeca: 14 * t }; };
 
+const elefante = (t: number, l: number): PoseLado => troca({ quadril: [mix(0, 14, t), -318], tronco: -32, pescoco: -6, tornozelo: [0, -26], pe: 0, tornozeloL: mixP([0, -28], [-58, -52], t), peL: mix(0, 34, t), mao: [214, -16], maoL: [232, -20], cotovelo: 1 }, l);
+const sentadaBase = (): PoseLado => ({ quadril: [-196, -218], tronco: 90, tornozelo: [-22, -26], pe: 0, mao: [-150, -236], cotovelo: 1 });
+const sentadaMarcha = (t: number, l: number): PoseLado => troca({ ...sentadaBase(), tornozelo: mixP([-22, -26], [-34, -136], t), pe: mix(0, 8, t), tornozeloL: [-12, -30], peL: 0, maoL: [-140, -240] }, l);
+const sentadaEstica = (t: number, l: number): PoseLado => troca({ ...sentadaBase(), tornozelo: mixP([-22, -26], [126, -212], t), pe: mix(0, -70, t), tornozeloL: [-12, -30], peL: 0, maoL: [-140, -240] }, l);
+const afundoSofa = (t: number): PoseLado => ({ quadril: [mix(24, -14, t), mix(-318, -204, t)], tronco: mix(88, 78, t), tornozelo: [96, -26], pe: 0, tornozeloL: [-206, -196], peL: 74, mao: [mix(90, 72, t), mix(-330, -226, t)], cotovelo: 1 });
+const aviao = (t: number): PoseLado => { const q: P = [mix(0, -26, t), mix(-350, -344, t)], tr = mix(90, 14, t); return { quadril: q, tronco: tr, tornozelo: pe0, pe: 0, tornozeloL: mixP([12, -30], [-330, -352], t), peL: mix(0, 82, t), mao: soma(ombro(q, tr), [mix(14, 60, t), mix(212, 190, t)]), cabeca: mix(0, -30, t) }; };
+const misto = (a: PoseLado, b: PoseLado, t: number): PoseLado => ({ quadril: mixP(a.quadril, b.quadril, t), tronco: mix(a.tronco, b.tronco, t), tornozelo: mixP(a.tornozelo, b.tornozelo, t), pe: mix(a.pe, b.pe, t), mao: mixP(a.mao, b.mao, t), cabeca: mix(a.cabeca ?? 0, b.cabeca ?? 0, t), cotovelo: 1 });
+const agachadaMao: PoseLado = { quadril: [170, -190], tronco: 18, tornozelo: [286, -36], pe: 24, mao: [498, -16], cabeca: -20, cotovelo: 1 };
+const burpee = (t: number): PoseLado => { const pe = { ...emPe(), quadril: [286, -350] as P, tornozelo: [286, -26] as P, mao: solta([286, -350], 90) }; return t < 0.5 ? misto(pe, agachadaMao, t * 2) : misto(agachadaMao, prancha(0), t * 2 - 1); };
+const panturrilhaUni = (t: number): PoseLado => ({ ...panturrilha(t), tornozeloL: [-84 + 6 * t, -190 - 40 * t], peL: 60, mao: [148, -490 - 40 * t], maoL: solta([6 * t, -350 - 40 * t], 90) });
+const tesoura = (t: number, l: number): PoseLado => { const q: P = [200, -54]; return troca({ quadril: q, tronco: 180, pescoco: -8, tornozelo: pol(q, 322, mix(14, 44, t)), pe: -92, tornozeloL: pol(q, 322, mix(44, 14, t)), peL: -92, mao: [196, -20], cotovelo: -1 }, l); };
+const naParede = (): PoseLado => ({ ...emPe(), tornozelo: [18, -26], mao: solta([0, -350], 90, 20) });
+
 const F: Musculo[] = ["triceps", "peito"], A: Musculo[] = ["quadriceps", "gluteo"], B: Musculo[] = ["abdomen"];
 export const EX: Record<string, Exercicio> = {
   emPe: { nome: "EM PÉ", pose: emPe, x: 540, e: 1.02, ac: [], parado: true, humor: "feliz" },
@@ -105,6 +118,19 @@ export const EX: Record<string, Exercicio> = {
   crianca: { nome: "POSTURA DA CRIANÇA", pose: crianca, x: 270, e: 1.25, ac: ["costas"], parado: true, humor: "pisca" },
   flexorQuadril: { nome: "ALONGAR O QUADRIL", pose: flexorQuadril, x: 560, e: 1.14, ac: ["quadriceps"], ciclo: 120 },
   deitada: { nome: "DESCANSO", pose: deitada, x: 290, e: 1.16, ac: [], parado: true, humor: "pisca" },
+  elefante: { nome: "ELEFANTE", pose: elefante, x: 470, e: 1.12, ac: ["posterior", "costas"], ciclo: 60 },
+  sentadaMarcha: { nome: "MARCHA SENTADA", pose: sentadaMarcha, x: 640, e: 1.0, ac: ["quadriceps", "abdomen"], sofa: "tras", ciclo: 44, humor: "feliz" },
+  sentadaEstica: { nome: "ESTICAR A PERNA", pose: sentadaEstica, x: 640, e: 1.0, ac: ["quadriceps"], sofa: "tras", ciclo: 66 },
+  afundoSofa: { nome: "AFUNDO NO SOFÁ", pose: afundoSofa, x: 600, e: 1.0, ac: A, sofa: "tras", ciclo: 70 },
+  aviao: { nome: "AVIÃO", pose: aviao, x: 540, e: 1.02, ac: ["posterior", "gluteo"], ciclo: 84 },
+  burpee: { nome: "BURPEE SEM PULO", pose: burpee, x: 200, e: 1.0, ac: ["quadriceps", "peito", "abdomen"], ciclo: 96 },
+  panturrilhaUni: { nome: "UM PÉ POR VEZ", pose: panturrilhaUni, x: 540, e: 1.02, ac: ["panturrilha"], parede: 150 },
+  panturrilhaCurta: { nome: "QUICANDO", pose: (t) => panturrilha(t * 0.4), x: 540, e: 1.02, ac: [], ciclo: 16, humor: "susto" },
+  tesoura: { nome: "TESOURA", pose: tesoura, x: 270, e: 1.16, ac: B, ciclo: 36 },
+  ponteCurta: { nome: "SUBIDA CURTA", pose: (t) => ponteBase(mix(0, 11, t)), x: 370, e: 1.22, ac: [], humor: "susto", ciclo: 30 },
+  abdominalPescoco: { nome: "PUXA O PESCOÇO", pose: (t) => ({ ...abdominal(t * 0.6), pescoco: mix(0, -46, t), mao: mixP([-104, -96], [-84, -222], t), cotovelo: 1 }), x: 370, e: 1.22, ac: [], humor: "susto", ciclo: 34 },
+  agachaPulsa: { nome: "AGACHA E PULSA", pose: (t) => agachamento(mix(0.72, 1, t)), x: 560, e: 1.02, ac: A, ciclo: 24, humor: "forca" },
+  naParede: { nome: "NA PAREDE", pose: naParede, x: 480, e: 1.02, ac: ["abdomen"], parede: -72, parado: true, humor: "foco" },
   polichinelo: { nome: "POLICHINELO", frente: (t) => ({ braco: mix(14, 158, t), abre: mix(0, 92, t), pulo: Math.sin(Math.PI * t) * 26 }), x: 540, e: 0.98, ac: [], ciclo: 24 },
   lateral: { nome: "ELEVAÇÃO LATERAL", frente: (t) => ({ braco: mix(12, 84, t), abre: 8, item: "garrafa" }), x: 540, e: 1.0, ac: ["ombro"] },
 };

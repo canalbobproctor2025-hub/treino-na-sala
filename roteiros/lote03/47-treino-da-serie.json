@@ -1,0 +1,442 @@
+{
+ "nome": "treino-da-serie",
+ "capa": {
+  "selo": "NO SOFÁ",
+  "l1": "TREINE VENDO",
+  "l2": "A SUA SÉRIE",
+  "fundo": "coral",
+  "ex": "sentada"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Não vou mandar você desligar a série. Vou transformar ela em treino!",
+   "ex": "sentada",
+   "top": "NÃO DESLIGUE",
+   "balao": "Te amo, Nina",
+   "bem": "desligar"
+  },
+  {
+   "t": "ex",
+   "n": "Na abertura, marche até ela acabar.",
+   "ex": "marcha",
+   "top": "NA ABERTURA",
+   "nota": "marche",
+   "em": "marche"
+  },
+  {
+   "t": "ex",
+   "n": "Alguém gritou? Cinco agachamentos.",
+   "ex": "agachamento",
+   "top": "ALGUÉM GRITOU?",
+   "num": "5 x"
+  },
+  {
+   "t": "ex",
+   "n": "Cena de suspense? Cadeirinha na parede até ela terminar.",
+   "ex": "cadeirinha",
+   "top": "SUSPENSE?",
+   "nota": "cadeirinha",
+   "em": "cadeirinha"
+  },
+  {
+   "t": "ex",
+   "n": "Beijo? Dez pontes. E, no fim do episódio, dez flexões no sofá.",
+   "ex": "ponte",
+   "top": "BEIJO?",
+   "num": "10 x",
+   "ex2": "flexaoSofa",
+   "em2": "flexoes"
+  },
+  {
+   "t": "nina",
+   "n": "Um episódio, um treino. O Sofazão nem desconfiou!",
+   "top": "1 EPISÓDIO = 1 TREINO",
+   "gesto": "vibra",
+   "sofa": "susto",
+   "balao": "Peraí...",
+   "bem": "desconfiou"
+  },
+  {
+   "t": "fim",
+   "n": "Comente a série que você está vendo! E leve o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL É A SUA SÉRIE?"
+  }
+ ],
+ "legenda": "Você sabia que dá pra treinar sem perder o episódio? 📺\n\nAbertura: marcha\nAlguém gritou: 5 agachamentos\nSuspense: cadeirinha até a cena acabar\nBeijo: 10 pontes\nFim do episódio: 10 flexões no sofá\n\nQual série você está vendo? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#serie #treinoemcasa #desafio #sofa #diversao",
+ "tags": "#serie #treinoemcasa #desafio #sofa #diversao",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/47-treino-da-serie.mp3",
+ "inicios": [
+  0,
+  123,
+  194,
+  280,
+  389,
+  534,
+  660
+ ],
+ "total": 906,
+ "palavras": [
+  [
+   "Não",
+   2,
+   7
+  ],
+  [
+   "vou",
+   7,
+   14
+  ],
+  [
+   "mandar",
+   14,
+   21
+  ],
+  [
+   "você",
+   21,
+   30
+  ],
+  [
+   "desligar",
+   30,
+   47
+  ],
+  [
+   "a",
+   47,
+   51
+  ],
+  [
+   "série.",
+   51,
+   61
+  ],
+  [
+   "Vou",
+   70,
+   73
+  ],
+  [
+   "transformar",
+   73,
+   89
+  ],
+  [
+   "ela",
+   89,
+   95
+  ],
+  [
+   "em",
+   95,
+   99
+  ],
+  [
+   "treino!",
+   99,
+   112
+  ],
+  [
+   "Na",
+   128,
+   131
+  ],
+  [
+   "abertura,",
+   131,
+   149
+  ],
+  [
+   "marche",
+   151,
+   159
+  ],
+  [
+   "até",
+   159,
+   166
+  ],
+  [
+   "ela",
+   166,
+   170
+  ],
+  [
+   "acabar.",
+   170,
+   179
+  ],
+  [
+   "Alguém",
+   199,
+   206
+  ],
+  [
+   "gritou?",
+   206,
+   220
+  ],
+  [
+   "Cinco",
+   238,
+   245
+  ],
+  [
+   "agachamentos.",
+   245,
+   263
+  ],
+  [
+   "Cena",
+   285,
+   292
+  ],
+  [
+   "de",
+   292,
+   295
+  ],
+  [
+   "suspense?",
+   295,
+   305
+  ],
+  [
+   "Cadeirinha",
+   325,
+   338
+  ],
+  [
+   "na",
+   338,
+   342
+  ],
+  [
+   "parede",
+   342,
+   355
+  ],
+  [
+   "até",
+   355,
+   360
+  ],
+  [
+   "ela",
+   360,
+   365
+  ],
+  [
+   "terminar.",
+   365,
+   373
+  ],
+  [
+   "Beijo?",
+   393,
+   406
+  ],
+  [
+   "Dez",
+   412,
+   416
+  ],
+  [
+   "pontes.",
+   416,
+   435
+  ],
+  [
+   "E,",
+   448,
+   452
+  ],
+  [
+   "no",
+   452,
+   455
+  ],
+  [
+   "fim",
+   455,
+   461
+  ],
+  [
+   "do",
+   461,
+   466
+  ],
+  [
+   "episódio,",
+   466,
+   478
+  ],
+  [
+   "dez",
+   488,
+   491
+  ],
+  [
+   "flexões",
+   491,
+   508
+  ],
+  [
+   "no",
+   508,
+   513
+  ],
+  [
+   "sofá.",
+   513,
+   524
+  ],
+  [
+   "Um",
+   539,
+   541
+  ],
+  [
+   "episódio,",
+   541,
+   554
+  ],
+  [
+   "um",
+   569,
+   572
+  ],
+  [
+   "treino.",
+   572,
+   587
+  ],
+  [
+   "O",
+   600,
+   604
+  ],
+  [
+   "Sofazão",
+   604,
+   617
+  ],
+  [
+   "nem",
+   617,
+   628
+  ],
+  [
+   "desconfiou!",
+   628,
+   650
+  ],
+  [
+   "Comente",
+   665,
+   672
+  ],
+  [
+   "a",
+   672,
+   677
+  ],
+  [
+   "série",
+   677,
+   683
+  ],
+  [
+   "que",
+   683,
+   688
+  ],
+  [
+   "você",
+   688,
+   695
+  ],
+  [
+   "está",
+   695,
+   703
+  ],
+  [
+   "vendo!",
+   703,
+   716
+  ],
+  [
+   "E",
+   733,
+   740
+  ],
+  [
+   "leve",
+   740,
+   746
+  ],
+  [
+   "o",
+   746,
+   752
+  ],
+  [
+   "ebook",
+   752,
+   765
+  ],
+  [
+   "Trinta",
+   765,
+   778
+  ],
+  [
+   "Dias",
+   778,
+   794
+  ],
+  [
+   "Contra",
+   794,
+   805
+  ],
+  [
+   "o",
+   805,
+   810
+  ],
+  [
+   "Sofá,",
+   810,
+   825
+  ],
+  [
+   "no",
+   831,
+   835
+  ],
+  [
+   "link",
+   835,
+   843
+  ],
+  [
+   "da",
+   843,
+   849
+  ],
+  [
+   "bio.",
+   849,
+   857
+  ]
+ ]
+}

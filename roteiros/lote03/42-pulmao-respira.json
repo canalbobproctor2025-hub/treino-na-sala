@@ -1,0 +1,549 @@
+{
+ "nome": "pulmao-respira",
+ "capa": {
+  "selo": "O PULMÃO FALA",
+  "l1": "VOCÊ PRENDE",
+  "l2": "O AR?",
+  "fundo": "petroleo",
+  "parte": "pulmao",
+  "humor": "bravo"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ei! Por que você me prende toda vez que faz força?",
+   "parte": "pulmao",
+   "humor": "bravo",
+   "top": "ME SOLTE!",
+   "balao": "Cadê o ar?",
+   "bem": "prende"
+  },
+  {
+   "t": "ex",
+   "n": "Olha você na prancha, vermelho feito um tomate. Respire!",
+   "ex": "prancha",
+   "top": "FEITO TOMATE",
+   "marca": "erro",
+   "nota": "respire!",
+   "em": "respire"
+  },
+  {
+   "t": "parte",
+   "n": "Quando você tranca o ar com força, a pressão sobe. E o coração não gosta nada disso.",
+   "parte": "pulmao",
+   "humor": "triste",
+   "top": "A PRESSÃO SOBE",
+   "sofa": "susto",
+   "balao": "Eita!",
+   "bem": "pressao"
+  },
+  {
+   "t": "ex",
+   "n": "É simples: puxe o ar descendo e solte subindo.",
+   "ex": "agachamento",
+   "top": "DESCE: PUXA",
+   "nota": "sobe: solta",
+   "em": "solte",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Na flexão, igual: puxe o ar na descida e solte quando empurra.",
+   "ex": "flexaoSofa",
+   "top": "NA FLEXÃO",
+   "nota": "solte ao empurrar",
+   "em": "solte",
+   "marca": "certo"
+  },
+  {
+   "t": "parte",
+   "n": "Esqueceu a regra? Conte as repetições em voz alta. Falando, você não me prende!",
+   "parte": "pulmao",
+   "humor": "feliz",
+   "top": "CONTE EM VOZ ALTA",
+   "balao": "Um, dois, três!",
+   "bem": "conte"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem vira tomate! E respire com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO TOMATE"
+  }
+ ],
+ "legenda": "Você sabia que prender o ar fazendo força eleva a pressão naquele momento? 🫁\n\nRegra simples:\nPuxe o ar na parte fácil.\nSolte na parte difícil.\nNa prancha, respire o tempo todo.\n\nTruque: conte as repetições em voz alta. Tem pressão alta ou problema no coração? Fale com seu médico antes de treinar.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#respiracao #treinoemcasa #pulmao #errosnotreino #vocesabia",
+ "tags": "#respiracao #treinoemcasa #pulmao #errosnotreino #vocesabia",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/42-pulmao-respira.mp3",
+ "inicios": [
+  0,
+  107,
+  226,
+  434,
+  549,
+  691,
+  875
+ ],
+ "total": 1112,
+ "palavras": [
+  [
+   "Ei!",
+   2,
+   9
+  ],
+  [
+   "Por",
+   20,
+   28
+  ],
+  [
+   "que",
+   28,
+   31
+  ],
+  [
+   "você",
+   31,
+   37
+  ],
+  [
+   "me",
+   37,
+   41
+  ],
+  [
+   "prende",
+   41,
+   49
+  ],
+  [
+   "toda",
+   49,
+   53
+  ],
+  [
+   "vez",
+   53,
+   62
+  ],
+  [
+   "que",
+   62,
+   67
+  ],
+  [
+   "faz",
+   67,
+   74
+  ],
+  [
+   "força?",
+   74,
+   88
+  ],
+  [
+   "Olha",
+   111,
+   115
+  ],
+  [
+   "você",
+   115,
+   121
+  ],
+  [
+   "na",
+   121,
+   124
+  ],
+  [
+   "prancha,",
+   124,
+   140
+  ],
+  [
+   "vermelho",
+   147,
+   161
+  ],
+  [
+   "feito",
+   161,
+   167
+  ],
+  [
+   "um",
+   167,
+   172
+  ],
+  [
+   "tomate.",
+   172,
+   187
+  ],
+  [
+   "Respire!",
+   194,
+   214
+  ],
+  [
+   "Quando",
+   231,
+   235
+  ],
+  [
+   "você",
+   235,
+   244
+  ],
+  [
+   "tranca",
+   244,
+   256
+  ],
+  [
+   "o",
+   256,
+   261
+  ],
+  [
+   "ar",
+   261,
+   265
+  ],
+  [
+   "com",
+   265,
+   271
+  ],
+  [
+   "força,",
+   271,
+   286
+  ],
+  [
+   "a",
+   299,
+   301
+  ],
+  [
+   "pressão",
+   301,
+   312
+  ],
+  [
+   "sobe.",
+   312,
+   332
+  ],
+  [
+   "E",
+   349,
+   353
+  ],
+  [
+   "o",
+   353,
+   356
+  ],
+  [
+   "coração",
+   356,
+   372
+  ],
+  [
+   "não",
+   372,
+   380
+  ],
+  [
+   "gosta",
+   380,
+   392
+  ],
+  [
+   "nada",
+   392,
+   406
+  ],
+  [
+   "disso.",
+   406,
+   421
+  ],
+  [
+   "É",
+   439,
+   442
+  ],
+  [
+   "simples:",
+   442,
+   457
+  ],
+  [
+   "puxe",
+   472,
+   478
+  ],
+  [
+   "o",
+   478,
+   479
+  ],
+  [
+   "ar",
+   479,
+   483
+  ],
+  [
+   "descendo",
+   483,
+   503
+  ],
+  [
+   "e",
+   503,
+   511
+  ],
+  [
+   "solte",
+   511,
+   523
+  ],
+  [
+   "subindo.",
+   523,
+   538
+  ],
+  [
+   "Na",
+   553,
+   555
+  ],
+  [
+   "flexão,",
+   555,
+   572
+  ],
+  [
+   "igual:",
+   577,
+   587
+  ],
+  [
+   "puxe",
+   604,
+   611
+  ],
+  [
+   "o",
+   611,
+   613
+  ],
+  [
+   "ar",
+   613,
+   617
+  ],
+  [
+   "na",
+   617,
+   620
+  ],
+  [
+   "descida",
+   620,
+   637
+  ],
+  [
+   "e",
+   637,
+   646
+  ],
+  [
+   "solte",
+   646,
+   660
+  ],
+  [
+   "quando",
+   660,
+   665
+  ],
+  [
+   "empurra.",
+   665,
+   680
+  ],
+  [
+   "Esqueceu",
+   696,
+   709
+  ],
+  [
+   "a",
+   709,
+   713
+  ],
+  [
+   "regra?",
+   713,
+   730
+  ],
+  [
+   "Conte",
+   746,
+   754
+  ],
+  [
+   "as",
+   754,
+   757
+  ],
+  [
+   "repetições",
+   757,
+   770
+  ],
+  [
+   "em",
+   770,
+   778
+  ],
+  [
+   "voz",
+   778,
+   782
+  ],
+  [
+   "alta.",
+   782,
+   793
+  ],
+  [
+   "Falando,",
+   813,
+   830
+  ],
+  [
+   "você",
+   832,
+   841
+  ],
+  [
+   "não",
+   841,
+   844
+  ],
+  [
+   "me",
+   844,
+   848
+  ],
+  [
+   "prende!",
+   848,
+   864
+  ],
+  [
+   "Mande",
+   879,
+   889
+  ],
+  [
+   "pra",
+   889,
+   894
+  ],
+  [
+   "quem",
+   894,
+   899
+  ],
+  [
+   "vira",
+   899,
+   908
+  ],
+  [
+   "tomate!",
+   908,
+   929
+  ],
+  [
+   "E",
+   940,
+   948
+  ],
+  [
+   "respire",
+   948,
+   961
+  ],
+  [
+   "com",
+   961,
+   965
+  ],
+  [
+   "o",
+   965,
+   968
+  ],
+  [
+   "ebook",
+   968,
+   979
+  ],
+  [
+   "Trinta",
+   979,
+   990
+  ],
+  [
+   "Dias",
+   990,
+   1003
+  ],
+  [
+   "Contra",
+   1003,
+   1013
+  ],
+  [
+   "o",
+   1013,
+   1018
+  ],
+  [
+   "Sofá,",
+   1018,
+   1031
+  ],
+  [
+   "no",
+   1037,
+   1041
+  ],
+  [
+   "link",
+   1041,
+   1051
+  ],
+  [
+   "da",
+   1051,
+   1056
+  ],
+  [
+   "bio.",
+   1056,
+   1064
+  ]
+ ]
+}

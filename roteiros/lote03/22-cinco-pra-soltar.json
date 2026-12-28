@@ -1,0 +1,474 @@
+{
+ "nome": "cinco-pra-soltar",
+ "capa": {
+  "selo": "ANTES DO TREINO",
+  "l1": "SOLTE O CORPO",
+  "l2": "EM 3 MINUTOS",
+  "fundo": "coral",
+  "ex": "elefante"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você treina com o corpo duro assim? Solte tudo em três minutos!",
+   "ex": "errTronco",
+   "top": "CORPO DURO?",
+   "marca": "erro",
+   "sofa": "folgado",
+   "balao": "Eu sou macio",
+   "bem": "duro"
+  },
+  {
+   "t": "ex",
+   "n": "Um: marche, subindo cada vez mais o joelho.",
+   "ex": "marcha",
+   "top": "1. MARCHA",
+   "num": "40 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: elefante. Mãos no chão, trocando os joelhos.",
+   "ex": "elefante",
+   "top": "2. ELEFANTE",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Três: um joelho no chão e o quadril pra frente, devagar.",
+   "ex": "flexorQuadril",
+   "top": "3. QUADRIL",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: quatro apoios, esticando braço e perna contrários.",
+   "ex": "passaro",
+   "top": "4. QUATRO APOIOS",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco: agache leve, cinco vezes. Pronto, agora pode treinar!",
+   "ex": "agachamento",
+   "top": "5. AGACHAMENTO LEVE",
+   "num": "5 x",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra usar antes de todo treino! E o treino está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE O AQUECIMENTO"
+  }
+ ],
+ "legenda": "Você sabia que aquecer com movimento prepara melhor do que ficar parado esticando? 🔥\n\n1. Marcha: 40 segundos\n2. Elefante: 8 de cada lado\n3. Quadril pra frente: 6 de cada lado\n4. Quatro apoios: 6 de cada lado\n5. Agachamento leve: 5\n\nUns 3 minutos e está pronto.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#aquecimento #mobilidade #treinoemcasa #antesdotreino #exercicioemcasa",
+ "tags": "#aquecimento #mobilidade #treinoemcasa #antesdotreino #exercicioemcasa",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/22-cinco-pra-soltar.mp3",
+ "inicios": [
+  0,
+  131,
+  227,
+  352,
+  467,
+  598,
+  758
+ ],
+ "total": 1008,
+ "palavras": [
+  [
+   "Você",
+   2,
+   7
+  ],
+  [
+   "treina",
+   7,
+   17
+  ],
+  [
+   "com",
+   17,
+   22
+  ],
+  [
+   "o",
+   22,
+   25
+  ],
+  [
+   "corpo",
+   25,
+   32
+  ],
+  [
+   "duro",
+   32,
+   43
+  ],
+  [
+   "assim?",
+   43,
+   52
+  ],
+  [
+   "Solte",
+   62,
+   76
+  ],
+  [
+   "tudo",
+   76,
+   88
+  ],
+  [
+   "em",
+   88,
+   93
+  ],
+  [
+   "três",
+   93,
+   99
+  ],
+  [
+   "minutos!",
+   99,
+   114
+  ],
+  [
+   "Um:",
+   136,
+   142
+  ],
+  [
+   "marche,",
+   147,
+   164
+  ],
+  [
+   "subindo",
+   165,
+   176
+  ],
+  [
+   "cada",
+   176,
+   182
+  ],
+  [
+   "vez",
+   182,
+   192
+  ],
+  [
+   "mais",
+   192,
+   198
+  ],
+  [
+   "o",
+   198,
+   202
+  ],
+  [
+   "joelho.",
+   202,
+   217
+  ],
+  [
+   "Dois:",
+   231,
+   240
+  ],
+  [
+   "elefante.",
+   246,
+   263
+  ],
+  [
+   "Mãos",
+   275,
+   284
+  ],
+  [
+   "no",
+   284,
+   289
+  ],
+  [
+   "chão,",
+   289,
+   301
+  ],
+  [
+   "trocando",
+   304,
+   317
+  ],
+  [
+   "os",
+   317,
+   323
+  ],
+  [
+   "joelhos.",
+   323,
+   336
+  ],
+  [
+   "Três:",
+   356,
+   365
+  ],
+  [
+   "um",
+   382,
+   386
+  ],
+  [
+   "joelho",
+   386,
+   394
+  ],
+  [
+   "no",
+   394,
+   398
+  ],
+  [
+   "chão",
+   398,
+   408
+  ],
+  [
+   "e",
+   408,
+   412
+  ],
+  [
+   "o",
+   412,
+   413
+  ],
+  [
+   "quadril",
+   413,
+   421
+  ],
+  [
+   "pra",
+   421,
+   426
+  ],
+  [
+   "frente,",
+   426,
+   437
+  ],
+  [
+   "devagar.",
+   440,
+   453
+  ],
+  [
+   "Quatro:",
+   472,
+   484
+  ],
+  [
+   "quatro",
+   494,
+   504
+  ],
+  [
+   "apoios,",
+   504,
+   522
+  ],
+  [
+   "esticando",
+   522,
+   540
+  ],
+  [
+   "braço",
+   544,
+   553
+  ],
+  [
+   "e",
+   553,
+   557
+  ],
+  [
+   "perna",
+   557,
+   565
+  ],
+  [
+   "contrários.",
+   565,
+   584
+  ],
+  [
+   "Cinco:",
+   605,
+   619
+  ],
+  [
+   "agache",
+   619,
+   639
+  ],
+  [
+   "leve,",
+   639,
+   653
+  ],
+  [
+   "cinco",
+   659,
+   668
+  ],
+  [
+   "vezes.",
+   668,
+   681
+  ],
+  [
+   "Pronto,",
+   691,
+   700
+  ],
+  [
+   "agora",
+   713,
+   725
+  ],
+  [
+   "pode",
+   725,
+   734
+  ],
+  [
+   "treinar!",
+   734,
+   746
+  ],
+  [
+   "Salve",
+   763,
+   774
+  ],
+  [
+   "pra",
+   774,
+   779
+  ],
+  [
+   "usar",
+   779,
+   786
+  ],
+  [
+   "antes",
+   786,
+   799
+  ],
+  [
+   "de",
+   799,
+   804
+  ],
+  [
+   "todo",
+   804,
+   813
+  ],
+  [
+   "treino!",
+   818,
+   829
+  ],
+  [
+   "E",
+   829,
+   839
+  ],
+  [
+   "o",
+   839,
+   842
+  ],
+  [
+   "treino",
+   842,
+   850
+  ],
+  [
+   "está",
+   850,
+   855
+  ],
+  [
+   "no",
+   855,
+   859
+  ],
+  [
+   "ebook",
+   859,
+   872
+  ],
+  [
+   "Trinta",
+   872,
+   884
+  ],
+  [
+   "Dias",
+   884,
+   899
+  ],
+  [
+   "Contra",
+   899,
+   910
+  ],
+  [
+   "o",
+   910,
+   914
+  ],
+  [
+   "Sofá,",
+   914,
+   927
+  ],
+  [
+   "no",
+   935,
+   938
+  ],
+  [
+   "link",
+   938,
+   946
+  ],
+  [
+   "da",
+   946,
+   952
+  ],
+  [
+   "bio.",
+   952,
+   960
+  ]
+ ]
+}

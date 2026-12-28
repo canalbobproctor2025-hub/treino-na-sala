@@ -1,0 +1,591 @@
+{
+ "nome": "joelho-na-escada",
+ "capa": {
+  "selo": "O JOELHO FALA",
+  "l1": "DÓI NA",
+  "l2": "ESCADA?",
+  "fundo": "azul",
+  "parte": "joelho",
+  "humor": "dor"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Ai! Desceu a escada e eu reclamei? Aqui é o seu joelho de novo!",
+   "parte": "joelho",
+   "humor": "dor",
+   "top": "DÓI NA ESCADA?",
+   "balao": "Sou eu de novo!",
+   "bem": "joelho"
+  },
+  {
+   "t": "parte",
+   "n": "Na descida, a sua coxa funciona como um freio. Se ela é fraca, sobra pra mim.",
+   "parte": "joelho",
+   "humor": "triste",
+   "top": "A COXA É O FREIO",
+   "sofa": "folgado",
+   "balao": "Fica sentado",
+   "bem": "fraca"
+  },
+  {
+   "t": "ex",
+   "n": "Comece sentado: estique a perna, segure três segundos e desça. Dez de cada lado.",
+   "ex": "sentadaEstica",
+   "top": "1. ESTIQUE A PERNA",
+   "num": "10 CADA LADO",
+   "nota": "segure 3 segundos",
+   "em": "segure"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, sente bem devagar, contando até três. Oito vezes.",
+   "ex": "sentarLevantar",
+   "top": "2. SENTE EM 3 SEGUNDOS",
+   "num": "8 x",
+   "ciclo": 100
+  },
+  {
+   "t": "ex",
+   "n": "E a ponte, doze vezes, porque o quadril também ajuda.",
+   "ex": "ponte",
+   "top": "3. PONTE",
+   "num": "12 x"
+  },
+  {
+   "t": "parte",
+   "n": "Só faça o que não dói. Inchou, travou ou a dor não passa? Médico ou fisioterapeuta!",
+   "parte": "joelho",
+   "humor": "bravo",
+   "humor2": "feliz",
+   "em2": "medico",
+   "top": "SEM DOR"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem sofre na escada! O plano completo é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA ALGUÉM"
+  }
+ ],
+ "legenda": "Você sabia que a coxa funciona como um freio quando você desce a escada? 🦵\n\n1. Sentado, estique a perna e segure 3 segundos: 10 de cada lado\n2. Sente no sofá contando até 3: 8\n3. Ponte: 12\n\nFaça só o que não dói. Inchaço, travamento ou dor que não passa: procure um médico ou fisioterapeuta.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#joelho #escada #quadriceps #treinoemcasa #saude",
+ "tags": "#joelho #escada #quadriceps #treinoemcasa #saude",
+ "tema": 2,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/28-joelho-na-escada.mp3",
+ "inicios": [
+  0,
+  133,
+  303,
+  478,
+  633,
+  745,
+  949
+ ],
+ "total": 1193,
+ "palavras": [
+  [
+   "Ai!",
+   2,
+   11
+  ],
+  [
+   "Desceu",
+   11,
+   21
+  ],
+  [
+   "a",
+   21,
+   25
+  ],
+  [
+   "escada",
+   25,
+   37
+  ],
+  [
+   "e",
+   37,
+   41
+  ],
+  [
+   "eu",
+   41,
+   44
+  ],
+  [
+   "reclamei?",
+   44,
+   62
+  ],
+  [
+   "Aqui",
+   67,
+   74
+  ],
+  [
+   "é",
+   74,
+   77
+  ],
+  [
+   "o",
+   77,
+   79
+  ],
+  [
+   "seu",
+   79,
+   84
+  ],
+  [
+   "joelho",
+   84,
+   97
+  ],
+  [
+   "de",
+   97,
+   102
+  ],
+  [
+   "novo!",
+   102,
+   118
+  ],
+  [
+   "Na",
+   138,
+   140
+  ],
+  [
+   "descida,",
+   140,
+   158
+  ],
+  [
+   "a",
+   164,
+   166
+  ],
+  [
+   "sua",
+   166,
+   170
+  ],
+  [
+   "coxa",
+   170,
+   182
+  ],
+  [
+   "funciona",
+   182,
+   191
+  ],
+  [
+   "como",
+   191,
+   201
+  ],
+  [
+   "um",
+   201,
+   205
+  ],
+  [
+   "freio.",
+   205,
+   218
+  ],
+  [
+   "Se",
+   230,
+   238
+  ],
+  [
+   "ela",
+   238,
+   242
+  ],
+  [
+   "é",
+   242,
+   246
+  ],
+  [
+   "fraca,",
+   246,
+   260
+  ],
+  [
+   "sobra",
+   271,
+   282
+  ],
+  [
+   "pra",
+   282,
+   287
+  ],
+  [
+   "mim.",
+   287,
+   292
+  ],
+  [
+   "Comece",
+   307,
+   316
+  ],
+  [
+   "sentado:",
+   316,
+   336
+  ],
+  [
+   "estique",
+   346,
+   354
+  ],
+  [
+   "a",
+   354,
+   359
+  ],
+  [
+   "perna,",
+   359,
+   370
+  ],
+  [
+   "segure",
+   374,
+   383
+  ],
+  [
+   "três",
+   383,
+   395
+  ],
+  [
+   "segundos",
+   395,
+   409
+  ],
+  [
+   "e",
+   409,
+   417
+  ],
+  [
+   "desça.",
+   417,
+   428
+  ],
+  [
+   "Dez",
+   440,
+   447
+  ],
+  [
+   "de",
+   447,
+   450
+  ],
+  [
+   "cada",
+   450,
+   454
+  ],
+  [
+   "lado.",
+   454,
+   466
+  ],
+  [
+   "Depois,",
+   483,
+   496
+  ],
+  [
+   "sente",
+   504,
+   511
+  ],
+  [
+   "bem",
+   511,
+   520
+  ],
+  [
+   "devagar,",
+   520,
+   534
+  ],
+  [
+   "contando",
+   543,
+   557
+  ],
+  [
+   "até",
+   557,
+   563
+  ],
+  [
+   "três.",
+   563,
+   582
+  ],
+  [
+   "Oito",
+   595,
+   604
+  ],
+  [
+   "vezes.",
+   604,
+   616
+  ],
+  [
+   "E",
+   638,
+   641
+  ],
+  [
+   "a",
+   641,
+   648
+  ],
+  [
+   "ponte,",
+   648,
+   656
+  ],
+  [
+   "doze",
+   656,
+   674
+  ],
+  [
+   "vezes,",
+   674,
+   685
+  ],
+  [
+   "porque",
+   685,
+   695
+  ],
+  [
+   "o",
+   695,
+   699
+  ],
+  [
+   "quadril",
+   699,
+   708
+  ],
+  [
+   "também",
+   708,
+   716
+  ],
+  [
+   "ajuda.",
+   716,
+   730
+  ],
+  [
+   "Só",
+   749,
+   754
+  ],
+  [
+   "faça",
+   754,
+   764
+  ],
+  [
+   "o",
+   764,
+   766
+  ],
+  [
+   "que",
+   766,
+   769
+  ],
+  [
+   "não",
+   769,
+   773
+  ],
+  [
+   "dói.",
+   773,
+   784
+  ],
+  [
+   "Inchou,",
+   795,
+   812
+  ],
+  [
+   "travou",
+   823,
+   836
+  ],
+  [
+   "ou",
+   836,
+   847
+  ],
+  [
+   "a",
+   847,
+   851
+  ],
+  [
+   "dor",
+   851,
+   853
+  ],
+  [
+   "não",
+   853,
+   858
+  ],
+  [
+   "passa?",
+   858,
+   869
+  ],
+  [
+   "Médico",
+   889,
+   905
+  ],
+  [
+   "ou",
+   905,
+   909
+  ],
+  [
+   "fisioterapeuta!",
+   909,
+   937
+  ],
+  [
+   "Mande",
+   953,
+   961
+  ],
+  [
+   "pra",
+   961,
+   967
+  ],
+  [
+   "quem",
+   967,
+   971
+  ],
+  [
+   "sofre",
+   971,
+   983
+  ],
+  [
+   "na",
+   983,
+   987
+  ],
+  [
+   "escada!",
+   987,
+   1001
+  ],
+  [
+   "O",
+   1010,
+   1015
+  ],
+  [
+   "plano",
+   1015,
+   1021
+  ],
+  [
+   "completo",
+   1021,
+   1034
+  ],
+  [
+   "é",
+   1034,
+   1043
+  ],
+  [
+   "o",
+   1043,
+   1046
+  ],
+  [
+   "ebook",
+   1046,
+   1058
+  ],
+  [
+   "Trinta",
+   1058,
+   1070
+  ],
+  [
+   "Dias",
+   1070,
+   1083
+  ],
+  [
+   "Contra",
+   1083,
+   1091
+  ],
+  [
+   "o",
+   1091,
+   1096
+  ],
+  [
+   "Sofá,",
+   1096,
+   1109
+  ],
+  [
+   "no",
+   1117,
+   1120
+  ],
+  [
+   "link",
+   1120,
+   1130
+  ],
+  [
+   "da",
+   1130,
+   1136
+  ],
+  [
+   "bio.",
+   1136,
+   1145
+  ]
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "nome": "mulher-e-forca",
+ "capa": {
+  "selo": "MITO OU VERDADE",
+  "l1": "FORÇA DEIXA",
+  "l2": "MULHER GRANDE?",
+  "fundo": "coral",
+  "ex": "rosca"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Mulher que treina força fica enorme? Sou mulher, treino, e vou te contar!",
+   "top": "FICA ENORME?",
+   "gesto": "forte",
+   "sofa": "folgado",
+   "balao": "Fica gigante!",
+   "bem": "enorme"
+  },
+  {
+   "t": "parte",
+   "n": "Quem me dera crescer tão fácil! Pra ficar enorme, são anos de treino pesado e muita comida.",
+   "parte": "musculo",
+   "humor": "bravo",
+   "top": "NÃO É DO NADA",
+   "balao": "Quem me dera!",
+   "bem": "facil"
+  },
+  {
+   "t": "lista",
+   "n": "O que costuma vir antes: força no dia a dia, firmeza e disposição.",
+   "top": "O QUE VEM ANTES",
+   "itens": [
+    "Força no dia a dia",
+    "Firmeza",
+    "Disposição"
+   ],
+   "ems": [
+    "forca",
+    "firmeza",
+    "disposicao"
+   ],
+   "sofa": "susto"
+  },
+  {
+   "t": "parte",
+   "n": "E eu ganho junto! Músculo puxando é um bom motivo pra eu continuar forte.",
+   "parte": "osso",
+   "humor": "feliz",
+   "top": "O OSSO AGRADECE",
+   "balao": "Eu também!",
+   "bem": "junto"
+  },
+  {
+   "t": "ex",
+   "n": "Então pegue a mochila sem medo. Terra, dez vezes.",
+   "ex": "dobradica",
+   "top": "1. TERRA",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Remada, dez. E agachamento com a mochila, dez.",
+   "ex": "remada",
+   "top": "2. REMADA",
+   "num": "10 x",
+   "ex2": "agachamento",
+   "em2": "agachamento"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra amiga que tem medo de peso! O ebook Trinta Dias Contra o Sofá está no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA AMIGA"
+  }
+ ],
+ "legenda": "Você sabia que ninguém fica enorme do nada treinando força? 🏋️‍♀️\n\nIsso pede anos de treino pesado e muita comida. O que costuma vir antes é força pro dia a dia, e os ossos também gostam do estímulo.\n\nCom mochila, 3 voltas:\n1. Terra: 10\n2. Remada: 10\n3. Agachamento: 10\n\nMarca a amiga que tem medo de peso 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#mulheresquetreinam #mitoouverdade #treinodeforca #treinoemcasa #forcafeminina",
+ "tags": "#mulheresquetreinam #mitoouverdade #treinodeforca #treinoemcasa #forcafeminina",
+ "tema": 0,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/41-mulher-e-forca.mp3",
+ "inicios": [
+  0,
+  178,
+  384,
+  541,
+  709,
+  832,
+  939
+ ],
+ "total": 1171,
+ "palavras": [
+  [
+   "Mulher",
+   2,
+   8
+  ],
+  [
+   "que",
+   8,
+   13
+  ],
+  [
+   "treina",
+   13,
+   21
+  ],
+  [
+   "força",
+   21,
+   34
+  ],
+  [
+   "fica",
+   34,
+   45
+  ],
+  [
+   "enorme?",
+   45,
+   64
+  ],
+  [
+   "Sou",
+   77,
+   85
+  ],
+  [
+   "mulher,",
+   85,
+   101
+  ],
+  [
+   "treino,",
+   113,
+   128
+  ],
+  [
+   "e",
+   128,
+   138
+  ],
+  [
+   "vou",
+   138,
+   146
+  ],
+  [
+   "te",
+   146,
+   151
+  ],
+  [
+   "contar!",
+   151,
+   161
+  ],
+  [
+   "Quem",
+   182,
+   186
+  ],
+  [
+   "me",
+   186,
+   192
+  ],
+  [
+   "dera",
+   192,
+   198
+  ],
+  [
+   "crescer",
+   198,
+   207
+  ],
+  [
+   "tão",
+   207,
+   218
+  ],
+  [
+   "fácil!",
+   218,
+   236
+  ],
+  [
+   "Pra",
+   251,
+   256
+  ],
+  [
+   "ficar",
+   256,
+   262
+  ],
+  [
+   "enorme,",
+   262,
+   280
+  ],
+  [
+   "são",
+   290,
+   293
+  ],
+  [
+   "anos",
+   293,
+   302
+  ],
+  [
+   "de",
+   302,
+   307
+  ],
+  [
+   "treino",
+   307,
+   314
+  ],
+  [
+   "pesado",
+   314,
+   334
+  ],
+  [
+   "e",
+   334,
+   343
+  ],
+  [
+   "muita",
+   343,
+   355
+  ],
+  [
+   "comida.",
+   355,
+   369
+  ],
+  [
+   "O",
+   389,
+   390
+  ],
+  [
+   "que",
+   390,
+   392
+  ],
+  [
+   "costuma",
+   392,
+   402
+  ],
+  [
+   "vir",
+   402,
+   409
+  ],
+  [
+   "antes:",
+   409,
+   421
+  ],
+  [
+   "força",
+   437,
+   449
+  ],
+  [
+   "no",
+   449,
+   454
+  ],
+  [
+   "dia",
+   454,
+   462
+  ],
+  [
+   "a",
+   462,
+   466
+  ],
+  [
+   "dia,",
+   466,
+   474
+  ],
+  [
+   "firmeza",
+   485,
+   505
+  ],
+  [
+   "e",
+   505,
+   512
+  ],
+  [
+   "disposição.",
+   512,
+   530
+  ],
+  [
+   "E",
+   546,
+   549
+  ],
+  [
+   "eu",
+   549,
+   554
+  ],
+  [
+   "ganho",
+   554,
+   567
+  ],
+  [
+   "junto!",
+   567,
+   578
+  ],
+  [
+   "Músculo",
+   601,
+   612
+  ],
+  [
+   "puxando",
+   612,
+   632
+  ],
+  [
+   "é",
+   632,
+   635
+  ],
+  [
+   "um",
+   635,
+   640
+  ],
+  [
+   "bom",
+   640,
+   645
+  ],
+  [
+   "motivo",
+   645,
+   659
+  ],
+  [
+   "pra",
+   659,
+   665
+  ],
+  [
+   "eu",
+   665,
+   667
+  ],
+  [
+   "continuar",
+   667,
+   676
+  ],
+  [
+   "forte.",
+   676,
+   697
+  ],
+  [
+   "Então",
+   714,
+   718
+  ],
+  [
+   "pegue",
+   718,
+   725
+  ],
+  [
+   "a",
+   725,
+   728
+  ],
+  [
+   "mochila",
+   728,
+   738
+  ],
+  [
+   "sem",
+   738,
+   745
+  ],
+  [
+   "medo.",
+   745,
+   757
+  ],
+  [
+   "Terra,",
+   772,
+   783
+  ],
+  [
+   "dez",
+   794,
+   799
+  ],
+  [
+   "vezes.",
+   799,
+   816
+  ],
+  [
+   "Remada,",
+   836,
+   848
+  ],
+  [
+   "dez.",
+   851,
+   858
+  ],
+  [
+   "E",
+   858,
+   874
+  ],
+  [
+   "agachamento",
+   874,
+   889
+  ],
+  [
+   "com",
+   889,
+   895
+  ],
+  [
+   "a",
+   895,
+   899
+  ],
+  [
+   "mochila,",
+   899,
+   913
+  ],
+  [
+   "dez.",
+   914,
+   923
+  ],
+  [
+   "Mande",
+   944,
+   952
+  ],
+  [
+   "pra",
+   952,
+   956
+  ],
+  [
+   "amiga",
+   956,
+   967
+  ],
+  [
+   "que",
+   967,
+   974
+  ],
+  [
+   "tem",
+   974,
+   979
+  ],
+  [
+   "medo",
+   979,
+   986
+  ],
+  [
+   "de",
+   986,
+   991
+  ],
+  [
+   "peso!",
+   991,
+   1005
+  ],
+  [
+   "O",
+   1017,
+   1021
+  ],
+  [
+   "ebook",
+   1021,
+   1030
+  ],
+  [
+   "Trinta",
+   1030,
+   1042
+  ],
+  [
+   "Dias",
+   1042,
+   1054
+  ],
+  [
+   "Contra",
+   1054,
+   1062
+  ],
+  [
+   "o",
+   1062,
+   1066
+  ],
+  [
+   "Sofá",
+   1066,
+   1079
+  ],
+  [
+   "está",
+   1079,
+   1090
+  ],
+  [
+   "no",
+   1090,
+   1096
+  ],
+  [
+   "link",
+   1096,
+   1108
+  ],
+  [
+   "da",
+   1108,
+   1114
+  ],
+  [
+   "bio.",
+   1114,
+   1122
+  ]
+ ]
+}

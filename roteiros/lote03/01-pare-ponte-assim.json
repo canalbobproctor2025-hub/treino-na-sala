@@ -1,0 +1,608 @@
+{
+ "nome": "pare-ponte-assim",
+ "capa": {
+  "selo": "PARE COM ISSO!",
+  "l1": "PONTE ASSIM",
+  "l2": "NÃO FUNCIONA",
+  "fundo": "coral",
+  "ex": "ponteCurta"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Pare de fazer a ponte assim! Desse jeito, o seu glúteo nem acorda.",
+   "ex": "ponteCurta",
+   "top": "PARE AGORA!",
+   "marca": "erro",
+   "nota": "o glúteo nem acorda",
+   "em": "gluteo"
+  },
+  {
+   "t": "parte",
+   "n": "Eu fico aqui dormindo, e quem trabalha é a lombar. Depois ela reclama, com razão!",
+   "parte": "gluteo",
+   "humor": "sono",
+   "humor2": "bravo",
+   "em2": "lombar",
+   "top": "GLÚTEO DORMINDO",
+   "balao": "Zzz...",
+   "bem": "dormindo"
+  },
+  {
+   "t": "duo",
+   "n": "Erro um: subir só um pouquinho, com pressa. Suba até o corpo fazer uma linha reta.",
+   "a": [
+    "ponteCurta",
+    "RÁPIDO E CURTO"
+   ],
+   "b": [
+    "ponte",
+    "ALTO E APERTADO"
+   ],
+   "top": "ERRO 1",
+   "em2": "suba"
+  },
+  {
+   "t": "ex",
+   "n": "Erro dois: empurrar com a ponta do pé. Empurre o chão com o calcanhar!",
+   "ex": "ponte",
+   "top": "ERRO 2",
+   "nota": "empurre com o calcanhar",
+   "em": "empurre",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Erro três: descer despencando. Segure dois segundos lá em cima e desça devagar.",
+   "ex": "ponte",
+   "top": "ERRO 3",
+   "nota": "segure 2 segundos",
+   "em": "segure",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de doze. Ficou fácil? Faça com uma perna só.",
+   "ex": "ponteUni",
+   "top": "FAÇA ASSIM",
+   "num": "3 x 12"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem faz ponte correndo! O plano está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA ALGUÉM",
+   "balao": "Correndo de mim?"
+  }
+ ],
+ "legenda": "Você sabia que a ponte feita com pressa quase não trabalha o glúteo? 🍑\n\n1. Subida curta: suba até o corpo ficar reto.\n2. Ponta do pé: empurre com o calcanhar.\n3. Descida solta: segure 2 segundos e desça devagar.\n\nComo fazer: 3 séries de 12, dia sim, dia não.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#gluteo #pontedegluteo #treinoemcasa #errosnotreino #exercicioemcasa",
+ "tags": "#gluteo #pontedegluteo #treinoemcasa #errosnotreino #exercicioemcasa",
+ "tema": 0,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/01-pare-ponte-assim.mp3",
+ "inicios": [
+  0,
+  135,
+  313,
+  485,
+  647,
+  829,
+  953
+ ],
+ "total": 1195,
+ "palavras": [
+  [
+   "Pare",
+   0,
+   7
+  ],
+  [
+   "de",
+   7,
+   11
+  ],
+  [
+   "fazer",
+   11,
+   16
+  ],
+  [
+   "a",
+   16,
+   23
+  ],
+  [
+   "ponte",
+   23,
+   34
+  ],
+  [
+   "assim!",
+   34,
+   47
+  ],
+  [
+   "Desse",
+   55,
+   62
+  ],
+  [
+   "jeito,",
+   62,
+   71
+  ],
+  [
+   "o",
+   71,
+   75
+  ],
+  [
+   "seu",
+   81,
+   83
+  ],
+  [
+   "glúteo",
+   83,
+   100
+  ],
+  [
+   "nem",
+   100,
+   104
+  ],
+  [
+   "acorda.",
+   104,
+   126
+  ],
+  [
+   "Eu",
+   139,
+   142
+  ],
+  [
+   "fico",
+   142,
+   151
+  ],
+  [
+   "aqui",
+   151,
+   155
+  ],
+  [
+   "dormindo,",
+   155,
+   172
+  ],
+  [
+   "e",
+   172,
+   181
+  ],
+  [
+   "quem",
+   181,
+   185
+  ],
+  [
+   "trabalha",
+   185,
+   205
+  ],
+  [
+   "é",
+   205,
+   212
+  ],
+  [
+   "a",
+   212,
+   216
+  ],
+  [
+   "lombar.",
+   216,
+   229
+  ],
+  [
+   "Depois",
+   244,
+   253
+  ],
+  [
+   "ela",
+   253,
+   260
+  ],
+  [
+   "reclama,",
+   260,
+   273
+  ],
+  [
+   "com",
+   280,
+   284
+  ],
+  [
+   "razão!",
+   284,
+   302
+  ],
+  [
+   "Erro",
+   322,
+   328
+  ],
+  [
+   "um:",
+   328,
+   345
+  ],
+  [
+   "subir",
+   345,
+   350
+  ],
+  [
+   "só",
+   350,
+   358
+  ],
+  [
+   "um",
+   358,
+   363
+  ],
+  [
+   "pouquinho,",
+   363,
+   375
+  ],
+  [
+   "com",
+   375,
+   382
+  ],
+  [
+   "pressa.",
+   382,
+   403
+  ],
+  [
+   "Suba",
+   410,
+   420
+  ],
+  [
+   "até",
+   420,
+   425
+  ],
+  [
+   "o",
+   425,
+   429
+  ],
+  [
+   "corpo",
+   429,
+   437
+  ],
+  [
+   "fazer",
+   437,
+   446
+  ],
+  [
+   "uma",
+   446,
+   452
+  ],
+  [
+   "linha",
+   452,
+   458
+  ],
+  [
+   "reta.",
+   458,
+   472
+  ],
+  [
+   "Erro",
+   490,
+   497
+  ],
+  [
+   "dois:",
+   497,
+   521
+  ],
+  [
+   "empurrar",
+   521,
+   535
+  ],
+  [
+   "com",
+   535,
+   541
+  ],
+  [
+   "a",
+   541,
+   546
+  ],
+  [
+   "ponta",
+   546,
+   559
+  ],
+  [
+   "do",
+   559,
+   563
+  ],
+  [
+   "pé.",
+   563,
+   571
+  ],
+  [
+   "Empurre",
+   582,
+   599
+  ],
+  [
+   "o",
+   599,
+   602
+  ],
+  [
+   "chão",
+   602,
+   608
+  ],
+  [
+   "com",
+   608,
+   614
+  ],
+  [
+   "o",
+   614,
+   619
+  ],
+  [
+   "calcanhar!",
+   619,
+   634
+  ],
+  [
+   "Erro",
+   651,
+   658
+  ],
+  [
+   "três:",
+   658,
+   682
+  ],
+  [
+   "descer",
+   682,
+   694
+  ],
+  [
+   "despencando.",
+   694,
+   724
+  ],
+  [
+   "Segure",
+   740,
+   751
+  ],
+  [
+   "dois",
+   751,
+   757
+  ],
+  [
+   "segundos",
+   757,
+   770
+  ],
+  [
+   "lá",
+   770,
+   778
+  ],
+  [
+   "em",
+   778,
+   782
+  ],
+  [
+   "cima",
+   782,
+   793
+  ],
+  [
+   "e",
+   793,
+   799
+  ],
+  [
+   "desça",
+   799,
+   805
+  ],
+  [
+   "devagar.",
+   805,
+   817
+  ],
+  [
+   "Três",
+   833,
+   841
+  ],
+  [
+   "séries",
+   841,
+   853
+  ],
+  [
+   "de",
+   853,
+   857
+  ],
+  [
+   "doze.",
+   857,
+   877
+  ],
+  [
+   "Ficou",
+   877,
+   883
+  ],
+  [
+   "fácil?",
+   883,
+   899
+  ],
+  [
+   "Faça",
+   904,
+   912
+  ],
+  [
+   "com",
+   912,
+   917
+  ],
+  [
+   "uma",
+   917,
+   924
+  ],
+  [
+   "perna",
+   924,
+   936
+  ],
+  [
+   "só.",
+   936,
+   944
+  ],
+  [
+   "Mande",
+   958,
+   967
+  ],
+  [
+   "pra",
+   967,
+   973
+  ],
+  [
+   "quem",
+   973,
+   979
+  ],
+  [
+   "faz",
+   979,
+   986
+  ],
+  [
+   "ponte",
+   986,
+   998
+  ],
+  [
+   "correndo!",
+   998,
+   1018
+  ],
+  [
+   "O",
+   1037,
+   1043
+  ],
+  [
+   "plano",
+   1043,
+   1049
+  ],
+  [
+   "está",
+   1049,
+   1056
+  ],
+  [
+   "no",
+   1056,
+   1060
+  ],
+  [
+   "ebook",
+   1060,
+   1068
+  ],
+  [
+   "Trinta",
+   1068,
+   1082
+  ],
+  [
+   "Dias",
+   1082,
+   1093
+  ],
+  [
+   "Contra",
+   1093,
+   1101
+  ],
+  [
+   "o",
+   1101,
+   1105
+  ],
+  [
+   "Sofá,",
+   1105,
+   1117
+  ],
+  [
+   "no",
+   1123,
+   1127
+  ],
+  [
+   "link",
+   1127,
+   1135
+  ],
+  [
+   "da",
+   1135,
+   1140
+  ],
+  [
+   "bio.",
+   1140,
+   1146
+  ]
+ ]
+}

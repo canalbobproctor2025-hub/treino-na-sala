@@ -1,0 +1,555 @@
+{
+ "nome": "pegar-peso-do-chao",
+ "capa": {
+  "selo": "CUIDADO!",
+  "l1": "VOCÊ PEGA",
+  "l2": "PESO ASSIM?",
+  "fundo": "coral",
+  "ex": "errTronco"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Compra pesada no chão, criança pedindo colo. Você pega de qualquer jeito?",
+   "ex": "errTronco",
+   "top": "DE QUALQUER JEITO?",
+   "marca": "erro",
+   "sofa": "folgado",
+   "balao": "Deixa no chão",
+   "bem": "compra"
+  },
+  {
+   "t": "parte",
+   "n": "Eu aguento bastante coisa! Mas prefiro dividir o serviço com as pernas e o quadril.",
+   "parte": "coluna",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "dividir",
+   "top": "DIVIDE COMIGO?",
+   "balao": "Por favor!",
+   "bem": "prefiro"
+  },
+  {
+   "t": "ex",
+   "n": "Chegue perto do peso, dobre o quadril e deixe as costas firmes.",
+   "ex": "dobradica",
+   "top": "CHEGUE PERTO",
+   "nota": "dobre o quadril",
+   "em": "dobre",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Peso colado no corpo, solte o ar e empurre o chão com os pés.",
+   "ex": "dobradica",
+   "top": "EMPURRE O CHÃO",
+   "nota": "peso colado no corpo",
+   "em": "colado",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Treine com a mochila: três séries de dez, aumentando aos poucos.",
+   "ex": "dobradica",
+   "top": "TREINE ISTO",
+   "num": "3 x 10"
+  },
+  {
+   "t": "nina",
+   "n": "Assim, quando a vida pedir força, ela já vai estar lá!",
+   "top": "FORÇA PRA VIDA",
+   "gesto": "forte"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem carrega tudo sozinho! O ebook Trinta Dias Contra o Sofá está no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO FORTÃO"
+  }
+ ],
+ "legenda": "Você sabia que pegar peso do chão também é exercício, e se treina? 📦\n\n1. Chegue perto do peso\n2. Dobre o quadril, costas firmes\n3. Peso colado no corpo\n4. Solte o ar e empurre o chão com os pés\n\nTreine com a mochila: 3 x 10, aumentando aos poucos. Dor forte nas costas? Procure um médico ou fisioterapeuta antes.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#costas #levantamentoterra #treinoemcasa #diaadia #forca",
+ "tags": "#costas #levantamentoterra #treinoemcasa #diaadia #forca",
+ "tema": 3,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/44-pegar-peso-do-chao.mp3",
+ "inicios": [
+  0,
+  136,
+  309,
+  431,
+  552,
+  695,
+  804
+ ],
+ "total": 1043,
+ "palavras": [
+  [
+   "Compra",
+   2,
+   7
+  ],
+  [
+   "pesada",
+   7,
+   23
+  ],
+  [
+   "no",
+   23,
+   29
+  ],
+  [
+   "chão,",
+   29,
+   38
+  ],
+  [
+   "criança",
+   44,
+   53
+  ],
+  [
+   "pedindo",
+   53,
+   64
+  ],
+  [
+   "colo.",
+   64,
+   79
+  ],
+  [
+   "Você",
+   85,
+   94
+  ],
+  [
+   "pega",
+   94,
+   101
+  ],
+  [
+   "de",
+   101,
+   104
+  ],
+  [
+   "qualquer",
+   104,
+   109
+  ],
+  [
+   "jeito?",
+   109,
+   121
+  ],
+  [
+   "Eu",
+   141,
+   143
+  ],
+  [
+   "aguento",
+   143,
+   152
+  ],
+  [
+   "bastante",
+   152,
+   170
+  ],
+  [
+   "coisa!",
+   170,
+   191
+  ],
+  [
+   "Mas",
+   208,
+   212
+  ],
+  [
+   "prefiro",
+   212,
+   224
+  ],
+  [
+   "dividir",
+   224,
+   236
+  ],
+  [
+   "o",
+   236,
+   238
+  ],
+  [
+   "serviço",
+   238,
+   252
+  ],
+  [
+   "com",
+   252,
+   258
+  ],
+  [
+   "as",
+   258,
+   265
+  ],
+  [
+   "pernas",
+   265,
+   277
+  ],
+  [
+   "e",
+   277,
+   283
+  ],
+  [
+   "o",
+   283,
+   286
+  ],
+  [
+   "quadril.",
+   286,
+   296
+  ],
+  [
+   "Chegue",
+   313,
+   319
+  ],
+  [
+   "perto",
+   319,
+   325
+  ],
+  [
+   "do",
+   325,
+   332
+  ],
+  [
+   "peso,",
+   332,
+   341
+  ],
+  [
+   "dobre",
+   348,
+   353
+  ],
+  [
+   "o",
+   353,
+   356
+  ],
+  [
+   "quadril",
+   356,
+   367
+  ],
+  [
+   "e",
+   367,
+   373
+  ],
+  [
+   "deixe",
+   373,
+   382
+  ],
+  [
+   "as",
+   382,
+   387
+  ],
+  [
+   "costas",
+   387,
+   400
+  ],
+  [
+   "firmes.",
+   400,
+   419
+  ],
+  [
+   "Peso",
+   435,
+   439
+  ],
+  [
+   "colado",
+   439,
+   451
+  ],
+  [
+   "no",
+   451,
+   456
+  ],
+  [
+   "corpo,",
+   456,
+   467
+  ],
+  [
+   "solte",
+   475,
+   485
+  ],
+  [
+   "o",
+   485,
+   490
+  ],
+  [
+   "ar",
+   490,
+   494
+  ],
+  [
+   "e",
+   494,
+   499
+  ],
+  [
+   "empurre",
+   499,
+   509
+  ],
+  [
+   "o",
+   509,
+   514
+  ],
+  [
+   "chão",
+   514,
+   518
+  ],
+  [
+   "com",
+   518,
+   524
+  ],
+  [
+   "os",
+   524,
+   529
+  ],
+  [
+   "pés.",
+   529,
+   538
+  ],
+  [
+   "Treine",
+   556,
+   565
+  ],
+  [
+   "com",
+   565,
+   571
+  ],
+  [
+   "a",
+   571,
+   574
+  ],
+  [
+   "mochila:",
+   574,
+   590
+  ],
+  [
+   "três",
+   603,
+   610
+  ],
+  [
+   "séries",
+   610,
+   622
+  ],
+  [
+   "de",
+   622,
+   626
+  ],
+  [
+   "dez,",
+   626,
+   641
+  ],
+  [
+   "aumentando",
+   641,
+   656
+  ],
+  [
+   "aos",
+   656,
+   661
+  ],
+  [
+   "poucos.",
+   661,
+   681
+  ],
+  [
+   "Assim,",
+   699,
+   706
+  ],
+  [
+   "quando",
+   711,
+   714
+  ],
+  [
+   "a",
+   714,
+   719
+  ],
+  [
+   "vida",
+   719,
+   726
+  ],
+  [
+   "pedir",
+   726,
+   734
+  ],
+  [
+   "força,",
+   734,
+   749
+  ],
+  [
+   "ela",
+   757,
+   762
+  ],
+  [
+   "já",
+   762,
+   767
+  ],
+  [
+   "vai",
+   767,
+   775
+  ],
+  [
+   "estar",
+   775,
+   784
+  ],
+  [
+   "lá!",
+   784,
+   794
+  ],
+  [
+   "Mande",
+   808,
+   819
+  ],
+  [
+   "pra",
+   819,
+   824
+  ],
+  [
+   "quem",
+   824,
+   829
+  ],
+  [
+   "carrega",
+   829,
+   842
+  ],
+  [
+   "tudo",
+   842,
+   854
+  ],
+  [
+   "sozinho!",
+   854,
+   877
+  ],
+  [
+   "O",
+   877,
+   892
+  ],
+  [
+   "ebook",
+   892,
+   904
+  ],
+  [
+   "Trinta",
+   904,
+   916
+  ],
+  [
+   "Dias",
+   916,
+   926
+  ],
+  [
+   "Contra",
+   926,
+   934
+  ],
+  [
+   "o",
+   934,
+   938
+  ],
+  [
+   "Sofá",
+   938,
+   952
+  ],
+  [
+   "está",
+   952,
+   964
+  ],
+  [
+   "no",
+   964,
+   970
+  ],
+  [
+   "link",
+   970,
+   979
+  ],
+  [
+   "da",
+   979,
+   986
+  ],
+  [
+   "bio.",
+   986,
+   992
+  ]
+ ]
+}

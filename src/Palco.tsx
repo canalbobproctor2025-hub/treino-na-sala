@@ -30,10 +30,10 @@ export const Palco: React.FC<{ ex: string; f: number; t?: number; ciclo?: number
 };
 
 /** Folha de conferência com todos os exercícios no início e no fim do movimento */
-export const FolhaEx: React.FC = () => {
-  const nomes = Object.keys(EX), W = 400, H = 400, col = 10;
+export const FolhaEx: React.FC<{ so?: string[] }> = ({ so }) => {
+  const nomes = so ?? Object.keys(EX), W = 400, H = 400, col = 10;
   return (
-    <svg width={4000} height={4000} viewBox="0 0 4000 4000" style={{ background: C.creme }}>
+    <svg width={4000} height={so ? 1200 : 4000} viewBox={so ? "0 0 4000 1200" : "0 0 4000 4000"} style={{ background: C.creme }}>
       <DegradesLocal />
       {nomes.map((n, i) => [0, 1].map((t) => {
         const j = i * 2 + t, cx = (j % col) * W, cy = Math.floor(j / col) * H, x = EX[n];

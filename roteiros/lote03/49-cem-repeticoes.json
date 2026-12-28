@@ -1,0 +1,482 @@
+{
+ "nome": "cem-repeticoes",
+ "capa": {
+  "selo": "VOCÊ TERMINA?",
+  "l1": "DESAFIO DAS",
+  "l2": "100",
+  "fundo": "coral",
+  "ex": "escalador"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Cem repetições. Cinco exercícios. Você termina?",
+   "ex": "escalador",
+   "top": "100 REPETIÇÕES",
+   "num": "VOCÊ TERMINA?"
+  },
+  {
+   "t": "ex",
+   "n": "Vinte agachamentos. Faltam oitenta!",
+   "ex": "agachamento",
+   "top": "FALTAM 80",
+   "num": "20 x"
+  },
+  {
+   "t": "ex",
+   "n": "Vinte pontes. Faltam sessenta!",
+   "ex": "ponte",
+   "top": "FALTAM 60",
+   "num": "20 x"
+  },
+  {
+   "t": "ex",
+   "n": "Vinte escaladores, contando cada perna. Faltam quarenta!",
+   "ex": "escalador",
+   "top": "FALTAM 40",
+   "num": "20 x"
+  },
+  {
+   "t": "ex",
+   "n": "Vinte flexões no sofá, em partes se precisar. Só mais vinte!",
+   "ex": "flexaoSofa",
+   "top": "FALTAM 20",
+   "num": "20 x",
+   "balao": "Me deixa!",
+   "bem": "partes"
+  },
+  {
+   "t": "ex",
+   "n": "E vinte pontas do pé. Cem! Você conseguiu!",
+   "ex": "panturrilha",
+   "top": "100!",
+   "num": "20 x",
+   "marca": "certo"
+  },
+  {
+   "t": "nina",
+   "n": "É iniciante? Faça a metade. Cinquenta também é número de campeão!",
+   "top": "INICIANTE? FAÇA 50",
+   "gesto": "vibra",
+   "sofa": "derrotado",
+   "balao": "Perdi de novo",
+   "bem": "campeao"
+  },
+  {
+   "t": "fim",
+   "n": "Comente o seu tempo! E o próximo desafio é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUANTO TEMPO LEVOU?"
+  }
+ ],
+ "legenda": "Você sabia que dividir em blocos deixa 100 repetições bem mais fácil? 💯\n\n20 agachamentos\n20 pontes\n20 escaladores\n20 flexões no sofá\n20 pontas do pé\n\nIniciante? Faça 10 de cada. Pare se perder a postura.\n\nQuanto tempo você levou? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#desafio #100repeticoes #treinoemcasa #corpotodo #exercicioemcasa",
+ "tags": "#desafio #100repeticoes #treinoemcasa #corpotodo #exercicioemcasa",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/49-cem-repeticoes.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   3.0147619999997914
+  ],
+  [
+   3.4647619999996095,
+   5.867233999999826
+  ],
+  [
+   6.317234000000099,
+   8.362790000000132
+  ],
+  [
+   8.81278999999995,
+   12.364807999999812
+  ],
+  [
+   12.814808000000085,
+   17.039842000000135
+  ],
+  [
+   17.489841999999953,
+   20.434716999999637
+  ],
+  [
+   20.88471699999991,
+   25.08884399999988
+  ],
+  [
+   25.5388439999997,
+   31.567029999999704
+  ]
+ ],
+ "inicios": [
+  0,
+  99,
+  185,
+  260,
+  380,
+  520,
+  622,
+  762
+ ],
+ "total": 992,
+ "palavras": [
+  [
+   "Cem",
+   2,
+   9
+  ],
+  [
+   "repetições.",
+   9,
+   28
+  ],
+  [
+   "Cinco",
+   39,
+   47
+  ],
+  [
+   "exercícios.",
+   47,
+   64
+  ],
+  [
+   "Você",
+   68,
+   73
+  ],
+  [
+   "termina?",
+   73,
+   88
+  ],
+  [
+   "Vinte",
+   107,
+   113
+  ],
+  [
+   "agachamentos.",
+   113,
+   134
+  ],
+  [
+   "Faltam",
+   140,
+   154
+  ],
+  [
+   "oitenta!",
+   154,
+   167
+  ],
+  [
+   "Vinte",
+   190,
+   196
+  ],
+  [
+   "pontes.",
+   196,
+   211
+  ],
+  [
+   "Faltam",
+   218,
+   227
+  ],
+  [
+   "sessenta!",
+   227,
+   247
+  ],
+  [
+   "Vinte",
+   266,
+   271
+  ],
+  [
+   "escaladores,",
+   271,
+   288
+  ],
+  [
+   "contando",
+   288,
+   306
+  ],
+  [
+   "cada",
+   306,
+   317
+  ],
+  [
+   "perna.",
+   317,
+   336
+  ],
+  [
+   "Faltam",
+   340,
+   350
+  ],
+  [
+   "quarenta!",
+   350,
+   370
+  ],
+  [
+   "Vinte",
+   385,
+   389
+  ],
+  [
+   "flexões",
+   389,
+   404
+  ],
+  [
+   "no",
+   404,
+   408
+  ],
+  [
+   "sofá,",
+   408,
+   420
+  ],
+  [
+   "em",
+   426,
+   429
+  ],
+  [
+   "partes",
+   429,
+   439
+  ],
+  [
+   "se",
+   439,
+   449
+  ],
+  [
+   "precisar.",
+   449,
+   469
+  ],
+  [
+   "Só",
+   481,
+   485
+  ],
+  [
+   "mais",
+   485,
+   493
+  ],
+  [
+   "vinte!",
+   493,
+   508
+  ],
+  [
+   "E",
+   525,
+   527
+  ],
+  [
+   "vinte",
+   527,
+   533
+  ],
+  [
+   "pontas",
+   533,
+   548
+  ],
+  [
+   "do",
+   548,
+   554
+  ],
+  [
+   "pé.",
+   554,
+   562
+  ],
+  [
+   "Cem!",
+   562,
+   579
+  ],
+  [
+   "Você",
+   579,
+   591
+  ],
+  [
+   "conseguiu!",
+   591,
+   611
+  ],
+  [
+   "É",
+   627,
+   629
+  ],
+  [
+   "iniciante?",
+   629,
+   650
+  ],
+  [
+   "Faça",
+   660,
+   667
+  ],
+  [
+   "a",
+   667,
+   671
+  ],
+  [
+   "metade.",
+   671,
+   684
+  ],
+  [
+   "Cinquenta",
+   695,
+   711
+  ],
+  [
+   "também",
+   711,
+   721
+  ],
+  [
+   "é",
+   721,
+   723
+  ],
+  [
+   "número",
+   723,
+   730
+  ],
+  [
+   "de",
+   730,
+   734
+  ],
+  [
+   "campeão!",
+   734,
+   751
+  ],
+  [
+   "Comente",
+   766,
+   774
+  ],
+  [
+   "o",
+   774,
+   778
+  ],
+  [
+   "seu",
+   778,
+   782
+  ],
+  [
+   "tempo!",
+   782,
+   796
+  ],
+  [
+   "E",
+   796,
+   806
+  ],
+  [
+   "o",
+   806,
+   808
+  ],
+  [
+   "próximo",
+   808,
+   818
+  ],
+  [
+   "desafio",
+   818,
+   840
+  ],
+  [
+   "é",
+   840,
+   844
+  ],
+  [
+   "o",
+   844,
+   846
+  ],
+  [
+   "ebook",
+   846,
+   856
+  ],
+  [
+   "Trinta",
+   856,
+   866
+  ],
+  [
+   "Dias",
+   866,
+   881
+  ],
+  [
+   "Contra",
+   881,
+   890
+  ],
+  [
+   "o",
+   890,
+   896
+  ],
+  [
+   "Sofá,",
+   896,
+   911
+  ],
+  [
+   "no",
+   917,
+   920
+  ],
+  [
+   "link",
+   920,
+   929
+  ],
+  [
+   "da",
+   929,
+   935
+  ],
+  [
+   "bio.",
+   935,
+   943
+  ]
+ ]
+}

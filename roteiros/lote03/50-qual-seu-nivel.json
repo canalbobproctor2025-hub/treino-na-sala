@@ -1,0 +1,589 @@
+{
+ "nome": "qual-seu-nivel",
+ "capa": {
+  "selo": "TESTE RÁPIDO",
+  "l1": "QUAL É O",
+  "l2": "SEU NÍVEL?",
+  "fundo": "petroleo",
+  "ex": "pranchaAlta"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Sofá, tapete ou sala inteira: qual é o seu nível? Descubra em três testes!",
+   "top": "QUAL É O SEU NÍVEL?",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Sofá, claro!",
+   "bem": "nivel"
+  },
+  {
+   "t": "ex",
+   "n": "Teste um: sentar e levantar por trinta segundos. Dez ou mais? Ganhou um ponto!",
+   "ex": "sentarLevantar",
+   "top": "TESTE 1",
+   "num": "10 OU MAIS"
+  },
+  {
+   "t": "ex",
+   "n": "Teste dois: flexão no sofá. Cinco ou mais? Outro ponto!",
+   "ex": "flexaoSofa",
+   "top": "TESTE 2",
+   "num": "5 OU MAIS"
+  },
+  {
+   "t": "ex",
+   "n": "Teste três: prancha. Vinte segundos sem o quadril cair? Mais um!",
+   "ex": "prancha",
+   "top": "TESTE 3",
+   "num": "20 SEGUNDOS"
+  },
+  {
+   "t": "lista",
+   "n": "Zero ou um ponto, nível sofá. Dois, nível tapete. Três, sala inteira!",
+   "top": "O SEU NÍVEL",
+   "itens": [
+    "0 ou 1 ponto: SOFÁ",
+    "2 pontos: TAPETE",
+    "3 pontos: SALA INTEIRA"
+   ],
+   "ems": [
+    "zero",
+    "dois",
+    "tres"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "É uma brincadeira pra saber por onde começar, não uma nota da sua saúde.",
+   "top": "SÓ PRA COMEÇAR",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Comente o seu nível! No ebook Trinta Dias Contra o Sofá tem treino pros três, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "COMENTE O SEU NÍVEL"
+  }
+ ],
+ "legenda": "Você sabia que começar no nível certo ajuda a não desistir? 🎯\n\n1. Sentar e levantar em 30 segundos: 10 ou mais = 1 ponto\n2. Flexão no sofá: 5 ou mais = 1 ponto\n3. Prancha: 20 segundos = 1 ponto\n\n0 ou 1: nível SOFÁ\n2: nível TAPETE\n3: nível SALA INTEIRA\n\nÉ uma brincadeira pra começar, não uma avaliação de saúde.\n\nQual é o seu? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#teste #nivel #treinoemcasa #iniciante #desafio",
+ "tags": "#teste #nivel #treinoemcasa #iniciante #desafio",
+ "tema": 4,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/50-qual-seu-nivel.mp3",
+ "falas": [
+  [
+   0.08,
+   5.366666666666667
+  ],
+  [
+   5.816666666666667,
+   11.133333333333335
+  ],
+  [
+   11.583333333333334,
+   15.966666666666665
+  ],
+  [
+   16.416666666666664,
+   21.966666666666665
+  ],
+  [
+   22.416666666666664,
+   29.0
+  ],
+  [
+   29.45,
+   33.99999999999999
+  ],
+  [
+   34.449999999999996,
+   40.9
+  ]
+ ],
+ "inicios": [
+  0,
+  170,
+  343,
+  488,
+  668,
+  879,
+  1029
+ ],
+ "total": 1272,
+ "palavras": [
+  [
+   "Sofá,",
+   2,
+   14
+  ],
+  [
+   "tapete",
+   15,
+   31
+  ],
+  [
+   "ou",
+   31,
+   40
+  ],
+  [
+   "sala",
+   40,
+   47
+  ],
+  [
+   "inteira:",
+   47,
+   62
+  ],
+  [
+   "qual",
+   75,
+   78
+  ],
+  [
+   "é",
+   78,
+   86
+  ],
+  [
+   "o",
+   86,
+   89
+  ],
+  [
+   "seu",
+   89,
+   93
+  ],
+  [
+   "nível?",
+   93,
+   104
+  ],
+  [
+   "Descubra",
+   104,
+   117
+  ],
+  [
+   "em",
+   117,
+   129
+  ],
+  [
+   "três",
+   129,
+   137
+  ],
+  [
+   "testes!",
+   137,
+   164
+  ],
+  [
+   "Teste",
+   175,
+   179
+  ],
+  [
+   "um:",
+   179,
+   197
+  ],
+  [
+   "sentar",
+   197,
+   211
+  ],
+  [
+   "e",
+   211,
+   215
+  ],
+  [
+   "levantar",
+   215,
+   226
+  ],
+  [
+   "por",
+   226,
+   231
+  ],
+  [
+   "trinta",
+   231,
+   238
+  ],
+  [
+   "segundos.",
+   238,
+   253
+  ],
+  [
+   "Dez",
+   253,
+   268
+  ],
+  [
+   "ou",
+   268,
+   275
+  ],
+  [
+   "mais?",
+   275,
+   283
+  ],
+  [
+   "Ganhou",
+   299,
+   308
+  ],
+  [
+   "um",
+   308,
+   314
+  ],
+  [
+   "ponto!",
+   314,
+   325
+  ],
+  [
+   "Teste",
+   348,
+   353
+  ],
+  [
+   "dois:",
+   353,
+   375
+  ],
+  [
+   "flexão",
+   375,
+   389
+  ],
+  [
+   "no",
+   389,
+   392
+  ],
+  [
+   "sofá.",
+   392,
+   406
+  ],
+  [
+   "Cinco",
+   406,
+   425
+  ],
+  [
+   "ou",
+   425,
+   430
+  ],
+  [
+   "mais?",
+   430,
+   442
+  ],
+  [
+   "Outro",
+   452,
+   460
+  ],
+  [
+   "ponto!",
+   460,
+   473
+  ],
+  [
+   "Teste",
+   492,
+   497
+  ],
+  [
+   "três:",
+   497,
+   528
+  ],
+  [
+   "prancha.",
+   528,
+   541
+  ],
+  [
+   "Vinte",
+   541,
+   568
+  ],
+  [
+   "segundos",
+   568,
+   586
+  ],
+  [
+   "sem",
+   586,
+   595
+  ],
+  [
+   "o",
+   595,
+   598
+  ],
+  [
+   "quadril",
+   598,
+   605
+  ],
+  [
+   "cair?",
+   605,
+   617
+  ],
+  [
+   "Mais",
+   633,
+   645
+  ],
+  [
+   "um!",
+   645,
+   659
+  ],
+  [
+   "Zero",
+   672,
+   683
+  ],
+  [
+   "ou",
+   683,
+   695
+  ],
+  [
+   "um",
+   695,
+   702
+  ],
+  [
+   "ponto,",
+   702,
+   715
+  ],
+  [
+   "nível",
+   723,
+   730
+  ],
+  [
+   "sofá.",
+   730,
+   743
+  ],
+  [
+   "Dois,",
+   743,
+   776
+  ],
+  [
+   "nível",
+   776,
+   781
+  ],
+  [
+   "tapete.",
+   781,
+   799
+  ],
+  [
+   "Três,",
+   799,
+   835
+  ],
+  [
+   "sala",
+   835,
+   842
+  ],
+  [
+   "inteira!",
+   842,
+   867
+  ],
+  [
+   "É",
+   884,
+   886
+  ],
+  [
+   "uma",
+   886,
+   890
+  ],
+  [
+   "brincadeira",
+   890,
+   909
+  ],
+  [
+   "pra",
+   909,
+   913
+  ],
+  [
+   "saber",
+   913,
+   922
+  ],
+  [
+   "por",
+   922,
+   931
+  ],
+  [
+   "onde",
+   931,
+   938
+  ],
+  [
+   "começar,",
+   938,
+   955
+  ],
+  [
+   "não",
+   968,
+   977
+  ],
+  [
+   "uma",
+   977,
+   984
+  ],
+  [
+   "nota",
+   984,
+   993
+  ],
+  [
+   "da",
+   993,
+   997
+  ],
+  [
+   "sua",
+   997,
+   1001
+  ],
+  [
+   "saúde.",
+   1001,
+   1016
+  ],
+  [
+   "Comente",
+   1033,
+   1041
+  ],
+  [
+   "o",
+   1041,
+   1045
+  ],
+  [
+   "seu",
+   1045,
+   1048
+  ],
+  [
+   "nível!",
+   1048,
+   1060
+  ],
+  [
+   "No",
+   1077,
+   1080
+  ],
+  [
+   "ebook",
+   1080,
+   1088
+  ],
+  [
+   "Trinta",
+   1088,
+   1100
+  ],
+  [
+   "Dias",
+   1100,
+   1111
+  ],
+  [
+   "Contra",
+   1111,
+   1120
+  ],
+  [
+   "o",
+   1120,
+   1122
+  ],
+  [
+   "Sofá",
+   1122,
+   1136
+  ],
+  [
+   "tem",
+   1136,
+   1145
+  ],
+  [
+   "treino",
+   1145,
+   1157
+  ],
+  [
+   "pros",
+   1157,
+   1164
+  ],
+  [
+   "três,",
+   1164,
+   1171
+  ],
+  [
+   "no",
+   1183,
+   1189
+  ],
+  [
+   "link",
+   1189,
+   1198
+  ],
+  [
+   "da",
+   1198,
+   1204
+  ],
+  [
+   "bio.",
+   1204,
+   1211
+  ]
+ ]
+}

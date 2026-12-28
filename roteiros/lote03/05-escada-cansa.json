@@ -1,0 +1,714 @@
+{
+ "nome": "escada-cansa",
+ "capa": {
+  "selo": "SEJA SINCERO",
+  "l1": "SOBE ESCADA",
+  "l2": "E JÁ CANSA?",
+  "fundo": "azul",
+  "parte": "pulmao",
+  "humor": "triste"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Sobe um lance de escada e já chega assim? Oi, eu sou o seu pulmão!",
+   "parte": "pulmao",
+   "humor": "triste",
+   "top": "JÁ CANSOU?",
+   "balao": "Ufa, ufa!",
+   "bem": "assim"
+  },
+  {
+   "t": "parte",
+   "n": "Calma, a culpa não é só minha. Perna fraca também faz a gente chegar sem ar.",
+   "parte": "pulmao",
+   "humor": "feliz",
+   "top": "E A PERNA?",
+   "sofa": "folgado",
+   "balao": "Usa o elevador",
+   "bem": "fraca"
+  },
+  {
+   "t": "numero",
+   "n": "Num estudo, pessoas paradas subiram três lances de escada, três vezes ao dia, três dias por semana.",
+   "top": "Eles subiam",
+   "num": "3 LANCES",
+   "txt": "3 vezes ao dia, 3 dias por semana",
+   "fonte": "Jenkins e colegas, 2019 (24 jovens sedentários)",
+   "em": "tres",
+   "ex": "joelhoAlto"
+  },
+  {
+   "t": "numero",
+   "n": "Em seis semanas, o fôlego melhorou. Foi pouco, mas com minutinhos por dia!",
+   "top": "Fôlego depois de 6 semanas",
+   "num": "MELHOROU",
+   "txt": "um ganho modesto, com minutos por dia",
+   "fonte": "Jenkins e colegas, 2019",
+   "em": "folego",
+   "parte": "coracao"
+  },
+  {
+   "t": "ex",
+   "n": "Sem escada? Sente e levante do sofá por trinta segundos, no seu ritmo.",
+   "ex": "sentarLevantar",
+   "top": "SEM ESCADA?",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Descanse um pouco e marche por mais trinta. Faça isso três vezes no dia.",
+   "ex": "marcha",
+   "top": "E MARCHE",
+   "num": "3x POR DIA"
+  },
+  {
+   "t": "nina",
+   "n": "Cansaço fora do comum, dor no peito ou tontura? Pare e procure um médico.",
+   "top": "SINAL DE ALERTA",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Comente se você cansa na escada! E ganhe fôlego com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "VOCÊ CANSA? COMENTE"
+  }
+ ],
+ "legenda": "Você sabia que subir escada em pequenas doses já melhora o fôlego? 🫁\n\nNum estudo com 24 jovens sedentários, subir 3 lances, 3 vezes ao dia, 3 dias por semana, melhorou um pouco o condicionamento em 6 semanas.\n\nEm casa: 30 segundos de sentar e levantar + 30 de marcha, 3 vezes no dia.\n\nCansaço fora do comum, dor no peito ou tontura? Procure um médico.\n\nVocê cansa na escada? Conta aqui 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#folego #escada #treinoemcasa #condicionamento #vocesabia",
+ "tags": "#folego #escada #treinoemcasa #condicionamento #vocesabia",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/05-escada-cansa.mp3",
+ "inicios": [
+  0,
+  150,
+  298,
+  547,
+  713,
+  885,
+  1053,
+  1233
+ ],
+ "total": 1486,
+ "palavras": [
+  [
+   "Sobe",
+   2,
+   10
+  ],
+  [
+   "um",
+   10,
+   13
+  ],
+  [
+   "lance",
+   13,
+   20
+  ],
+  [
+   "de",
+   20,
+   25
+  ],
+  [
+   "escada",
+   25,
+   36
+  ],
+  [
+   "e",
+   36,
+   40
+  ],
+  [
+   "já",
+   40,
+   44
+  ],
+  [
+   "chega",
+   44,
+   51
+  ],
+  [
+   "assim?",
+   51,
+   62
+  ],
+  [
+   "Oi,",
+   77,
+   88
+  ],
+  [
+   "eu",
+   100,
+   103
+  ],
+  [
+   "sou",
+   103,
+   107
+  ],
+  [
+   "o",
+   107,
+   113
+  ],
+  [
+   "seu",
+   113,
+   127
+  ],
+  [
+   "pulmão!",
+   127,
+   141
+  ],
+  [
+   "Calma,",
+   154,
+   168
+  ],
+  [
+   "a",
+   175,
+   180
+  ],
+  [
+   "culpa",
+   180,
+   184
+  ],
+  [
+   "não",
+   184,
+   190
+  ],
+  [
+   "é",
+   190,
+   193
+  ],
+  [
+   "só",
+   193,
+   198
+  ],
+  [
+   "minha.",
+   198,
+   207
+  ],
+  [
+   "Perna",
+   216,
+   223
+  ],
+  [
+   "fraca",
+   223,
+   232
+  ],
+  [
+   "também",
+   232,
+   244
+  ],
+  [
+   "faz",
+   244,
+   250
+  ],
+  [
+   "a",
+   250,
+   254
+  ],
+  [
+   "gente",
+   254,
+   259
+  ],
+  [
+   "chegar",
+   259,
+   268
+  ],
+  [
+   "sem",
+   268,
+   278
+  ],
+  [
+   "ar.",
+   278,
+   287
+  ],
+  [
+   "Num",
+   303,
+   307
+  ],
+  [
+   "estudo,",
+   307,
+   324
+  ],
+  [
+   "pessoas",
+   330,
+   339
+  ],
+  [
+   "paradas",
+   339,
+   356
+  ],
+  [
+   "subiram",
+   356,
+   372
+  ],
+  [
+   "três",
+   372,
+   384
+  ],
+  [
+   "lances",
+   384,
+   399
+  ],
+  [
+   "de",
+   399,
+   405
+  ],
+  [
+   "escada,",
+   405,
+   419
+  ],
+  [
+   "três",
+   437,
+   448
+  ],
+  [
+   "vezes",
+   448,
+   458
+  ],
+  [
+   "ao",
+   458,
+   465
+  ],
+  [
+   "dia,",
+   465,
+   474
+  ],
+  [
+   "três",
+   490,
+   499
+  ],
+  [
+   "dias",
+   499,
+   505
+  ],
+  [
+   "por",
+   505,
+   517
+  ],
+  [
+   "semana.",
+   517,
+   534
+  ],
+  [
+   "Em",
+   551,
+   555
+  ],
+  [
+   "seis",
+   555,
+   562
+  ],
+  [
+   "semanas,",
+   562,
+   577
+  ],
+  [
+   "o",
+   581,
+   586
+  ],
+  [
+   "fôlego",
+   586,
+   596
+  ],
+  [
+   "melhorou.",
+   596,
+   611
+  ],
+  [
+   "Foi",
+   625,
+   631
+  ],
+  [
+   "pouco,",
+   631,
+   645
+  ],
+  [
+   "mas",
+   653,
+   661
+  ],
+  [
+   "com",
+   661,
+   668
+  ],
+  [
+   "minutinhos",
+   668,
+   685
+  ],
+  [
+   "por",
+   685,
+   692
+  ],
+  [
+   "dia!",
+   692,
+   701
+  ],
+  [
+   "Sem",
+   718,
+   723
+  ],
+  [
+   "escada?",
+   723,
+   741
+  ],
+  [
+   "Sente",
+   760,
+   774
+  ],
+  [
+   "e",
+   774,
+   779
+  ],
+  [
+   "levante",
+   779,
+   788
+  ],
+  [
+   "do",
+   788,
+   794
+  ],
+  [
+   "sofá",
+   794,
+   805
+  ],
+  [
+   "por",
+   805,
+   811
+  ],
+  [
+   "trinta",
+   811,
+   825
+  ],
+  [
+   "segundos,",
+   825,
+   843
+  ],
+  [
+   "no",
+   843,
+   851
+  ],
+  [
+   "seu",
+   851,
+   858
+  ],
+  [
+   "ritmo.",
+   858,
+   875
+  ],
+  [
+   "Descanse",
+   890,
+   905
+  ],
+  [
+   "um",
+   905,
+   910
+  ],
+  [
+   "pouco",
+   910,
+   919
+  ],
+  [
+   "e",
+   919,
+   929
+  ],
+  [
+   "marche",
+   929,
+   940
+  ],
+  [
+   "por",
+   940,
+   946
+  ],
+  [
+   "mais",
+   946,
+   952
+  ],
+  [
+   "trinta.",
+   952,
+   982
+  ],
+  [
+   "Faça",
+   982,
+   990
+  ],
+  [
+   "isso",
+   990,
+   999
+  ],
+  [
+   "três",
+   999,
+   1012
+  ],
+  [
+   "vezes",
+   1012,
+   1026
+  ],
+  [
+   "no",
+   1026,
+   1032
+  ],
+  [
+   "dia.",
+   1032,
+   1042
+  ],
+  [
+   "Cansaço",
+   1058,
+   1073
+  ],
+  [
+   "fora",
+   1073,
+   1082
+  ],
+  [
+   "do",
+   1082,
+   1088
+  ],
+  [
+   "comum,",
+   1088,
+   1100
+  ],
+  [
+   "dor",
+   1100,
+   1117
+  ],
+  [
+   "no",
+   1117,
+   1121
+  ],
+  [
+   "peito",
+   1121,
+   1135
+  ],
+  [
+   "ou",
+   1135,
+   1139
+  ],
+  [
+   "tontura?",
+   1139,
+   1156
+  ],
+  [
+   "Pare",
+   1174,
+   1184
+  ],
+  [
+   "e",
+   1184,
+   1190
+  ],
+  [
+   "procure",
+   1190,
+   1199
+  ],
+  [
+   "um",
+   1199,
+   1205
+  ],
+  [
+   "médico.",
+   1205,
+   1217
+  ],
+  [
+   "Comente",
+   1238,
+   1253
+  ],
+  [
+   "se",
+   1253,
+   1258
+  ],
+  [
+   "você",
+   1258,
+   1264
+  ],
+  [
+   "cansa",
+   1264,
+   1272
+  ],
+  [
+   "na",
+   1272,
+   1276
+  ],
+  [
+   "escada!",
+   1276,
+   1288
+  ],
+  [
+   "E",
+   1304,
+   1308
+  ],
+  [
+   "ganhe",
+   1308,
+   1316
+  ],
+  [
+   "fôlego",
+   1316,
+   1332
+  ],
+  [
+   "com",
+   1332,
+   1337
+  ],
+  [
+   "o",
+   1337,
+   1341
+  ],
+  [
+   "ebook",
+   1341,
+   1351
+  ],
+  [
+   "Trinta",
+   1351,
+   1361
+  ],
+  [
+   "Dias",
+   1361,
+   1376
+  ],
+  [
+   "Contra",
+   1376,
+   1385
+  ],
+  [
+   "o",
+   1385,
+   1390
+  ],
+  [
+   "Sofá,",
+   1390,
+   1403
+  ],
+  [
+   "no",
+   1403,
+   1413
+  ],
+  [
+   "link",
+   1413,
+   1424
+  ],
+  [
+   "da",
+   1424,
+   1429
+  ],
+  [
+   "bio.",
+   1429,
+   1437
+  ]
+ ]
+}

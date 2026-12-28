@@ -1,0 +1,399 @@
+{
+ "nome": "primeira-segunda",
+ "capa": {
+  "selo": "PRIMEIRA SEGUNDA",
+  "l1": "COMECE",
+  "l2": "EM 5 MINUTOS",
+  "fundo": "azul",
+  "ex": "agachamento"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Primeira segunda-feira do ano! Muita gente começa hoje. Você também!",
+   "top": "1ª SEGUNDA DO ANO",
+   "gesto": "vibra",
+   "sofa": "folgado",
+   "balao": "Começa terça",
+   "bem": "voce"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto um: marche, só pra acordar.",
+   "ex": "marcha",
+   "top": "MINUTO 1",
+   "nota": "marcha",
+   "em": "marche"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto dois: agachamento, no seu ritmo.",
+   "ex": "agachamento",
+   "top": "MINUTO 2",
+   "nota": "agachamento",
+   "em": "agachamento"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto três: flexão no sofá, com pausas.",
+   "ex": "flexaoSofa",
+   "top": "MINUTO 3",
+   "balao": "Segunda, já?",
+   "bem": "sofa"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto quatro: ponte.",
+   "ex": "ponte",
+   "top": "MINUTO 4",
+   "nota": "ponte",
+   "em": "ponte"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto cinco: marche de novo e respire. Acabou, você treinou!",
+   "ex": "marcha",
+   "top": "MINUTO 5",
+   "nota": "você treinou!",
+   "em": "acabou",
+   "marca": "certo"
+  },
+  {
+   "t": "fim",
+   "n": "Comente comecei! E pra não parar na quarta, pegue o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "COMENTE: COMECEI",
+   "balao": "Ano novo, eu velho"
+  }
+ ],
+ "legenda": "Você sabia que 5 minutos bastam pra começar? ⏱️\n\n1 minuto de cada:\n1. Marcha\n2. Agachamento\n3. Flexão no sofá\n4. Ponte\n5. Marcha e respiração\n\nFez? Comenta COMECEI 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#segundafeira #anonovo #treinoemcasa #comecehoje #treinorapido",
+ "tags": "#segundafeira #anonovo #treinoemcasa #comecehoje #treinorapido",
+ "tema": 0,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/31-primeira-segunda.mp3",
+ "inicios": [
+  0,
+  156,
+  240,
+  321,
+  411,
+  465,
+  641
+ ],
+ "total": 901,
+ "palavras": [
+  [
+   "Primeira",
+   2,
+   17
+  ],
+  [
+   "segunda-feira",
+   17,
+   37
+  ],
+  [
+   "do",
+   37,
+   43
+  ],
+  [
+   "ano!",
+   43,
+   53
+  ],
+  [
+   "Muita",
+   70,
+   83
+  ],
+  [
+   "gente",
+   83,
+   91
+  ],
+  [
+   "começa",
+   91,
+   99
+  ],
+  [
+   "hoje.",
+   99,
+   118
+  ],
+  [
+   "Você",
+   127,
+   133
+  ],
+  [
+   "também!",
+   133,
+   143
+  ],
+  [
+   "Minuto",
+   161,
+   169
+  ],
+  [
+   "um:",
+   169,
+   178
+  ],
+  [
+   "marche,",
+   185,
+   200
+  ],
+  [
+   "só",
+   200,
+   212
+  ],
+  [
+   "pra",
+   212,
+   216
+  ],
+  [
+   "acordar.",
+   216,
+   231
+  ],
+  [
+   "Minuto",
+   244,
+   251
+  ],
+  [
+   "dois:",
+   251,
+   262
+  ],
+  [
+   "agachamento,",
+   271,
+   287
+  ],
+  [
+   "no",
+   287,
+   294
+  ],
+  [
+   "seu",
+   294,
+   300
+  ],
+  [
+   "ritmo.",
+   300,
+   312
+  ],
+  [
+   "Minuto",
+   326,
+   332
+  ],
+  [
+   "três:",
+   332,
+   341
+  ],
+  [
+   "flexão",
+   349,
+   358
+  ],
+  [
+   "no",
+   358,
+   362
+  ],
+  [
+   "sofá,",
+   362,
+   374
+  ],
+  [
+   "com",
+   374,
+   380
+  ],
+  [
+   "pausas.",
+   380,
+   398
+  ],
+  [
+   "Minuto",
+   416,
+   423
+  ],
+  [
+   "quatro:",
+   423,
+   433
+  ],
+  [
+   "ponte.",
+   442,
+   451
+  ],
+  [
+   "Minuto",
+   469,
+   477
+  ],
+  [
+   "cinco:",
+   477,
+   489
+  ],
+  [
+   "marche",
+   513,
+   524
+  ],
+  [
+   "de",
+   524,
+   532
+  ],
+  [
+   "novo",
+   532,
+   543
+  ],
+  [
+   "e",
+   543,
+   554
+  ],
+  [
+   "respire.",
+   554,
+   571
+  ],
+  [
+   "Acabou,",
+   590,
+   609
+  ],
+  [
+   "você",
+   611,
+   617
+  ],
+  [
+   "treinou!",
+   617,
+   631
+  ],
+  [
+   "Comente",
+   645,
+   653
+  ],
+  [
+   "comecei!",
+   653,
+   673
+  ],
+  [
+   "E",
+   688,
+   691
+  ],
+  [
+   "pra",
+   691,
+   694
+  ],
+  [
+   "não",
+   694,
+   699
+  ],
+  [
+   "parar",
+   699,
+   705
+  ],
+  [
+   "na",
+   705,
+   710
+  ],
+  [
+   "quarta,",
+   710,
+   723
+  ],
+  [
+   "pegue",
+   732,
+   739
+  ],
+  [
+   "o",
+   739,
+   743
+  ],
+  [
+   "ebook",
+   743,
+   753
+  ],
+  [
+   "Trinta",
+   753,
+   763
+  ],
+  [
+   "Dias",
+   763,
+   775
+  ],
+  [
+   "Contra",
+   775,
+   782
+  ],
+  [
+   "o",
+   797,
+   799
+  ],
+  [
+   "Sofá,",
+   799,
+   811
+  ],
+  [
+   "no",
+   823,
+   829
+  ],
+  [
+   "link",
+   829,
+   839
+  ],
+  [
+   "da",
+   839,
+   845
+  ],
+  [
+   "bio.",
+   845,
+   852
+  ]
+ ]
+}

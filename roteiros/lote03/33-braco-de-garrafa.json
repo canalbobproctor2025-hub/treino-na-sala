@@ -1,0 +1,502 @@
+{
+ "nome": "braco-de-garrafa",
+ "capa": {
+  "selo": "7 MINUTOS",
+  "l1": "BRAÇO COM",
+  "l2": "2 GARRAFAS",
+  "fundo": "petroleo",
+  "ex": "lateral"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Duas garrafas, sete minutos e um braço que vai pedir arrego!",
+   "ex": "lateral",
+   "top": "2 GARRAFAS",
+   "num": "7 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Rosca, por quarenta segundos. Cotovelo colado no corpo.",
+   "ex": "rosca",
+   "top": "1. ROSCA",
+   "num": "40 SEGUNDOS",
+   "nota": "cotovelo colado",
+   "em": "cotovelo"
+  },
+  {
+   "t": "ex",
+   "n": "Descanse vinte. Agora, empurre pra cima por quarenta.",
+   "ex": "desenvolver",
+   "top": "2. PRA CIMA",
+   "num": "40 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Mais vinte de pausa. Abra os braços, só até a altura do ombro.",
+   "ex": "lateral",
+   "top": "3. ABRA OS BRAÇOS",
+   "num": "40 SEGUNDOS",
+   "nota": "até o ombro",
+   "em": "altura"
+  },
+  {
+   "t": "ex",
+   "n": "Pra fechar, remada com a mochila, por quarenta segundos.",
+   "ex": "remada",
+   "top": "4. REMADA",
+   "num": "40 SEGUNDOS"
+  },
+  {
+   "t": "parte",
+   "n": "Uma volta dá quatro minutos. Quase duas, sete! E eu já estou tremendo.",
+   "parte": "musculo",
+   "humor": "dor",
+   "top": "QUASE 2 VOLTAS",
+   "sofa": "susto",
+   "balao": "Dó de você",
+   "bem": "tremendo"
+  },
+  {
+   "t": "fim",
+   "n": "Salve e pegue as garrafas! O resto do corpo está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE E PEGUE A GARRAFA"
+  }
+ ],
+ "legenda": "Você sabia que garrafa cheia também é peso? 💧💪\n\n40 segundos de cada, 20 de pausa:\n1. Rosca\n2. Empurrar pra cima\n3. Abrir os braços\n4. Remada com mochila\n\nRepita até dar uns 7 minutos. Está leve? Garrafa maior ou com areia.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#braco #biceps #ombro #treinoemcasa #garrafa",
+ "tags": "#braco #biceps #ombro #treinoemcasa #garrafa",
+ "tema": 2,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/33-braco-de-garrafa.mp3",
+ "inicios": [
+  0,
+  122,
+  233,
+  340,
+  485,
+  601,
+  792
+ ],
+ "total": 1064,
+ "palavras": [
+  [
+   "Duas",
+   2,
+   9
+  ],
+  [
+   "garrafas,",
+   9,
+   27
+  ],
+  [
+   "sete",
+   27,
+   41
+  ],
+  [
+   "minutos",
+   41,
+   53
+  ],
+  [
+   "e",
+   53,
+   62
+  ],
+  [
+   "um",
+   62,
+   65
+  ],
+  [
+   "braço",
+   65,
+   76
+  ],
+  [
+   "que",
+   76,
+   80
+  ],
+  [
+   "vai",
+   80,
+   85
+  ],
+  [
+   "pedir",
+   85,
+   92
+  ],
+  [
+   "arrego!",
+   92,
+   111
+  ],
+  [
+   "Rosca,",
+   126,
+   136
+  ],
+  [
+   "por",
+   136,
+   141
+  ],
+  [
+   "quarenta",
+   141,
+   154
+  ],
+  [
+   "segundos.",
+   154,
+   172
+  ],
+  [
+   "Cotovelo",
+   178,
+   192
+  ],
+  [
+   "colado",
+   192,
+   203
+  ],
+  [
+   "no",
+   203,
+   208
+  ],
+  [
+   "corpo.",
+   208,
+   220
+  ],
+  [
+   "Descanse",
+   237,
+   251
+  ],
+  [
+   "vinte.",
+   251,
+   272
+  ],
+  [
+   "Agora,",
+   272,
+   278
+  ],
+  [
+   "empurre",
+   284,
+   290
+  ],
+  [
+   "pra",
+   290,
+   295
+  ],
+  [
+   "cima",
+   295,
+   301
+  ],
+  [
+   "por",
+   301,
+   308
+  ],
+  [
+   "quarenta.",
+   308,
+   331
+  ],
+  [
+   "Mais",
+   345,
+   350
+  ],
+  [
+   "vinte",
+   350,
+   363
+  ],
+  [
+   "de",
+   363,
+   369
+  ],
+  [
+   "pausa.",
+   369,
+   382
+  ],
+  [
+   "Abra",
+   394,
+   401
+  ],
+  [
+   "os",
+   401,
+   406
+  ],
+  [
+   "braços,",
+   406,
+   421
+  ],
+  [
+   "só",
+   421,
+   434
+  ],
+  [
+   "até",
+   434,
+   445
+  ],
+  [
+   "a",
+   445,
+   449
+  ],
+  [
+   "altura",
+   449,
+   456
+  ],
+  [
+   "do",
+   456,
+   465
+  ],
+  [
+   "ombro.",
+   465,
+   475
+  ],
+  [
+   "Pra",
+   489,
+   492
+  ],
+  [
+   "fechar,",
+   492,
+   506
+  ],
+  [
+   "remada",
+   517,
+   527
+  ],
+  [
+   "com",
+   527,
+   532
+  ],
+  [
+   "a",
+   532,
+   534
+  ],
+  [
+   "mochila,",
+   534,
+   547
+  ],
+  [
+   "por",
+   547,
+   554
+  ],
+  [
+   "quarenta",
+   554,
+   569
+  ],
+  [
+   "segundos.",
+   569,
+   585
+  ],
+  [
+   "Uma",
+   606,
+   609
+  ],
+  [
+   "volta",
+   609,
+   615
+  ],
+  [
+   "dá",
+   615,
+   620
+  ],
+  [
+   "quatro",
+   620,
+   633
+  ],
+  [
+   "minutos.",
+   633,
+   646
+  ],
+  [
+   "Quase",
+   660,
+   671
+  ],
+  [
+   "duas,",
+   671,
+   704
+  ],
+  [
+   "sete!",
+   704,
+   736
+  ],
+  [
+   "E",
+   736,
+   740
+  ],
+  [
+   "eu",
+   740,
+   743
+  ],
+  [
+   "já",
+   743,
+   748
+  ],
+  [
+   "estou",
+   748,
+   758
+  ],
+  [
+   "tremendo.",
+   758,
+   779
+  ],
+  [
+   "Salve",
+   797,
+   811
+  ],
+  [
+   "e",
+   811,
+   819
+  ],
+  [
+   "pegue",
+   819,
+   833
+  ],
+  [
+   "as",
+   833,
+   838
+  ],
+  [
+   "garrafas!",
+   838,
+   857
+  ],
+  [
+   "O",
+   857,
+   881
+  ],
+  [
+   "resto",
+   881,
+   890
+  ],
+  [
+   "do",
+   890,
+   895
+  ],
+  [
+   "corpo",
+   895,
+   902
+  ],
+  [
+   "está",
+   902,
+   911
+  ],
+  [
+   "no",
+   911,
+   914
+  ],
+  [
+   "ebook",
+   914,
+   928
+  ],
+  [
+   "Trinta",
+   928,
+   942
+  ],
+  [
+   "Dias",
+   942,
+   959
+  ],
+  [
+   "Contra",
+   959,
+   968
+  ],
+  [
+   "o",
+   968,
+   971
+  ],
+  [
+   "Sofá,",
+   971,
+   985
+  ],
+  [
+   "no",
+   992,
+   995
+  ],
+  [
+   "link",
+   995,
+   1003
+  ],
+  [
+   "da",
+   1003,
+   1009
+  ],
+  [
+   "bio.",
+   1009,
+   1016
+  ]
+ ]
+}

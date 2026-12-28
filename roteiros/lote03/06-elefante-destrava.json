@@ -1,0 +1,573 @@
+{
+ "nome": "elefante-destrava",
+ "capa": {
+  "selo": "30 SEGUNDOS",
+  "l1": "O ELEFANTE",
+  "l2": "DESTRAVA VOCÊ",
+  "fundo": "petroleo",
+  "ex": "elefante"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Este elefante solta a parte de trás do seu corpo. E parece brincadeira!",
+   "ex": "elefante",
+   "top": "O ELEFANTE",
+   "nota": "parece brincadeira",
+   "em": "brincadeira"
+  },
+  {
+   "t": "ex",
+   "n": "Muitas horas sentado, e a parte de trás da coxa fica dura feito tábua.",
+   "ex": "sentada",
+   "top": "PERNA DE TÁBUA",
+   "balao": "Mais um episódio",
+   "bem": "horas"
+  },
+  {
+   "t": "ex",
+   "n": "Mãos no chão, bumbum pro alto. Dobre um joelho e estique o outro.",
+   "ex": "elefante",
+   "top": "COMO FAZER",
+   "nota": "um dobra, outro estica",
+   "em": "estique"
+  },
+  {
+   "t": "ex",
+   "n": "Troque devagar, como um elefante andando. Dez de cada lado.",
+   "ex": "elefante",
+   "top": "DEVAGAR",
+   "num": "10 CADA LADO",
+   "sofa": "susto",
+   "balao": "Que tromba!",
+   "bem": "andando"
+  },
+  {
+   "t": "ex",
+   "n": "A mão não chega no chão? Apoie numa almofada firme ou no assento do sofá.",
+   "ex": "elefante",
+   "top": "NÃO ALCANÇA?",
+   "nota": "use um apoio",
+   "em": "apoie",
+   "marca": "certo"
+  },
+  {
+   "t": "nina",
+   "n": "Deve puxar, não doer. Subiu e ficou tonto? Levante mais devagar.",
+   "top": "PUXA, NÃO DÓI",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem vive travado! E destrave de vez com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO TRAVADO",
+   "balao": "Eu gosto travado"
+  }
+ ],
+ "legenda": "Você sabia que dá pra soltar a parte de trás da coxa imitando um elefante? 🐘\n\nComo fazer:\nMãos no chão, bumbum pro alto.\nDobre um joelho e estique o outro, trocando devagar.\n10 de cada lado, 2 vezes.\n\nNão alcança o chão? Apoie as mãos numa almofada firme ou no sofá. Deve puxar, nunca doer. Levante devagar.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#mobilidade #alongamento #treinoemcasa #flexibilidade #exercicioemcasa",
+ "tags": "#mobilidade #alongamento #treinoemcasa #flexibilidade #exercicioemcasa",
+ "tema": 0,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/06-elefante-destrava.mp3",
+ "inicios": [
+  0,
+  168,
+  325,
+  473,
+  591,
+  745,
+  906
+ ],
+ "total": 1142,
+ "palavras": [
+  [
+   "Este",
+   2,
+   7
+  ],
+  [
+   "elefante",
+   7,
+   20
+  ],
+  [
+   "solta",
+   20,
+   41
+  ],
+  [
+   "a",
+   41,
+   46
+  ],
+  [
+   "parte",
+   46,
+   56
+  ],
+  [
+   "de",
+   56,
+   62
+  ],
+  [
+   "trás",
+   62,
+   70
+  ],
+  [
+   "do",
+   70,
+   76
+  ],
+  [
+   "seu",
+   76,
+   80
+  ],
+  [
+   "corpo.",
+   80,
+   97
+  ],
+  [
+   "E",
+   97,
+   113
+  ],
+  [
+   "parece",
+   113,
+   131
+  ],
+  [
+   "brincadeira!",
+   131,
+   157
+  ],
+  [
+   "Muitas",
+   173,
+   184
+  ],
+  [
+   "horas",
+   184,
+   193
+  ],
+  [
+   "sentado,",
+   193,
+   218
+  ],
+  [
+   "e",
+   218,
+   231
+  ],
+  [
+   "a",
+   231,
+   235
+  ],
+  [
+   "parte",
+   235,
+   241
+  ],
+  [
+   "de",
+   241,
+   247
+  ],
+  [
+   "trás",
+   247,
+   254
+  ],
+  [
+   "da",
+   254,
+   258
+  ],
+  [
+   "coxa",
+   258,
+   269
+  ],
+  [
+   "fica",
+   269,
+   277
+  ],
+  [
+   "dura",
+   277,
+   287
+  ],
+  [
+   "feito",
+   287,
+   294
+  ],
+  [
+   "tábua.",
+   294,
+   313
+  ],
+  [
+   "Mãos",
+   331,
+   335
+  ],
+  [
+   "no",
+   335,
+   340
+  ],
+  [
+   "chão,",
+   340,
+   352
+  ],
+  [
+   "bumbum",
+   362,
+   373
+  ],
+  [
+   "pro",
+   373,
+   382
+  ],
+  [
+   "alto.",
+   382,
+   392
+  ],
+  [
+   "Dobre",
+   406,
+   413
+  ],
+  [
+   "um",
+   413,
+   416
+  ],
+  [
+   "joelho",
+   416,
+   431
+  ],
+  [
+   "e",
+   431,
+   434
+  ],
+  [
+   "estique",
+   434,
+   445
+  ],
+  [
+   "o",
+   445,
+   451
+  ],
+  [
+   "outro.",
+   451,
+   461
+  ],
+  [
+   "Troque",
+   477,
+   487
+  ],
+  [
+   "devagar,",
+   487,
+   502
+  ],
+  [
+   "como",
+   502,
+   511
+  ],
+  [
+   "um",
+   511,
+   515
+  ],
+  [
+   "elefante",
+   515,
+   527
+  ],
+  [
+   "andando.",
+   527,
+   543
+  ],
+  [
+   "Dez",
+   548,
+   555
+  ],
+  [
+   "de",
+   555,
+   561
+  ],
+  [
+   "cada",
+   561,
+   566
+  ],
+  [
+   "lado.",
+   566,
+   579
+  ],
+  [
+   "A",
+   595,
+   598
+  ],
+  [
+   "mão",
+   598,
+   601
+  ],
+  [
+   "não",
+   601,
+   606
+  ],
+  [
+   "chega",
+   606,
+   613
+  ],
+  [
+   "no",
+   613,
+   618
+  ],
+  [
+   "chão?",
+   618,
+   627
+  ],
+  [
+   "Apoie",
+   643,
+   658
+  ],
+  [
+   "numa",
+   658,
+   662
+  ],
+  [
+   "almofada",
+   662,
+   676
+  ],
+  [
+   "firme",
+   676,
+   694
+  ],
+  [
+   "ou",
+   694,
+   703
+  ],
+  [
+   "no",
+   703,
+   706
+  ],
+  [
+   "assento",
+   706,
+   716
+  ],
+  [
+   "do",
+   716,
+   722
+  ],
+  [
+   "sofá.",
+   722,
+   735
+  ],
+  [
+   "Deve",
+   750,
+   755
+  ],
+  [
+   "puxar,",
+   755,
+   768
+  ],
+  [
+   "não",
+   775,
+   783
+  ],
+  [
+   "doer.",
+   783,
+   796
+  ],
+  [
+   "Subiu",
+   796,
+   823
+  ],
+  [
+   "e",
+   823,
+   826
+  ],
+  [
+   "ficou",
+   826,
+   833
+  ],
+  [
+   "tonto?",
+   833,
+   850
+  ],
+  [
+   "Levante",
+   863,
+   874
+  ],
+  [
+   "mais",
+   874,
+   880
+  ],
+  [
+   "devagar.",
+   880,
+   893
+  ],
+  [
+   "Mande",
+   911,
+   920
+  ],
+  [
+   "pra",
+   920,
+   925
+  ],
+  [
+   "quem",
+   925,
+   931
+  ],
+  [
+   "vive",
+   931,
+   937
+  ],
+  [
+   "travado!",
+   937,
+   958
+  ],
+  [
+   "E",
+   970,
+   974
+  ],
+  [
+   "destrave",
+   974,
+   986
+  ],
+  [
+   "de",
+   986,
+   989
+  ],
+  [
+   "vez",
+   989,
+   997
+  ],
+  [
+   "com",
+   997,
+   1003
+  ],
+  [
+   "o",
+   1003,
+   1006
+  ],
+  [
+   "ebook",
+   1006,
+   1015
+  ],
+  [
+   "Trinta",
+   1015,
+   1030
+  ],
+  [
+   "Dias",
+   1030,
+   1042
+  ],
+  [
+   "Contra",
+   1042,
+   1051
+  ],
+  [
+   "o",
+   1051,
+   1054
+  ],
+  [
+   "Sofá,",
+   1054,
+   1066
+  ],
+  [
+   "no",
+   1066,
+   1075
+  ],
+  [
+   "link",
+   1075,
+   1082
+  ],
+  [
+   "da",
+   1082,
+   1087
+  ],
+  [
+   "bio.",
+   1087,
+   1094
+  ]
+ ]
+}

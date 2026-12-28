@@ -1,0 +1,450 @@
+{
+ "nome": "desafio-de-casal",
+ "capa": {
+  "selo": "QUEM GANHA?",
+  "l1": "DESAFIO",
+  "l2": "DE CASAL",
+  "fundo": "coral",
+  "ex": "equilibrio"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Chame o seu amor! Três desafios, e quem perder lava a louça.",
+   "top": "DESAFIO DE CASAL",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Eu fico de juiz",
+   "bem": "amor"
+  },
+  {
+   "t": "ex",
+   "n": "Desafio um: cadeirinha na parede. Quem levantar primeiro, perde.",
+   "ex": "cadeirinha",
+   "top": "1. CADEIRINHA",
+   "crono": true
+  },
+  {
+   "t": "ex",
+   "n": "Desafio dois: num pé só. Vale fazer careta, não vale empurrar!",
+   "ex": "equilibrio",
+   "top": "2. UM PÉ SÓ",
+   "nota": "não vale empurrar",
+   "em": "empurrar"
+  },
+  {
+   "t": "ex",
+   "n": "Desafio três: quem senta e levanta mais vezes em trinta segundos.",
+   "ex": "sentarLevantar",
+   "top": "3. SENTA E LEVANTA",
+   "conta": true,
+   "ciclo": 40,
+   "balao": "Ai, ai, ai!",
+   "bem": "mais"
+  },
+  {
+   "t": "nina",
+   "n": "Empatou? Os dois lavam a louça. Ganharam um treino, e nem perceberam!",
+   "top": "EMPATOU?",
+   "gesto": "vibra",
+   "sofa": "susto",
+   "balao": "Era treino?!",
+   "bem": "treino"
+  },
+  {
+   "t": "fim",
+   "n": "Marque o seu amor! E treinem juntos com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MARQUE O SEU AMOR"
+  }
+ ],
+ "legenda": "Você sabia que treinar acompanhado deixa tudo mais divertido? 💑\n\n3 desafios:\n1. Cadeirinha na parede: quem aguenta mais\n2. Um pé só: quem fica mais tempo\n3. Sentar e levantar: quem faz mais em 30 segundos\n\nQuem perder lava a louça! 🍽️\n\nMarca o seu amor 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#casal #desafio #treinoemcasa #casalfitness #cadeirinha",
+ "tags": "#casal #desafio #treinoemcasa #casalfitness #cadeirinha",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/25-desafio-de-casal.mp3",
+ "inicios": [
+  0,
+  125,
+  279,
+  441,
+  595,
+  757
+ ],
+ "total": 1000,
+ "palavras": [
+  [
+   "Chame",
+   2,
+   8
+  ],
+  [
+   "o",
+   8,
+   13
+  ],
+  [
+   "seu",
+   13,
+   15
+  ],
+  [
+   "amor!",
+   15,
+   25
+  ],
+  [
+   "Três",
+   35,
+   46
+  ],
+  [
+   "desafios,",
+   46,
+   67
+  ],
+  [
+   "e",
+   67,
+   74
+  ],
+  [
+   "quem",
+   74,
+   81
+  ],
+  [
+   "perder",
+   81,
+   92
+  ],
+  [
+   "lava",
+   92,
+   99
+  ],
+  [
+   "a",
+   99,
+   105
+  ],
+  [
+   "louça.",
+   105,
+   114
+  ],
+  [
+   "Desafio",
+   130,
+   148
+  ],
+  [
+   "um:",
+   148,
+   158
+  ],
+  [
+   "cadeirinha",
+   167,
+   181
+  ],
+  [
+   "na",
+   181,
+   185
+  ],
+  [
+   "parede.",
+   185,
+   199
+  ],
+  [
+   "Quem",
+   212,
+   215
+  ],
+  [
+   "levantar",
+   215,
+   232
+  ],
+  [
+   "primeiro,",
+   232,
+   248
+  ],
+  [
+   "perde.",
+   248,
+   263
+  ],
+  [
+   "Desafio",
+   284,
+   299
+  ],
+  [
+   "dois:",
+   299,
+   313
+  ],
+  [
+   "num",
+   328,
+   332
+  ],
+  [
+   "pé",
+   332,
+   337
+  ],
+  [
+   "só.",
+   337,
+   347
+  ],
+  [
+   "Vale",
+   362,
+   371
+  ],
+  [
+   "fazer",
+   371,
+   380
+  ],
+  [
+   "careta,",
+   380,
+   397
+  ],
+  [
+   "não",
+   399,
+   402
+  ],
+  [
+   "vale",
+   402,
+   415
+  ],
+  [
+   "empurrar!",
+   415,
+   428
+  ],
+  [
+   "Desafio",
+   446,
+   459
+  ],
+  [
+   "três:",
+   459,
+   470
+  ],
+  [
+   "quem",
+   484,
+   488
+  ],
+  [
+   "senta",
+   488,
+   506
+  ],
+  [
+   "e",
+   506,
+   508
+  ],
+  [
+   "levanta",
+   508,
+   520
+  ],
+  [
+   "mais",
+   520,
+   532
+  ],
+  [
+   "vezes",
+   532,
+   547
+  ],
+  [
+   "em",
+   547,
+   554
+  ],
+  [
+   "trinta",
+   554,
+   563
+  ],
+  [
+   "segundos.",
+   563,
+   578
+  ],
+  [
+   "Empatou?",
+   599,
+   613
+  ],
+  [
+   "Os",
+   629,
+   635
+  ],
+  [
+   "dois",
+   635,
+   640
+  ],
+  [
+   "lavam",
+   640,
+   659
+  ],
+  [
+   "a",
+   659,
+   664
+  ],
+  [
+   "louça.",
+   664,
+   676
+  ],
+  [
+   "Ganharam",
+   682,
+   694
+  ],
+  [
+   "um",
+   694,
+   697
+  ],
+  [
+   "treino,",
+   697,
+   712
+  ],
+  [
+   "e",
+   712,
+   716
+  ],
+  [
+   "nem",
+   716,
+   722
+  ],
+  [
+   "perceberam!",
+   722,
+   746
+  ],
+  [
+   "Marque",
+   761,
+   773
+  ],
+  [
+   "o",
+   773,
+   777
+  ],
+  [
+   "seu",
+   777,
+   779
+  ],
+  [
+   "amor!",
+   779,
+   790
+  ],
+  [
+   "E",
+   790,
+   808
+  ],
+  [
+   "treinem",
+   808,
+   820
+  ],
+  [
+   "juntos",
+   820,
+   833
+  ],
+  [
+   "com",
+   833,
+   843
+  ],
+  [
+   "o",
+   843,
+   848
+  ],
+  [
+   "ebook",
+   848,
+   859
+  ],
+  [
+   "Trinta",
+   859,
+   875
+  ],
+  [
+   "Dias",
+   875,
+   890
+  ],
+  [
+   "Contra",
+   890,
+   899
+  ],
+  [
+   "o",
+   899,
+   903
+  ],
+  [
+   "Sofá,",
+   903,
+   917
+  ],
+  [
+   "no",
+   923,
+   926
+  ],
+  [
+   "link",
+   926,
+   936
+  ],
+  [
+   "da",
+   936,
+   942
+  ],
+  [
+   "bio.",
+   942,
+   951
+  ]
+ ]
+}

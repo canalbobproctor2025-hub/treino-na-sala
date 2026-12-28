@@ -1,0 +1,582 @@
+{
+ "nome": "uma-vez-por-semana",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "SÓ 1 VEZ",
+  "l2": "POR SEMANA?",
+  "fundo": "petroleo",
+  "parte": "musculo",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Treinar só uma vez por semana serve pra alguma coisa? A resposta vai te animar!",
+   "top": "SÓ 1 VEZ SERVE?",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Zero também serve",
+   "bem": "serve"
+  },
+  {
+   "t": "numero",
+   "n": "Uma revisão concluiu que, pra iniciante, uma sessão de força por semana já traz ganho nas primeiras doze semanas.",
+   "top": "Pra iniciante, já traz ganho",
+   "num": "1x POR SEMANA",
+   "txt": "nas primeiras 12 semanas",
+   "fonte": "Behm e colegas, 2024, revisão",
+   "em": "uma",
+   "parte": "musculo"
+  },
+  {
+   "t": "parte",
+   "n": "Eu prefiro duas ou três! Mas uma é muito melhor do que nenhuma.",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "1 É MELHOR QUE 0",
+   "balao": "Eu aceito!",
+   "bem": "melhor"
+  },
+  {
+   "t": "ex",
+   "n": "Então escolha um dia. Faça agachamento, dez vezes.",
+   "ex": "agachamento",
+   "top": "1. AGACHAMENTO",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Remada com mochila, dez vezes. E flexão no sofá, oito.",
+   "ex": "remada",
+   "top": "2. PUXAR E EMPURRAR",
+   "num": "10 + 8",
+   "ex2": "flexaoSofa",
+   "em2": "flexao"
+  },
+  {
+   "t": "ex",
+   "n": "E ponte, doze. Duas voltas, e a semana já não passou em branco!",
+   "ex": "ponte",
+   "top": "3. PONTE",
+   "num": "12 x",
+   "nota": "2 voltas",
+   "em": "duas"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem diz que não tem tempo! O ebook Trinta Dias Contra o Sofá está no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO SEM TEMPO"
+  }
+ ],
+ "legenda": "Você sabia que, pra iniciante, 1 treino de força por semana já traz ganho? 🙌\n\nÉ o que concluiu uma revisão de 2024 sobre as primeiras 12 semanas. Depois, o corpo pede mais: a OMS recomenda 2 dias ou mais.\n\nTreino único da semana, 2 voltas:\nAgachamento: 10\nRemada com mochila: 10\nFlexão no sofá: 8\nPonte: 12\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#semtempo #treinodeforca #treinoemcasa #iniciante #vocesabia",
+ "tags": "#semtempo #treinodeforca #treinoemcasa #iniciante #vocesabia",
+ "tema": 3,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/19-uma-vez-por-semana.mp3",
+ "inicios": [
+  0,
+  143,
+  366,
+  489,
+  605,
+  731,
+  882
+ ],
+ "total": 1124,
+ "palavras": [
+  [
+   "Treinar",
+   2,
+   11
+  ],
+  [
+   "só",
+   11,
+   20
+  ],
+  [
+   "uma",
+   20,
+   25
+  ],
+  [
+   "vez",
+   25,
+   32
+  ],
+  [
+   "por",
+   32,
+   37
+  ],
+  [
+   "semana",
+   37,
+   47
+  ],
+  [
+   "serve",
+   47,
+   56
+  ],
+  [
+   "pra",
+   56,
+   64
+  ],
+  [
+   "alguma",
+   64,
+   70
+  ],
+  [
+   "coisa?",
+   70,
+   86
+  ],
+  [
+   "A",
+   98,
+   102
+  ],
+  [
+   "resposta",
+   102,
+   112
+  ],
+  [
+   "vai",
+   112,
+   119
+  ],
+  [
+   "te",
+   119,
+   122
+  ],
+  [
+   "animar!",
+   122,
+   134
+  ],
+  [
+   "Uma",
+   148,
+   151
+  ],
+  [
+   "revisão",
+   151,
+   164
+  ],
+  [
+   "concluiu",
+   164,
+   180
+  ],
+  [
+   "que,",
+   180,
+   185
+  ],
+  [
+   "pra",
+   185,
+   196
+  ],
+  [
+   "iniciante,",
+   196,
+   217
+  ],
+  [
+   "uma",
+   227,
+   232
+  ],
+  [
+   "sessão",
+   232,
+   242
+  ],
+  [
+   "de",
+   242,
+   245
+  ],
+  [
+   "força",
+   245,
+   255
+  ],
+  [
+   "por",
+   255,
+   265
+  ],
+  [
+   "semana",
+   265,
+   281
+  ],
+  [
+   "já",
+   281,
+   287
+  ],
+  [
+   "traz",
+   287,
+   296
+  ],
+  [
+   "ganho",
+   296,
+   305
+  ],
+  [
+   "nas",
+   305,
+   308
+  ],
+  [
+   "primeiras",
+   308,
+   324
+  ],
+  [
+   "doze",
+   324,
+   332
+  ],
+  [
+   "semanas.",
+   332,
+   347
+  ],
+  [
+   "Eu",
+   371,
+   373
+  ],
+  [
+   "prefiro",
+   373,
+   384
+  ],
+  [
+   "duas",
+   384,
+   390
+  ],
+  [
+   "ou",
+   390,
+   395
+  ],
+  [
+   "três!",
+   395,
+   404
+  ],
+  [
+   "Mas",
+   415,
+   420
+  ],
+  [
+   "uma",
+   420,
+   432
+  ],
+  [
+   "é",
+   432,
+   441
+  ],
+  [
+   "muito",
+   441,
+   450
+  ],
+  [
+   "melhor",
+   450,
+   460
+  ],
+  [
+   "do",
+   460,
+   463
+  ],
+  [
+   "que",
+   463,
+   466
+  ],
+  [
+   "nenhuma.",
+   466,
+   478
+  ],
+  [
+   "Então",
+   494,
+   500
+  ],
+  [
+   "escolha",
+   500,
+   515
+  ],
+  [
+   "um",
+   515,
+   518
+  ],
+  [
+   "dia.",
+   518,
+   527
+  ],
+  [
+   "Faça",
+   536,
+   542
+  ],
+  [
+   "agachamento,",
+   542,
+   558
+  ],
+  [
+   "dez",
+   558,
+   572
+  ],
+  [
+   "vezes.",
+   572,
+   589
+  ],
+  [
+   "Remada",
+   609,
+   618
+  ],
+  [
+   "com",
+   618,
+   624
+  ],
+  [
+   "mochila,",
+   624,
+   637
+  ],
+  [
+   "dez",
+   637,
+   647
+  ],
+  [
+   "vezes.",
+   647,
+   664
+  ],
+  [
+   "E",
+   664,
+   672
+  ],
+  [
+   "flexão",
+   672,
+   683
+  ],
+  [
+   "no",
+   683,
+   686
+  ],
+  [
+   "sofá,",
+   686,
+   699
+  ],
+  [
+   "oito.",
+   699,
+   722
+  ],
+  [
+   "E",
+   735,
+   737
+  ],
+  [
+   "ponte,",
+   737,
+   753
+  ],
+  [
+   "doze.",
+   753,
+   782
+  ],
+  [
+   "Duas",
+   782,
+   796
+  ],
+  [
+   "voltas,",
+   796,
+   813
+  ],
+  [
+   "e",
+   813,
+   823
+  ],
+  [
+   "a",
+   823,
+   826
+  ],
+  [
+   "semana",
+   826,
+   837
+  ],
+  [
+   "já",
+   837,
+   844
+  ],
+  [
+   "não",
+   844,
+   847
+  ],
+  [
+   "passou",
+   847,
+   855
+  ],
+  [
+   "em",
+   855,
+   859
+  ],
+  [
+   "branco!",
+   859,
+   871
+  ],
+  [
+   "Mande",
+   886,
+   893
+  ],
+  [
+   "pra",
+   893,
+   899
+  ],
+  [
+   "quem",
+   899,
+   905
+  ],
+  [
+   "diz",
+   905,
+   914
+  ],
+  [
+   "que",
+   914,
+   919
+  ],
+  [
+   "não",
+   919,
+   927
+  ],
+  [
+   "tem",
+   927,
+   934
+  ],
+  [
+   "tempo!",
+   934,
+   949
+  ],
+  [
+   "O",
+   967,
+   971
+  ],
+  [
+   "ebook",
+   971,
+   982
+  ],
+  [
+   "Trinta",
+   982,
+   998
+  ],
+  [
+   "Dias",
+   998,
+   1014
+  ],
+  [
+   "Contra",
+   1014,
+   1024
+  ],
+  [
+   "o",
+   1024,
+   1028
+  ],
+  [
+   "Sofá",
+   1028,
+   1042
+  ],
+  [
+   "está",
+   1046,
+   1053
+  ],
+  [
+   "no",
+   1053,
+   1057
+  ],
+  [
+   "link",
+   1057,
+   1064
+  ],
+  [
+   "da",
+   1064,
+   1069
+  ],
+  [
+   "bio.",
+   1069,
+   1075
+  ]
+ ]
+}

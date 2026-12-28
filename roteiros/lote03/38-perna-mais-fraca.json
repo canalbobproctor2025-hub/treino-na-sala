@@ -1,0 +1,545 @@
+{
+ "nome": "perna-mais-fraca",
+ "capa": {
+  "selo": "FAÇA O TESTE",
+  "l1": "QUAL PERNA",
+  "l2": "É MAIS FRACA?",
+  "fundo": "coral",
+  "ex": "aviao"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Uma das suas pernas é mais fraca que a outra. Vamos descobrir qual!",
+   "ex": "aviao",
+   "top": "QUAL É A FRACA?",
+   "nota": "faça o teste",
+   "em": "descobrir"
+  },
+  {
+   "t": "ex",
+   "n": "Teste um: fique num pé só, trinta segundos. Em qual lado você balança mais?",
+   "ex": "equilibrio",
+   "top": "TESTE 1",
+   "crono": true
+  },
+  {
+   "t": "ex",
+   "n": "Teste dois: afundo pra trás, oito de cada lado. Qual perna cansou primeiro?",
+   "ex": "afundoTras",
+   "top": "TESTE 2",
+   "num": "8 CADA LADO"
+  },
+  {
+   "t": "nina",
+   "n": "Uma pequena diferença é normal. Mas dá pra equilibrar!",
+   "top": "É NORMAL",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "Tenho 4 iguais",
+   "bem": "diferenca"
+  },
+  {
+   "t": "ex",
+   "n": "Comece sempre pela perna fraca. A forte faz o mesmo número, e não mais.",
+   "ex": "aviao",
+   "top": "COMECE PELA FRACA",
+   "nota": "mesmo número",
+   "em": "mesmo",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Avião, seis de cada lado. E ponte com uma perna, oito.",
+   "ex": "ponteUni",
+   "top": "2 EXERCÍCIOS",
+   "num": "6 E 8 CADA"
+  },
+  {
+   "t": "fim",
+   "n": "Comente: direita ou esquerda? E equilibre com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "DIREITA OU ESQUERDA?"
+  }
+ ],
+ "legenda": "Você sabia que quase todo mundo tem um lado um pouco mais forte? 🦩\n\nTeste:\n1. Um pé só por 30 segundos de cada lado\n2. Afundo pra trás: 8 de cada lado\n\nComo equilibrar: comece pela perna fraca e faça o mesmo número na forte. Avião, 6 cada, e ponte com uma perna, 8 cada.\n\nQual é a sua mais fraca? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#teste #equilibrio #pernas #treinoemcasa #desafio",
+ "tags": "#teste #equilibrio #pernas #treinoemcasa #desafio",
+ "tema": 2,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/38-perna-mais-fraca.mp3",
+ "inicios": [
+  0,
+  152,
+  322,
+  517,
+  626,
+  798,
+  933
+ ],
+ "total": 1217,
+ "palavras": [
+  [
+   "Uma",
+   2,
+   5
+  ],
+  [
+   "das",
+   5,
+   8
+  ],
+  [
+   "suas",
+   8,
+   15
+  ],
+  [
+   "pernas",
+   15,
+   29
+  ],
+  [
+   "é",
+   29,
+   35
+  ],
+  [
+   "mais",
+   35,
+   47
+  ],
+  [
+   "fraca",
+   47,
+   61
+  ],
+  [
+   "que",
+   61,
+   66
+  ],
+  [
+   "a",
+   66,
+   69
+  ],
+  [
+   "outra.",
+   69,
+   80
+  ],
+  [
+   "Vamos",
+   95,
+   102
+  ],
+  [
+   "descobrir",
+   102,
+   118
+  ],
+  [
+   "qual!",
+   118,
+   138
+  ],
+  [
+   "Teste",
+   156,
+   199
+  ],
+  [
+   "um:",
+   199,
+   202
+  ],
+  [
+   "fique",
+   202,
+   203
+  ],
+  [
+   "num",
+   202,
+   203
+  ],
+  [
+   "pé",
+   202,
+   205
+  ],
+  [
+   "só,",
+   205,
+   215
+  ],
+  [
+   "trinta",
+   215,
+   230
+  ],
+  [
+   "segundos.",
+   230,
+   249
+  ],
+  [
+   "Em",
+   254,
+   260
+  ],
+  [
+   "qual",
+   260,
+   267
+  ],
+  [
+   "lado",
+   267,
+   277
+  ],
+  [
+   "você",
+   277,
+   284
+  ],
+  [
+   "balança",
+   284,
+   296
+  ],
+  [
+   "mais?",
+   296,
+   307
+  ],
+  [
+   "Teste",
+   326,
+   332
+  ],
+  [
+   "dois:",
+   332,
+   346
+  ],
+  [
+   "afundo",
+   346,
+   360
+  ],
+  [
+   "pra",
+   360,
+   374
+  ],
+  [
+   "trás,",
+   374,
+   384
+  ],
+  [
+   "oito",
+   384,
+   414
+  ],
+  [
+   "de",
+   414,
+   421
+  ],
+  [
+   "cada",
+   421,
+   428
+  ],
+  [
+   "lado.",
+   428,
+   441
+  ],
+  [
+   "Qual",
+   460,
+   466
+  ],
+  [
+   "perna",
+   466,
+   481
+  ],
+  [
+   "cansou",
+   481,
+   493
+  ],
+  [
+   "primeiro?",
+   493,
+   504
+  ],
+  [
+   "Uma",
+   522,
+   523
+  ],
+  [
+   "pequena",
+   523,
+   531
+  ],
+  [
+   "diferença",
+   531,
+   539
+  ],
+  [
+   "é",
+   539,
+   551
+  ],
+  [
+   "normal.",
+   551,
+   559
+  ],
+  [
+   "Mas",
+   578,
+   588
+  ],
+  [
+   "dá",
+   588,
+   593
+  ],
+  [
+   "pra",
+   593,
+   598
+  ],
+  [
+   "equilibrar!",
+   598,
+   615
+  ],
+  [
+   "Comece",
+   631,
+   640
+  ],
+  [
+   "sempre",
+   640,
+   650
+  ],
+  [
+   "pela",
+   650,
+   658
+  ],
+  [
+   "perna",
+   658,
+   666
+  ],
+  [
+   "fraca.",
+   666,
+   680
+  ],
+  [
+   "A",
+   697,
+   701
+  ],
+  [
+   "forte",
+   701,
+   715
+  ],
+  [
+   "faz",
+   715,
+   726
+  ],
+  [
+   "o",
+   726,
+   731
+  ],
+  [
+   "mesmo",
+   731,
+   739
+  ],
+  [
+   "número,",
+   739,
+   756
+  ],
+  [
+   "e",
+   756,
+   764
+  ],
+  [
+   "não",
+   764,
+   771
+  ],
+  [
+   "mais.",
+   771,
+   782
+  ],
+  [
+   "Avião,",
+   803,
+   818
+  ],
+  [
+   "seis",
+   818,
+   834
+  ],
+  [
+   "de",
+   834,
+   839
+  ],
+  [
+   "cada",
+   839,
+   845
+  ],
+  [
+   "lado.",
+   845,
+   859
+  ],
+  [
+   "E",
+   859,
+   871
+  ],
+  [
+   "ponte",
+   871,
+   878
+  ],
+  [
+   "com",
+   878,
+   882
+  ],
+  [
+   "uma",
+   882,
+   887
+  ],
+  [
+   "perna,",
+   887,
+   898
+  ],
+  [
+   "oito.",
+   898,
+   924
+  ],
+  [
+   "Comente:",
+   938,
+   956
+  ],
+  [
+   "direita",
+   964,
+   984
+  ],
+  [
+   "ou",
+   984,
+   993
+  ],
+  [
+   "esquerda?",
+   993,
+   1011
+  ],
+  [
+   "E",
+   1026,
+   1033
+  ],
+  [
+   "equilibre",
+   1033,
+   1046
+  ],
+  [
+   "com",
+   1046,
+   1052
+  ],
+  [
+   "o",
+   1052,
+   1056
+  ],
+  [
+   "ebook",
+   1056,
+   1066
+  ],
+  [
+   "Trinta",
+   1066,
+   1083
+  ],
+  [
+   "Dias",
+   1083,
+   1101
+  ],
+  [
+   "Contra",
+   1101,
+   1113
+  ],
+  [
+   "o",
+   1113,
+   1117
+  ],
+  [
+   "Sofá,",
+   1117,
+   1132
+  ],
+  [
+   "no",
+   1139,
+   1144
+  ],
+  [
+   "link",
+   1144,
+   1154
+  ],
+  [
+   "da",
+   1154,
+   1159
+  ],
+  [
+   "bio.",
+   1159,
+   1168
+  ]
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "nome": "dia-seguinte-da-festa",
+ "capa": {
+  "selo": "DIA SEGUINTE",
+  "l1": "DORMIU POUCO?",
+  "l2": "FAÇA SÓ ISTO",
+  "fundo": "petroleo",
+  "ex": "crianca"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Dormiu às cinco da manhã? Hoje não é dia de treino pesado.",
+   "ex": "deitada",
+   "top": "DORMIU POUCO?",
+   "nota": "nada de peso hoje",
+   "em": "pesado"
+  },
+  {
+   "t": "parte",
+   "n": "Pouco sono e bebida me deixam cansado. Hoje, pegue leve comigo!",
+   "parte": "coracao",
+   "humor": "sono",
+   "top": "PEGUE LEVE",
+   "balao": "Por favor!",
+   "bem": "leve"
+  },
+  {
+   "t": "lista",
+   "n": "Primeiro: água, comida de verdade e, se der, uma soneca.",
+   "top": "PRIMEIRO",
+   "itens": [
+    "Água",
+    "Comida de verdade",
+    "Uma soneca"
+   ],
+   "ems": [
+    "agua",
+    "comida",
+    "soneca"
+   ],
+   "sofa": "folgado"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, caminhe dez minutos, devagar, de preferência na sombra.",
+   "ex": "caminhar",
+   "top": "CAMINHE DEVAGAR",
+   "num": "10 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "E solte as costas: um minuto na postura da criança, respirando fundo.",
+   "ex": "crianca",
+   "top": "SOLTE AS COSTAS",
+   "num": "1 MINUTO"
+  },
+  {
+   "t": "nina",
+   "n": "Está com tontura, enjoo ou coração disparado? Descanse, e procure ajuda se não passar.",
+   "top": "PASSOU MAL?",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem virou a noite! Amanhã começa o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA TURMA",
+   "balao": "Amanhã, né?"
+  }
+ ],
+ "legenda": "Você sabia que descansar também faz parte do treino? 😴\n\nDepois de uma noite curta:\n1. Água e comida de verdade\n2. Uma soneca, se der\n3. Caminhada leve de 10 minutos\n4. Postura da criança por 1 minuto\n\nTreino forte fica pra amanhã. Passou mal e não melhora? Procure atendimento.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#anonovo #descanso #treinoemcasa #recuperacao #bemestar",
+ "tags": "#anonovo #descanso #treinoemcasa #recuperacao #bemestar",
+ "tema": 1,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/17-dia-seguinte-da-festa.mp3",
+ "inicios": [
+  0,
+  115,
+  266,
+  417,
+  568,
+  731,
+  907
+ ],
+ "total": 1149,
+ "palavras": [
+  [
+   "Dormiu",
+   2,
+   11
+  ],
+  [
+   "às",
+   11,
+   22
+  ],
+  [
+   "cinco",
+   22,
+   27
+  ],
+  [
+   "da",
+   27,
+   34
+  ],
+  [
+   "manhã?",
+   34,
+   44
+  ],
+  [
+   "Hoje",
+   56,
+   61
+  ],
+  [
+   "não",
+   61,
+   66
+  ],
+  [
+   "é",
+   66,
+   71
+  ],
+  [
+   "dia",
+   71,
+   73
+  ],
+  [
+   "de",
+   73,
+   77
+  ],
+  [
+   "treino",
+   77,
+   83
+  ],
+  [
+   "pesado.",
+   83,
+   102
+  ],
+  [
+   "Pouco",
+   119,
+   125
+  ],
+  [
+   "sono",
+   125,
+   132
+  ],
+  [
+   "e",
+   132,
+   137
+  ],
+  [
+   "bebida",
+   137,
+   147
+  ],
+  [
+   "me",
+   147,
+   152
+  ],
+  [
+   "deixam",
+   152,
+   161
+  ],
+  [
+   "cansado.",
+   161,
+   184
+  ],
+  [
+   "Hoje,",
+   200,
+   211
+  ],
+  [
+   "pegue",
+   211,
+   223
+  ],
+  [
+   "leve",
+   223,
+   234
+  ],
+  [
+   "comigo!",
+   234,
+   245
+  ],
+  [
+   "Primeiro:",
+   270,
+   287
+  ],
+  [
+   "água,",
+   302,
+   315
+  ],
+  [
+   "comida",
+   326,
+   334
+  ],
+  [
+   "de",
+   334,
+   340
+  ],
+  [
+   "verdade",
+   340,
+   350
+  ],
+  [
+   "e,",
+   350,
+   364
+  ],
+  [
+   "se",
+   364,
+   368
+  ],
+  [
+   "der,",
+   368,
+   376
+  ],
+  [
+   "uma",
+   376,
+   383
+  ],
+  [
+   "soneca.",
+   383,
+   405
+  ],
+  [
+   "Depois,",
+   421,
+   431
+  ],
+  [
+   "caminhe",
+   439,
+   448
+  ],
+  [
+   "dez",
+   448,
+   459
+  ],
+  [
+   "minutos,",
+   459,
+   477
+  ],
+  [
+   "devagar,",
+   488,
+   503
+  ],
+  [
+   "de",
+   514,
+   519
+  ],
+  [
+   "preferência",
+   519,
+   537
+  ],
+  [
+   "na",
+   537,
+   542
+  ],
+  [
+   "sombra.",
+   542,
+   557
+  ],
+  [
+   "E",
+   574,
+   576
+  ],
+  [
+   "solte",
+   576,
+   588
+  ],
+  [
+   "as",
+   588,
+   592
+  ],
+  [
+   "costas:",
+   592,
+   609
+  ],
+  [
+   "um",
+   625,
+   630
+  ],
+  [
+   "minuto",
+   630,
+   646
+  ],
+  [
+   "na",
+   646,
+   650
+  ],
+  [
+   "postura",
+   650,
+   661
+  ],
+  [
+   "da",
+   661,
+   665
+  ],
+  [
+   "criança,",
+   665,
+   680
+  ],
+  [
+   "respirando",
+   694,
+   704
+  ],
+  [
+   "fundo.",
+   704,
+   717
+  ],
+  [
+   "Está",
+   736,
+   740
+  ],
+  [
+   "com",
+   740,
+   745
+  ],
+  [
+   "tontura,",
+   745,
+   764
+  ],
+  [
+   "enjoo",
+   764,
+   777
+  ],
+  [
+   "ou",
+   777,
+   790
+  ],
+  [
+   "coração",
+   790,
+   799
+  ],
+  [
+   "disparado?",
+   799,
+   819
+  ],
+  [
+   "Descanse,",
+   819,
+   850
+  ],
+  [
+   "e",
+   850,
+   860
+  ],
+  [
+   "procure",
+   860,
+   866
+  ],
+  [
+   "ajuda",
+   866,
+   878
+  ],
+  [
+   "se",
+   878,
+   884
+  ],
+  [
+   "não",
+   884,
+   886
+  ],
+  [
+   "passar.",
+   886,
+   895
+  ],
+  [
+   "Mande",
+   911,
+   918
+  ],
+  [
+   "pra",
+   918,
+   923
+  ],
+  [
+   "quem",
+   923,
+   929
+  ],
+  [
+   "virou",
+   929,
+   938
+  ],
+  [
+   "a",
+   938,
+   942
+  ],
+  [
+   "noite!",
+   942,
+   955
+  ],
+  [
+   "Amanhã",
+   973,
+   985
+  ],
+  [
+   "começa",
+   985,
+   992
+  ],
+  [
+   "o",
+   992,
+   1000
+  ],
+  [
+   "ebook",
+   1000,
+   1011
+  ],
+  [
+   "Trinta",
+   1011,
+   1022
+  ],
+  [
+   "Dias",
+   1022,
+   1038
+  ],
+  [
+   "Contra",
+   1038,
+   1048
+  ],
+  [
+   "o",
+   1048,
+   1052
+  ],
+  [
+   "Sofá,",
+   1052,
+   1067
+  ],
+  [
+   "no",
+   1073,
+   1076
+  ],
+  [
+   "link",
+   1076,
+   1086
+  ],
+  [
+   "da",
+   1086,
+   1091
+  ],
+  [
+   "bio.",
+   1091,
+   1100
+  ]
+ ]
+}

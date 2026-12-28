@@ -1,0 +1,544 @@
+{
+ "nome": "tres-niveis-agachamento",
+ "capa": {
+  "selo": "QUAL É O SEU?",
+  "l1": "3 NÍVEIS DE",
+  "l2": "AGACHAMENTO",
+  "fundo": "azul",
+  "ex": "agachaPulsa"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Existem três níveis de agachamento. Será que você passa do segundo?",
+   "ex": "agachamento",
+   "top": "3 NÍVEIS",
+   "nota": "qual é o seu?",
+   "em": "sera"
+  },
+  {
+   "t": "ex",
+   "n": "Nível um: sente e levante do sofá. Conseguiu quinze? Passe de fase!",
+   "ex": "sentarLevantar",
+   "top": "NÍVEL 1",
+   "num": "15 x",
+   "balao": "Fique mais!",
+   "bem": "sofa"
+  },
+  {
+   "t": "ex",
+   "n": "Nível dois: sem o sofá, descendo em três segundos. Quinze também.",
+   "ex": "agachamento",
+   "top": "NÍVEL 2",
+   "num": "15 x",
+   "nota": "desça em 3 segundos",
+   "em": "descendo",
+   "ciclo": 100
+  },
+  {
+   "t": "ex",
+   "n": "Nível três: desça e fique lá, dando pulsinhos. Vinte segundos sem subir!",
+   "ex": "agachaPulsa",
+   "top": "NÍVEL 3",
+   "crono": true
+  },
+  {
+   "t": "parte",
+   "n": "Tremeu? Sou eu, a sua coxa, pedindo socorro. Quer dizer, dando parabéns!",
+   "parte": "musculo",
+   "humor": "dor",
+   "humor2": "feliz",
+   "em2": "parabens",
+   "top": "TREMEU?",
+   "balao": "Socorro!",
+   "bem": "socorro"
+  },
+  {
+   "t": "nina",
+   "n": "Só passe de nível sem dor no joelho e com o pé inteiro no chão.",
+   "top": "REGRA DO JOGO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Comente o seu nível! E suba com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL É O SEU NÍVEL?"
+  }
+ ],
+ "legenda": "Você sabia que dá pra deixar o agachamento mais difícil sem nenhum peso? 🎮\n\nNível 1: sentar e levantar do sofá, 15\nNível 2: sem sofá, descendo em 3 segundos, 15\nNível 3: embaixo, pulsando por 20 segundos\n\nSó passe de fase sem dor e com o pé inteiro no chão.\n\nQual é o seu nível? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#agachamento #niveis #treinoemcasa #pernas #desafio",
+ "tags": "#agachamento #niveis #treinoemcasa #pernas #desafio",
+ "tema": 4,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/40-tres-niveis-agachamento.mp3",
+ "inicios": [
+  0,
+  129,
+  284,
+  451,
+  632,
+  809,
+  932
+ ],
+ "total": 1150,
+ "palavras": [
+  [
+   "Existem",
+   2,
+   13
+  ],
+  [
+   "três",
+   13,
+   26
+  ],
+  [
+   "níveis",
+   26,
+   37
+  ],
+  [
+   "de",
+   37,
+   41
+  ],
+  [
+   "agachamento.",
+   41,
+   56
+  ],
+  [
+   "Será",
+   68,
+   79
+  ],
+  [
+   "que",
+   79,
+   85
+  ],
+  [
+   "você",
+   85,
+   91
+  ],
+  [
+   "passa",
+   91,
+   98
+  ],
+  [
+   "do",
+   98,
+   104
+  ],
+  [
+   "segundo?",
+   104,
+   113
+  ],
+  [
+   "Nível",
+   139,
+   143
+  ],
+  [
+   "um:",
+   143,
+   158
+  ],
+  [
+   "sente",
+   158,
+   164
+  ],
+  [
+   "e",
+   164,
+   171
+  ],
+  [
+   "levante",
+   171,
+   179
+  ],
+  [
+   "do",
+   179,
+   184
+  ],
+  [
+   "sofá.",
+   184,
+   195
+  ],
+  [
+   "Conseguiu",
+   203,
+   217
+  ],
+  [
+   "quinze?",
+   217,
+   242
+  ],
+  [
+   "Passe",
+   242,
+   252
+  ],
+  [
+   "de",
+   252,
+   258
+  ],
+  [
+   "fase!",
+   258,
+   270
+  ],
+  [
+   "Nível",
+   290,
+   296
+  ],
+  [
+   "dois:",
+   296,
+   321
+  ],
+  [
+   "sem",
+   321,
+   329
+  ],
+  [
+   "o",
+   329,
+   334
+  ],
+  [
+   "sofá,",
+   334,
+   348
+  ],
+  [
+   "descendo",
+   355,
+   367
+  ],
+  [
+   "em",
+   367,
+   372
+  ],
+  [
+   "três",
+   372,
+   382
+  ],
+  [
+   "segundos.",
+   382,
+   397
+  ],
+  [
+   "Quinze",
+   397,
+   425
+  ],
+  [
+   "também.",
+   425,
+   437
+  ],
+  [
+   "Nível",
+   456,
+   463
+  ],
+  [
+   "três:",
+   463,
+   491
+  ],
+  [
+   "desça",
+   491,
+   505
+  ],
+  [
+   "e",
+   505,
+   512
+  ],
+  [
+   "fique",
+   512,
+   521
+  ],
+  [
+   "lá,",
+   521,
+   533
+  ],
+  [
+   "dando",
+   541,
+   549
+  ],
+  [
+   "pulsinhos.",
+   549,
+   575
+  ],
+  [
+   "Vinte",
+   575,
+   587
+  ],
+  [
+   "segundos",
+   587,
+   602
+  ],
+  [
+   "sem",
+   602,
+   610
+  ],
+  [
+   "subir!",
+   610,
+   619
+  ],
+  [
+   "Tremeu?",
+   637,
+   653
+  ],
+  [
+   "Sou",
+   664,
+   671
+  ],
+  [
+   "eu,",
+   671,
+   680
+  ],
+  [
+   "a",
+   680,
+   684
+  ],
+  [
+   "sua",
+   684,
+   688
+  ],
+  [
+   "coxa,",
+   688,
+   701
+  ],
+  [
+   "pedindo",
+   701,
+   711
+  ],
+  [
+   "socorro.",
+   711,
+   730
+  ],
+  [
+   "Quer",
+   740,
+   744
+  ],
+  [
+   "dizer,",
+   744,
+   754
+  ],
+  [
+   "dando",
+   766,
+   771
+  ],
+  [
+   "parabéns!",
+   771,
+   799
+  ],
+  [
+   "Só",
+   814,
+   819
+  ],
+  [
+   "passe",
+   819,
+   830
+  ],
+  [
+   "de",
+   830,
+   836
+  ],
+  [
+   "nível",
+   836,
+   845
+  ],
+  [
+   "sem",
+   845,
+   851
+  ],
+  [
+   "dor",
+   851,
+   859
+  ],
+  [
+   "no",
+   859,
+   863
+  ],
+  [
+   "joelho",
+   863,
+   878
+  ],
+  [
+   "e",
+   878,
+   883
+  ],
+  [
+   "com",
+   883,
+   887
+  ],
+  [
+   "o",
+   887,
+   890
+  ],
+  [
+   "pé",
+   890,
+   895
+  ],
+  [
+   "inteiro",
+   895,
+   907
+  ],
+  [
+   "no",
+   907,
+   913
+  ],
+  [
+   "chão.",
+   913,
+   922
+  ],
+  [
+   "Comente",
+   936,
+   945
+  ],
+  [
+   "o",
+   945,
+   949
+  ],
+  [
+   "seu",
+   949,
+   952
+  ],
+  [
+   "nível!",
+   952,
+   965
+  ],
+  [
+   "E",
+   977,
+   985
+  ],
+  [
+   "suba",
+   985,
+   997
+  ],
+  [
+   "com",
+   997,
+   1000
+  ],
+  [
+   "o",
+   1000,
+   1004
+  ],
+  [
+   "ebook",
+   1004,
+   1015
+  ],
+  [
+   "Trinta",
+   1015,
+   1026
+  ],
+  [
+   "Dias",
+   1026,
+   1040
+  ],
+  [
+   "Contra",
+   1040,
+   1050
+  ],
+  [
+   "o",
+   1050,
+   1054
+  ],
+  [
+   "Sofá,",
+   1054,
+   1068
+  ],
+  [
+   "no",
+   1068,
+   1077
+  ],
+  [
+   "link",
+   1077,
+   1087
+  ],
+  [
+   "da",
+   1087,
+   1093
+  ],
+  [
+   "bio.",
+   1093,
+   1101
+  ]
+ ]
+}

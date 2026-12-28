@@ -1,0 +1,543 @@
+{
+ "nome": "burpee-sem-medo",
+ "capa": {
+  "selo": "SEM PULO",
+  "l1": "BURPEE",
+  "l2": "PRA INICIANTE",
+  "fundo": "petroleo",
+  "ex": "burpee"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Todo mundo odeia burpee. É porque ninguém ensinou a versão fácil!",
+   "ex": "burpee",
+   "top": "VOCÊ ODEIA BURPEE?",
+   "nota": "tem versão fácil",
+   "em": "versao"
+  },
+  {
+   "t": "ex",
+   "n": "Passo um: agache e coloque as mãos no chão.",
+   "ex": "agachamento",
+   "top": "1. AGACHE",
+   "nota": "mãos no chão",
+   "em": "maos"
+  },
+  {
+   "t": "ex",
+   "n": "Passo dois: leve um pé pra trás, depois o outro. Você está na prancha!",
+   "ex": "pranchaAlta",
+   "top": "2. UM PÉ, DEPOIS O OUTRO",
+   "nota": "prancha",
+   "em": "prancha"
+  },
+  {
+   "t": "ex",
+   "n": "Passo três: volte um pé de cada vez e fique em pé. Sem pulo, sem drama.",
+   "ex": "burpee",
+   "top": "3. VOLTE E LEVANTE",
+   "num": "SEM PULO",
+   "sofa": "susto",
+   "balao": "Cansei de ver",
+   "bem": "drama"
+  },
+  {
+   "t": "duo",
+   "n": "Cuidado na prancha: não deixe o quadril cair. Aperte a barriga.",
+   "a": [
+    "pranchaCaida",
+    "QUADRIL CAI"
+   ],
+   "b": [
+    "pranchaAlta",
+    "CORPO RETO"
+   ],
+   "top": "CUIDADO",
+   "em2": "aperte"
+  },
+  {
+   "t": "ex",
+   "n": "Comece com cinco, descanse e repita três vezes.",
+   "ex": "burpee",
+   "top": "COMECE ASSIM",
+   "num": "3 x 5"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem odeia burpee! E vença o medo com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA QUEM ODEIA"
+  }
+ ],
+ "legenda": "Você sabia que o burpee não precisa ter pulo? 😅\n\n1. Agache e apoie as mãos no chão\n2. Um pé pra trás, depois o outro\n3. Volte um pé de cada vez e levante\n\n3 séries de 5. Ainda é difícil? Apoie as mãos no sofá.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#burpee #cardio #treinoemcasa #iniciante #semimpacto",
+ "tags": "#burpee #cardio #treinoemcasa #iniciante #semimpacto",
+ "tema": 0,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/36-burpee-sem-medo.mp3",
+ "inicios": [
+  0,
+  134,
+  231,
+  407,
+  591,
+  722,
+  830
+ ],
+ "total": 1068,
+ "palavras": [
+  [
+   "Todo",
+   2,
+   7
+  ],
+  [
+   "mundo",
+   7,
+   19
+  ],
+  [
+   "odeia",
+   19,
+   32
+  ],
+  [
+   "burpee.",
+   32,
+   47
+  ],
+  [
+   "É",
+   57,
+   60
+  ],
+  [
+   "porque",
+   60,
+   68
+  ],
+  [
+   "ninguém",
+   68,
+   80
+  ],
+  [
+   "ensinou",
+   80,
+   95
+  ],
+  [
+   "a",
+   95,
+   98
+  ],
+  [
+   "versão",
+   98,
+   106
+  ],
+  [
+   "fácil!",
+   106,
+   121
+  ],
+  [
+   "Passo",
+   139,
+   148
+  ],
+  [
+   "um:",
+   148,
+   166
+  ],
+  [
+   "agache",
+   166,
+   184
+  ],
+  [
+   "e",
+   184,
+   191
+  ],
+  [
+   "coloque",
+   191,
+   201
+  ],
+  [
+   "as",
+   201,
+   205
+  ],
+  [
+   "mãos",
+   205,
+   211
+  ],
+  [
+   "no",
+   211,
+   214
+  ],
+  [
+   "chão.",
+   214,
+   221
+  ],
+  [
+   "Passo",
+   236,
+   241
+  ],
+  [
+   "dois:",
+   241,
+   264
+  ],
+  [
+   "leve",
+   264,
+   271
+  ],
+  [
+   "um",
+   271,
+   277
+  ],
+  [
+   "pé",
+   277,
+   279
+  ],
+  [
+   "pra",
+   279,
+   284
+  ],
+  [
+   "trás,",
+   284,
+   295
+  ],
+  [
+   "depois",
+   309,
+   319
+  ],
+  [
+   "o",
+   319,
+   328
+  ],
+  [
+   "outro.",
+   328,
+   338
+  ],
+  [
+   "Você",
+   359,
+   365
+  ],
+  [
+   "está",
+   365,
+   374
+  ],
+  [
+   "na",
+   374,
+   377
+  ],
+  [
+   "prancha!",
+   377,
+   396
+  ],
+  [
+   "Passo",
+   412,
+   419
+  ],
+  [
+   "três:",
+   419,
+   443
+  ],
+  [
+   "volte",
+   443,
+   451
+  ],
+  [
+   "um",
+   451,
+   458
+  ],
+  [
+   "pé",
+   458,
+   466
+  ],
+  [
+   "de",
+   466,
+   469
+  ],
+  [
+   "cada",
+   469,
+   475
+  ],
+  [
+   "vez",
+   475,
+   487
+  ],
+  [
+   "e",
+   487,
+   496
+  ],
+  [
+   "fique",
+   496,
+   504
+  ],
+  [
+   "em",
+   504,
+   510
+  ],
+  [
+   "pé.",
+   510,
+   518
+  ],
+  [
+   "Sem",
+   528,
+   540
+  ],
+  [
+   "pulo,",
+   540,
+   557
+  ],
+  [
+   "sem",
+   561,
+   564
+  ],
+  [
+   "drama.",
+   564,
+   577
+  ],
+  [
+   "Cuidado",
+   596,
+   609
+  ],
+  [
+   "na",
+   609,
+   615
+  ],
+  [
+   "prancha:",
+   615,
+   631
+  ],
+  [
+   "não",
+   637,
+   640
+  ],
+  [
+   "deixe",
+   640,
+   651
+  ],
+  [
+   "o",
+   651,
+   652
+  ],
+  [
+   "quadril",
+   652,
+   659
+  ],
+  [
+   "cair.",
+   659,
+   670
+  ],
+  [
+   "Aperte",
+   679,
+   689
+  ],
+  [
+   "a",
+   689,
+   694
+  ],
+  [
+   "barriga.",
+   694,
+   712
+  ],
+  [
+   "Comece",
+   726,
+   734
+  ],
+  [
+   "com",
+   734,
+   739
+  ],
+  [
+   "cinco,",
+   739,
+   760
+  ],
+  [
+   "descanse",
+   760,
+   779
+  ],
+  [
+   "e",
+   779,
+   784
+  ],
+  [
+   "repita",
+   784,
+   794
+  ],
+  [
+   "três",
+   794,
+   803
+  ],
+  [
+   "vezes.",
+   803,
+   815
+  ],
+  [
+   "Mande",
+   834,
+   841
+  ],
+  [
+   "pra",
+   841,
+   844
+  ],
+  [
+   "quem",
+   844,
+   849
+  ],
+  [
+   "odeia",
+   849,
+   859
+  ],
+  [
+   "burpee!",
+   859,
+   876
+  ],
+  [
+   "E",
+   881,
+   889
+  ],
+  [
+   "vença",
+   889,
+   898
+  ],
+  [
+   "o",
+   898,
+   900
+  ],
+  [
+   "medo",
+   900,
+   909
+  ],
+  [
+   "com",
+   909,
+   917
+  ],
+  [
+   "o",
+   917,
+   920
+  ],
+  [
+   "ebook",
+   920,
+   931
+  ],
+  [
+   "Trinta",
+   931,
+   946
+  ],
+  [
+   "Dias",
+   946,
+   961
+  ],
+  [
+   "Contra",
+   961,
+   969
+  ],
+  [
+   "o",
+   969,
+   973
+  ],
+  [
+   "Sofá,",
+   973,
+   986
+  ],
+  [
+   "no",
+   991,
+   995
+  ],
+  [
+   "link",
+   995,
+   1005
+  ],
+  [
+   "da",
+   1005,
+   1010
+  ],
+  [
+   "bio.",
+   1010,
+   1019
+  ]
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "nome": "braco-firme-em-casa",
+ "capa": {
+  "selo": "SEM HALTER",
+  "l1": "BRAÇO FRACO?",
+  "l2": "FAÇA ISTO",
+  "fundo": "petroleo",
+  "ex": "tricepsSofa"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Braço sem força? Faça isto em casa, com o que você já tem!",
+   "ex": "tricepsSofa",
+   "top": "BRAÇO SEM FORÇA?",
+   "balao": "Com o que tem?",
+   "bem": "casa"
+  },
+  {
+   "t": "ex",
+   "n": "Um: flexão com as mãos no sofá. Dez vezes, com o corpo reto.",
+   "ex": "flexaoSofa",
+   "top": "1. FLEXÃO NO SOFÁ",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: tríceps no sofá. Oito vezes, com o bumbum perto do assento.",
+   "ex": "tricepsSofa",
+   "top": "2. TRÍCEPS NO SOFÁ",
+   "num": "8 x",
+   "nota": "bumbum perto",
+   "em": "bumbum"
+  },
+  {
+   "t": "ex",
+   "n": "Três: rosca com garrafa. Doze vezes, descendo devagar.",
+   "ex": "rosca",
+   "top": "3. ROSCA",
+   "num": "12 x",
+   "nota": "desça devagar",
+   "em": "descendo"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: empurre as garrafas pra cima. Dez vezes, sem dobrar as costas.",
+   "ex": "desenvolver",
+   "top": "4. PRA CIMA",
+   "num": "10 x"
+  },
+  {
+   "t": "lista",
+   "n": "Descanse um minuto e repita três vezes. Faça duas ou três vezes por semana.",
+   "top": "O PLANO",
+   "itens": [
+    "4 exercícios em sequência",
+    "1 minuto de descanso",
+    "3 voltas",
+    "2 ou 3 vezes por semana"
+   ],
+   "ems": [
+    "descanse",
+    "minuto",
+    "repita",
+    "duas"
+   ],
+   "sofa": "susto"
+  },
+  {
+   "t": "fim",
+   "n": "Salve este treino! E o ebook Trinta Dias Contra o Sofá traz um plano pra cada dia, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "balao": "Contra mim?"
+  }
+ ],
+ "legenda": "Você sabia que o sofá e duas garrafas já montam um treino de braço? 💪\n\n1. Flexão no sofá: 10\n2. Tríceps no sofá: 8\n3. Rosca com garrafa: 12\n4. Garrafas pra cima: 10\n\nDescanse 1 minuto e faça 3 voltas, 2 ou 3 vezes por semana. Sofá encostado na parede! Doeu o ombro? Troque o tríceps por flexão na parede.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#braco #triceps #treinoemcasa #semacademia #exercicioemcasa",
+ "tags": "#braco #triceps #treinoemcasa #semacademia #exercicioemcasa",
+ "tema": 1,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/02-braco-firme-em-casa.mp3",
+ "inicios": [
+  0,
+  130,
+  265,
+  447,
+  575,
+  766,
+  958
+ ],
+ "total": 1222,
+ "palavras": [
+  [
+   "Braço",
+   2,
+   13
+  ],
+  [
+   "sem",
+   13,
+   20
+  ],
+  [
+   "força?",
+   20,
+   31
+  ],
+  [
+   "Faça",
+   46,
+   55
+  ],
+  [
+   "isto",
+   55,
+   66
+  ],
+  [
+   "em",
+   66,
+   71
+  ],
+  [
+   "casa,",
+   71,
+   81
+  ],
+  [
+   "com",
+   86,
+   91
+  ],
+  [
+   "o",
+   91,
+   94
+  ],
+  [
+   "que",
+   94,
+   97
+  ],
+  [
+   "você",
+   97,
+   105
+  ],
+  [
+   "já",
+   105,
+   112
+  ],
+  [
+   "tem!",
+   112,
+   119
+  ],
+  [
+   "Um:",
+   134,
+   137
+  ],
+  [
+   "flexão",
+   137,
+   149
+  ],
+  [
+   "com",
+   149,
+   153
+  ],
+  [
+   "as",
+   153,
+   157
+  ],
+  [
+   "mãos",
+   157,
+   164
+  ],
+  [
+   "no",
+   164,
+   167
+  ],
+  [
+   "sofá.",
+   167,
+   180
+  ],
+  [
+   "Dez",
+   180,
+   199
+  ],
+  [
+   "vezes,",
+   199,
+   214
+  ],
+  [
+   "com",
+   214,
+   225
+  ],
+  [
+   "o",
+   225,
+   230
+  ],
+  [
+   "corpo",
+   230,
+   236
+  ],
+  [
+   "reto.",
+   236,
+   256
+  ],
+  [
+   "Dois:",
+   269,
+   279
+  ],
+  [
+   "tríceps",
+   279,
+   316
+  ],
+  [
+   "no",
+   316,
+   324
+  ],
+  [
+   "sofá.",
+   324,
+   341
+  ],
+  [
+   "Oito",
+   341,
+   370
+  ],
+  [
+   "vezes,",
+   370,
+   384
+  ],
+  [
+   "com",
+   384,
+   393
+  ],
+  [
+   "o",
+   393,
+   397
+  ],
+  [
+   "bumbum",
+   397,
+   405
+  ],
+  [
+   "perto",
+   405,
+   415
+  ],
+  [
+   "do",
+   415,
+   421
+  ],
+  [
+   "assento.",
+   421,
+   438
+  ],
+  [
+   "Três:",
+   452,
+   460
+  ],
+  [
+   "rosca",
+   460,
+   482
+  ],
+  [
+   "com",
+   482,
+   487
+  ],
+  [
+   "garrafa.",
+   487,
+   505
+  ],
+  [
+   "Doze",
+   505,
+   517
+  ],
+  [
+   "vezes,",
+   517,
+   532
+  ],
+  [
+   "descendo",
+   532,
+   551
+  ],
+  [
+   "devagar.",
+   551,
+   564
+  ],
+  [
+   "Quatro:",
+   580,
+   593
+  ],
+  [
+   "empurre",
+   593,
+   630
+  ],
+  [
+   "as",
+   630,
+   634
+  ],
+  [
+   "garrafas",
+   634,
+   647
+  ],
+  [
+   "pra",
+   647,
+   652
+  ],
+  [
+   "cima.",
+   652,
+   664
+  ],
+  [
+   "Dez",
+   664,
+   690
+  ],
+  [
+   "vezes,",
+   690,
+   707
+  ],
+  [
+   "sem",
+   707,
+   718
+  ],
+  [
+   "dobrar",
+   718,
+   731
+  ],
+  [
+   "as",
+   731,
+   735
+  ],
+  [
+   "costas.",
+   735,
+   754
+  ],
+  [
+   "Descanse",
+   770,
+   787
+  ],
+  [
+   "um",
+   787,
+   791
+  ],
+  [
+   "minuto",
+   791,
+   808
+  ],
+  [
+   "e",
+   808,
+   816
+  ],
+  [
+   "repita",
+   816,
+   827
+  ],
+  [
+   "três",
+   827,
+   841
+  ],
+  [
+   "vezes.",
+   841,
+   856
+  ],
+  [
+   "Faça",
+   875,
+   883
+  ],
+  [
+   "duas",
+   883,
+   898
+  ],
+  [
+   "ou",
+   898,
+   905
+  ],
+  [
+   "três",
+   905,
+   914
+  ],
+  [
+   "vezes",
+   914,
+   923
+  ],
+  [
+   "por",
+   923,
+   929
+  ],
+  [
+   "semana.",
+   929,
+   941
+  ],
+  [
+   "Salve",
+   962,
+   977
+  ],
+  [
+   "este",
+   977,
+   983
+  ],
+  [
+   "treino!",
+   983,
+   1000
+  ],
+  [
+   "E",
+   1016,
+   1020
+  ],
+  [
+   "o",
+   1020,
+   1022
+  ],
+  [
+   "ebook",
+   1022,
+   1032
+  ],
+  [
+   "Trinta",
+   1032,
+   1043
+  ],
+  [
+   "Dias",
+   1043,
+   1055
+  ],
+  [
+   "Contra",
+   1055,
+   1072
+  ],
+  [
+   "o",
+   1072,
+   1076
+  ],
+  [
+   "Sofá",
+   1076,
+   1091
+  ],
+  [
+   "traz",
+   1091,
+   1100
+  ],
+  [
+   "um",
+   1100,
+   1106
+  ],
+  [
+   "plano",
+   1106,
+   1114
+  ],
+  [
+   "pra",
+   1114,
+   1120
+  ],
+  [
+   "cada",
+   1120,
+   1129
+  ],
+  [
+   "dia,",
+   1129,
+   1143
+  ],
+  [
+   "no",
+   1151,
+   1155
+  ],
+  [
+   "link",
+   1155,
+   1161
+  ],
+  [
+   "da",
+   1161,
+   1166
+  ],
+  [
+   "bio.",
+   1166,
+   1174
+  ]
+ ]
+}

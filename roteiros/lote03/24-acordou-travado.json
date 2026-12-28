@@ -1,0 +1,531 @@
+{
+ "nome": "acordou-travado",
+ "capa": {
+  "selo": "AO ACORDAR",
+  "l1": "ACORDOU",
+  "l2": "TRAVADO?",
+  "fundo": "azul",
+  "parte": "coluna",
+  "humor": "sono"
+ },
+ "cenas": [
+  {
+   "t": "parte",
+   "n": "Acordou travado, andando feito um robô? Bom dia, eu sou a sua coluna!",
+   "parte": "coluna",
+   "humor": "sono",
+   "top": "BOM DIA, COLUNA",
+   "balao": "Cof, cof!",
+   "bem": "dia"
+  },
+  {
+   "t": "parte",
+   "n": "Fiquei horas parada, na mesma posição. Preciso de uns minutinhos pra pegar no tranco.",
+   "parte": "coluna",
+   "humor": "triste",
+   "humor2": "feliz",
+   "em2": "minutinhos",
+   "top": "ME DÊ 2 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Primeiro, postura da criança: sente nos calcanhares e estique os braços.",
+   "ex": "crianca",
+   "top": "1. CRIANÇA",
+   "num": "40 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, quatro apoios, bem devagar. Cinco de cada lado.",
+   "ex": "passaro",
+   "top": "2. QUATRO APOIOS",
+   "num": "5 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "E pontes pequenas, oito vezes, sem forçar.",
+   "ex": "ponte",
+   "top": "3. PONTE LEVE",
+   "num": "8 x"
+  },
+  {
+   "t": "parte",
+   "n": "Dor forte, formigamento, fraqueza na perna ou rigidez que dura muito? Procure um médico.",
+   "parte": "coluna",
+   "humor": "dor",
+   "top": "SINAIS DE ALERTA"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pra amanhã cedo! E o plano do dia está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE PRA AMANHÃ",
+   "balao": "Cama, me defende"
+  }
+ ],
+ "legenda": "Você sabia que a rigidez ao acordar costuma melhorar com movimento leve? 🌅\n\n1. Postura da criança: 40 segundos\n2. Quatro apoios: 5 de cada lado\n3. Ponte leve: 8\n\nSem pressa e sem dor. Dor forte, formigamento, fraqueza na perna ou rigidez que dura muito pedem médico.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#coluna #mobilidade #treinoemcasa #bomdia #costas",
+ "tags": "#coluna #mobilidade #treinoemcasa #bomdia #costas",
+ "tema": 3,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/24-acordou-travado.mp3",
+ "inicios": [
+  0,
+  165,
+  325,
+  497,
+  611,
+  707,
+  913
+ ],
+ "total": 1155,
+ "palavras": [
+  [
+   "Acordou",
+   2,
+   13
+  ],
+  [
+   "travado,",
+   13,
+   31
+  ],
+  [
+   "andando",
+   35,
+   45
+  ],
+  [
+   "feito",
+   45,
+   55
+  ],
+  [
+   "um",
+   55,
+   62
+  ],
+  [
+   "robô?",
+   62,
+   77
+  ],
+  [
+   "Bom",
+   97,
+   104
+  ],
+  [
+   "dia,",
+   104,
+   116
+  ],
+  [
+   "eu",
+   126,
+   130
+  ],
+  [
+   "sou",
+   130,
+   134
+  ],
+  [
+   "a",
+   134,
+   137
+  ],
+  [
+   "sua",
+   137,
+   140
+  ],
+  [
+   "coluna!",
+   140,
+   153
+  ],
+  [
+   "Fiquei",
+   169,
+   177
+  ],
+  [
+   "horas",
+   177,
+   185
+  ],
+  [
+   "parada,",
+   185,
+   203
+  ],
+  [
+   "na",
+   203,
+   208
+  ],
+  [
+   "mesma",
+   208,
+   220
+  ],
+  [
+   "posição.",
+   220,
+   236
+  ],
+  [
+   "Preciso",
+   253,
+   263
+  ],
+  [
+   "de",
+   263,
+   267
+  ],
+  [
+   "uns",
+   267,
+   271
+  ],
+  [
+   "minutinhos",
+   271,
+   285
+  ],
+  [
+   "pra",
+   285,
+   290
+  ],
+  [
+   "pegar",
+   290,
+   296
+  ],
+  [
+   "no",
+   296,
+   301
+  ],
+  [
+   "tranco.",
+   301,
+   314
+  ],
+  [
+   "Primeiro,",
+   329,
+   348
+  ],
+  [
+   "postura",
+   357,
+   367
+  ],
+  [
+   "da",
+   367,
+   371
+  ],
+  [
+   "criança:",
+   371,
+   387
+  ],
+  [
+   "sente",
+   409,
+   416
+  ],
+  [
+   "nos",
+   416,
+   422
+  ],
+  [
+   "calcanhares",
+   422,
+   445
+  ],
+  [
+   "e",
+   445,
+   449
+  ],
+  [
+   "estique",
+   449,
+   461
+  ],
+  [
+   "os",
+   461,
+   466
+  ],
+  [
+   "braços.",
+   466,
+   481
+  ],
+  [
+   "Depois,",
+   501,
+   509
+  ],
+  [
+   "quatro",
+   517,
+   524
+  ],
+  [
+   "apoios,",
+   524,
+   539
+  ],
+  [
+   "bem",
+   539,
+   550
+  ],
+  [
+   "devagar.",
+   550,
+   563
+  ],
+  [
+   "Cinco",
+   571,
+   578
+  ],
+  [
+   "de",
+   578,
+   583
+  ],
+  [
+   "cada",
+   583,
+   587
+  ],
+  [
+   "lado.",
+   587,
+   599
+  ],
+  [
+   "E",
+   615,
+   617
+  ],
+  [
+   "pontes",
+   617,
+   623
+  ],
+  [
+   "pequenas,",
+   623,
+   642
+  ],
+  [
+   "oito",
+   652,
+   661
+  ],
+  [
+   "vezes,",
+   661,
+   674
+  ],
+  [
+   "sem",
+   674,
+   682
+  ],
+  [
+   "forçar.",
+   682,
+   695
+  ],
+  [
+   "Dor",
+   712,
+   716
+  ],
+  [
+   "forte,",
+   716,
+   733
+  ],
+  [
+   "formigamento,",
+   740,
+   758
+  ],
+  [
+   "fraqueza",
+   767,
+   781
+  ],
+  [
+   "na",
+   781,
+   784
+  ],
+  [
+   "perna",
+   784,
+   800
+  ],
+  [
+   "ou",
+   809,
+   814
+  ],
+  [
+   "rigidez",
+   814,
+   824
+  ],
+  [
+   "que",
+   824,
+   832
+  ],
+  [
+   "dura",
+   832,
+   837
+  ],
+  [
+   "muito?",
+   837,
+   850
+  ],
+  [
+   "Procure",
+   850,
+   883
+  ],
+  [
+   "um",
+   883,
+   886
+  ],
+  [
+   "médico.",
+   886,
+   901
+  ],
+  [
+   "Salve",
+   919,
+   931
+  ],
+  [
+   "pra",
+   931,
+   936
+  ],
+  [
+   "amanhã",
+   936,
+   947
+  ],
+  [
+   "cedo!",
+   947,
+   962
+  ],
+  [
+   "E",
+   971,
+   975
+  ],
+  [
+   "o",
+   975,
+   977
+  ],
+  [
+   "plano",
+   977,
+   985
+  ],
+  [
+   "do",
+   985,
+   989
+  ],
+  [
+   "dia",
+   989,
+   999
+  ],
+  [
+   "está",
+   999,
+   1008
+  ],
+  [
+   "no",
+   1008,
+   1013
+  ],
+  [
+   "ebook",
+   1013,
+   1023
+  ],
+  [
+   "Trinta",
+   1023,
+   1037
+  ],
+  [
+   "Dias",
+   1037,
+   1050
+  ],
+  [
+   "Contra",
+   1050,
+   1059
+  ],
+  [
+   "o",
+   1059,
+   1063
+  ],
+  [
+   "Sofá,",
+   1063,
+   1076
+  ],
+  [
+   "no",
+   1082,
+   1084
+  ],
+  [
+   "link",
+   1084,
+   1093
+  ],
+  [
+   "da",
+   1093,
+   1098
+  ],
+  [
+   "bio.",
+   1098,
+   1105
+  ]
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "nome": "perna-em-quatro-minutos",
+ "capa": {
+  "selo": "CRONÔMETRO LIGADO",
+  "l1": "PERNAS EM",
+  "l2": "4 MINUTOS",
+  "fundo": "azul",
+  "ex": "agachaPulsa"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Quatro minutos, só pernas, sem sair do lugar. Aposto que você para no terceiro!",
+   "top": "4 MINUTOS",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Paro no zero",
+   "bem": "aposto"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto um: agachamento. Conte quantos saem.",
+   "ex": "agachamento",
+   "top": "MINUTO 1",
+   "conta": true,
+   "ciclo": 46
+  },
+  {
+   "t": "ex",
+   "n": "Minuto dois: afundo pra trás, trocando de perna.",
+   "ex": "afundoTras",
+   "top": "MINUTO 2",
+   "nota": "troque de perna",
+   "em": "trocando"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto três: agache e pulse lá embaixo. Pode parar e voltar!",
+   "ex": "agachaPulsa",
+   "top": "MINUTO 3",
+   "nota": "pode parar e voltar",
+   "em": "pode"
+  },
+  {
+   "t": "ex",
+   "n": "Minuto quatro: ponta do pé. Está acabando, não senta agora!",
+   "ex": "panturrilha",
+   "top": "MINUTO 4",
+   "nota": "não senta agora",
+   "em": "senta",
+   "sofa": "bravo",
+   "balao": "Senta, sim!",
+   "bem": "acabando"
+  },
+  {
+   "t": "parte",
+   "n": "Acabou? Amanhã, na escada, você vai se lembrar de mim!",
+   "parte": "musculo",
+   "humor": "feliz",
+   "top": "ATÉ AMANHÃ!",
+   "balao": "Te vejo lá!",
+   "bem": "escada"
+  },
+  {
+   "t": "fim",
+   "n": "Comente em que minuto você parou! E continue com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "PAROU EM QUAL?"
+  }
+ ],
+ "legenda": "Você sabia que 4 minutos já cansam bastante as pernas? 🔥\n\n1. Agachamento\n2. Afundo pra trás, trocando de perna\n3. Agachado, pulsando\n4. Ponta do pé\n\n1 minuto de cada, com as pausas que precisar. Dor no joelho? Troque por sentar e levantar.\n\nEm que minuto você parou? 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#pernas #treinorapido #treinoemcasa #desafio #4minutos",
+ "tags": "#pernas #treinorapido #treinoemcasa #desafio #4minutos",
+ "tema": 2,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/43-perna-em-quatro-minutos.mp3",
+ "inicios": [
+  0,
+  188,
+  288,
+  391,
+  525,
+  660,
+  765
+ ],
+ "total": 1011,
+ "palavras": [
+  [
+   "Quatro",
+   2,
+   11
+  ],
+  [
+   "minutos,",
+   11,
+   25
+  ],
+  [
+   "só",
+   34,
+   44
+  ],
+  [
+   "pernas,",
+   44,
+   62
+  ],
+  [
+   "sem",
+   68,
+   76
+  ],
+  [
+   "sair",
+   76,
+   83
+  ],
+  [
+   "do",
+   83,
+   86
+  ],
+  [
+   "lugar.",
+   86,
+   95
+  ],
+  [
+   "Aposto",
+   115,
+   130
+  ],
+  [
+   "que",
+   130,
+   136
+  ],
+  [
+   "você",
+   136,
+   143
+  ],
+  [
+   "para",
+   143,
+   154
+  ],
+  [
+   "no",
+   154,
+   158
+  ],
+  [
+   "terceiro!",
+   158,
+   177
+  ],
+  [
+   "Minuto",
+   194,
+   200
+  ],
+  [
+   "um:",
+   200,
+   209
+  ],
+  [
+   "agachamento.",
+   218,
+   233
+  ],
+  [
+   "Conte",
+   241,
+   247
+  ],
+  [
+   "quantos",
+   247,
+   266
+  ],
+  [
+   "saem.",
+   266,
+   278
+  ],
+  [
+   "Minuto",
+   293,
+   301
+  ],
+  [
+   "dois:",
+   301,
+   311
+  ],
+  [
+   "afundo",
+   323,
+   332
+  ],
+  [
+   "pra",
+   332,
+   338
+  ],
+  [
+   "trás,",
+   338,
+   348
+  ],
+  [
+   "trocando",
+   353,
+   362
+  ],
+  [
+   "de",
+   362,
+   368
+  ],
+  [
+   "perna.",
+   368,
+   381
+  ],
+  [
+   "Minuto",
+   395,
+   403
+  ],
+  [
+   "três:",
+   403,
+   413
+  ],
+  [
+   "agache",
+   425,
+   441
+  ],
+  [
+   "e",
+   441,
+   449
+  ],
+  [
+   "pulse",
+   449,
+   460
+  ],
+  [
+   "lá",
+   460,
+   467
+  ],
+  [
+   "embaixo.",
+   467,
+   479
+  ],
+  [
+   "Pode",
+   490,
+   495
+  ],
+  [
+   "parar",
+   495,
+   502
+  ],
+  [
+   "e",
+   502,
+   506
+  ],
+  [
+   "voltar!",
+   506,
+   512
+  ],
+  [
+   "Minuto",
+   530,
+   537
+  ],
+  [
+   "quatro:",
+   537,
+   548
+  ],
+  [
+   "ponta",
+   563,
+   574
+  ],
+  [
+   "do",
+   574,
+   578
+  ],
+  [
+   "pé.",
+   578,
+   584
+  ],
+  [
+   "Está",
+   592,
+   596
+  ],
+  [
+   "acabando,",
+   596,
+   614
+  ],
+  [
+   "não",
+   617,
+   620
+  ],
+  [
+   "senta",
+   620,
+   635
+  ],
+  [
+   "agora!",
+   635,
+   644
+  ],
+  [
+   "Acabou?",
+   665,
+   677
+  ],
+  [
+   "Amanhã,",
+   688,
+   700
+  ],
+  [
+   "na",
+   700,
+   704
+  ],
+  [
+   "escada,",
+   704,
+   715
+  ],
+  [
+   "você",
+   715,
+   722
+  ],
+  [
+   "vai",
+   722,
+   729
+  ],
+  [
+   "se",
+   729,
+   734
+  ],
+  [
+   "lembrar",
+   734,
+   743
+  ],
+  [
+   "de",
+   743,
+   749
+  ],
+  [
+   "mim!",
+   749,
+   754
+  ],
+  [
+   "Comente",
+   770,
+   779
+  ],
+  [
+   "em",
+   779,
+   784
+  ],
+  [
+   "que",
+   784,
+   787
+  ],
+  [
+   "minuto",
+   787,
+   797
+  ],
+  [
+   "você",
+   797,
+   805
+  ],
+  [
+   "parou!",
+   805,
+   818
+  ],
+  [
+   "E",
+   818,
+   836
+  ],
+  [
+   "continue",
+   836,
+   848
+  ],
+  [
+   "com",
+   848,
+   854
+  ],
+  [
+   "o",
+   854,
+   857
+  ],
+  [
+   "ebook",
+   857,
+   869
+  ],
+  [
+   "Trinta",
+   869,
+   880
+  ],
+  [
+   "Dias",
+   880,
+   896
+  ],
+  [
+   "Contra",
+   896,
+   907
+  ],
+  [
+   "o",
+   907,
+   911
+  ],
+  [
+   "Sofá,",
+   911,
+   926
+  ],
+  [
+   "no",
+   935,
+   938
+  ],
+  [
+   "link",
+   938,
+   948
+  ],
+  [
+   "da",
+   948,
+   954
+  ],
+  [
+   "bio.",
+   954,
+   962
+  ]
+ ]
+}

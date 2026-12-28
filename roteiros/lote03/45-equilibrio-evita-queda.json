@@ -1,0 +1,597 @@
+{
+ "nome": "equilibrio-evita-queda",
+ "capa": {
+  "selo": "PRA QUEM AMA",
+  "l1": "EVITE UMA",
+  "l2": "QUEDA",
+  "fundo": "petroleo",
+  "ex": "equilibrio"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Este treino pode evitar uma queda. Pense em alguém com mais de sessenta!",
+   "top": "PENSE EM ALGUÉM",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Eu amorteço!",
+   "bem": "queda"
+  },
+  {
+   "t": "numero",
+   "n": "Uma grande revisão juntou cinquenta e nove estudos, com quase treze mil idosos.",
+   "top": "Juntaram",
+   "num": "59 ESTUDOS",
+   "txt": "com quase 13 mil idosos",
+   "fonte": "Sherrington e colegas, Cochrane, 2019",
+   "em": "cinquenta",
+   "ex": "caminhar"
+  },
+  {
+   "t": "barras",
+   "n": "Quem fez exercício caiu cerca de vinte e três por cento menos do que quem não fez.",
+   "top": "Número de quedas",
+   "itens": [
+    [
+     "Sem exercício",
+     100,
+     "mais quedas"
+    ],
+    [
+     "Com exercício",
+     77,
+     "23% menos"
+    ]
+   ],
+   "fonte": "Sherrington e colegas, Cochrane, 2019",
+   "ems": [
+    "exercicio",
+    "vinte"
+   ],
+   "parte": "osso"
+  },
+  {
+   "t": "ex",
+   "n": "O que mais ajuda é equilíbrio e força. Um pé só, dez segundos, segurando num apoio.",
+   "ex": "equilibrio",
+   "top": "1. UM PÉ SÓ",
+   "num": "10 s CADA",
+   "nota": "segure num apoio",
+   "em": "segurando"
+  },
+  {
+   "t": "ex",
+   "n": "E sentar e levantar da cadeira, oito vezes.",
+   "ex": "sentarLevantar",
+   "top": "2. SENTAR E LEVANTAR",
+   "num": "8 x"
+  },
+  {
+   "t": "nina",
+   "n": "Sempre com alguém por perto. Já caiu ou sente tontura? Procure um profissional primeiro.",
+   "top": "COM ALGUÉM PERTO",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pros seus pais e avós! O ebook Trinta Dias Contra o Sofá está no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PROS SEUS PAIS"
+  }
+ ],
+ "legenda": "Você sabia que exercício reduz quedas em idosos? ❤️\n\nUma revisão da Cochrane de 2019, com 59 estudos e quase 13 mil pessoas, encontrou cerca de 23% menos quedas em quem fez exercício.\n\nPra começar, com apoio e alguém por perto:\nUm pé só: 10 segundos cada\nSentar e levantar: 8\n\nJá caiu ou sente tontura? Procure um profissional antes.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#idosos #equilibrio #prevencao #treinoemcasa #terceiraidade",
+ "tags": "#idosos #equilibrio #prevencao #treinoemcasa #terceiraidade",
+ "tema": 4,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/45-equilibrio-evita-queda.mp3",
+ "inicios": [
+  0,
+  144,
+  328,
+  474,
+  661,
+  758,
+  941
+ ],
+ "total": 1144,
+ "palavras": [
+  [
+   "Este",
+   2,
+   7
+  ],
+  [
+   "treino",
+   7,
+   19
+  ],
+  [
+   "pode",
+   19,
+   25
+  ],
+  [
+   "evitar",
+   25,
+   35
+  ],
+  [
+   "uma",
+   35,
+   41
+  ],
+  [
+   "queda.",
+   41,
+   52
+  ],
+  [
+   "Pense",
+   68,
+   75
+  ],
+  [
+   "em",
+   75,
+   80
+  ],
+  [
+   "alguém",
+   80,
+   86
+  ],
+  [
+   "com",
+   86,
+   94
+  ],
+  [
+   "mais",
+   94,
+   106
+  ],
+  [
+   "de",
+   106,
+   110
+  ],
+  [
+   "sessenta!",
+   110,
+   135
+  ],
+  [
+   "Uma",
+   149,
+   151
+  ],
+  [
+   "grande",
+   151,
+   163
+  ],
+  [
+   "revisão",
+   163,
+   179
+  ],
+  [
+   "juntou",
+   179,
+   190
+  ],
+  [
+   "cinquenta",
+   190,
+   197
+  ],
+  [
+   "e",
+   197,
+   204
+  ],
+  [
+   "nove",
+   204,
+   211
+  ],
+  [
+   "estudos,",
+   211,
+   244
+  ],
+  [
+   "com",
+   250,
+   258
+  ],
+  [
+   "quase",
+   258,
+   270
+  ],
+  [
+   "treze",
+   270,
+   287
+  ],
+  [
+   "mil",
+   287,
+   295
+  ],
+  [
+   "idosos.",
+   295,
+   312
+  ],
+  [
+   "Quem",
+   333,
+   336
+  ],
+  [
+   "fez",
+   336,
+   343
+  ],
+  [
+   "exercício",
+   343,
+   362
+  ],
+  [
+   "caiu",
+   362,
+   371
+  ],
+  [
+   "cerca",
+   371,
+   377
+  ],
+  [
+   "de",
+   377,
+   385
+  ],
+  [
+   "vinte",
+   385,
+   391
+  ],
+  [
+   "e",
+   391,
+   397
+  ],
+  [
+   "três",
+   397,
+   403
+  ],
+  [
+   "por",
+   403,
+   409
+  ],
+  [
+   "cento",
+   409,
+   415
+  ],
+  [
+   "menos",
+   415,
+   431
+  ],
+  [
+   "do",
+   431,
+   437
+  ],
+  [
+   "que",
+   437,
+   440
+  ],
+  [
+   "quem",
+   440,
+   446
+  ],
+  [
+   "não",
+   446,
+   449
+  ],
+  [
+   "fez.",
+   449,
+   458
+  ],
+  [
+   "O",
+   479,
+   481
+  ],
+  [
+   "que",
+   481,
+   484
+  ],
+  [
+   "mais",
+   484,
+   490
+  ],
+  [
+   "ajuda",
+   490,
+   505
+  ],
+  [
+   "é",
+   505,
+   515
+  ],
+  [
+   "equilíbrio",
+   515,
+   533
+  ],
+  [
+   "e",
+   533,
+   538
+  ],
+  [
+   "força.",
+   538,
+   548
+  ],
+  [
+   "Um",
+   570,
+   575
+  ],
+  [
+   "pé",
+   575,
+   580
+  ],
+  [
+   "só,",
+   580,
+   589
+  ],
+  [
+   "dez",
+   589,
+   593
+  ],
+  [
+   "segundos,",
+   593,
+   611
+  ],
+  [
+   "segurando",
+   611,
+   630
+  ],
+  [
+   "num",
+   630,
+   634
+  ],
+  [
+   "apoio.",
+   634,
+   650
+  ],
+  [
+   "E",
+   666,
+   668
+  ],
+  [
+   "sentar",
+   668,
+   681
+  ],
+  [
+   "e",
+   681,
+   685
+  ],
+  [
+   "levantar",
+   685,
+   695
+  ],
+  [
+   "da",
+   695,
+   699
+  ],
+  [
+   "cadeira,",
+   699,
+   713
+  ],
+  [
+   "oito",
+   713,
+   728
+  ],
+  [
+   "vezes.",
+   728,
+   743
+  ],
+  [
+   "Sempre",
+   762,
+   769
+  ],
+  [
+   "com",
+   769,
+   774
+  ],
+  [
+   "alguém",
+   774,
+   781
+  ],
+  [
+   "por",
+   781,
+   787
+  ],
+  [
+   "perto.",
+   787,
+   799
+  ],
+  [
+   "Já",
+   811,
+   818
+  ],
+  [
+   "caiu",
+   818,
+   833
+  ],
+  [
+   "ou",
+   833,
+   839
+  ],
+  [
+   "sente",
+   839,
+   845
+  ],
+  [
+   "tontura?",
+   845,
+   861
+  ],
+  [
+   "Procure",
+   877,
+   893
+  ],
+  [
+   "um",
+   893,
+   896
+  ],
+  [
+   "profissional",
+   896,
+   911
+  ],
+  [
+   "primeiro.",
+   911,
+   924
+  ],
+  [
+   "Mande",
+   946,
+   954
+  ],
+  [
+   "pros",
+   954,
+   959
+  ],
+  [
+   "seus",
+   959,
+   962
+  ],
+  [
+   "pais",
+   962,
+   972
+  ],
+  [
+   "e",
+   972,
+   977
+  ],
+  [
+   "avós!",
+   977,
+   990
+  ],
+  [
+   "O",
+   998,
+   1000
+  ],
+  [
+   "ebook",
+   1000,
+   1009
+  ],
+  [
+   "Trinta",
+   1009,
+   1021
+  ],
+  [
+   "Dias",
+   1021,
+   1033
+  ],
+  [
+   "Contra",
+   1033,
+   1042
+  ],
+  [
+   "o",
+   1042,
+   1045
+  ],
+  [
+   "Sofá",
+   1045,
+   1060
+  ],
+  [
+   "está",
+   1060,
+   1069
+  ],
+  [
+   "no",
+   1069,
+   1075
+  ],
+  [
+   "link",
+   1075,
+   1083
+  ],
+  [
+   "da",
+   1083,
+   1088
+  ],
+  [
+   "bio.",
+   1088,
+   1096
+  ]
+ ]
+}

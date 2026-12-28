@@ -1,0 +1,523 @@
+{
+ "nome": "sinais-que-funciona",
+ "capa": {
+  "selo": "SEM BALANÇA",
+  "l1": "4 SINAIS DE",
+  "l2": "QUE FUNCIONA",
+  "fundo": "coral",
+  "parte": "musculo",
+  "humor": "feliz"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Acha que o treino não está funcionando? Procure estes quatro sinais!",
+   "top": "4 SINAIS",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "Desiste, vai",
+   "bem": "sinais"
+  },
+  {
+   "t": "ex",
+   "n": "Um: você levanta do sofá sem apoiar a mão.",
+   "ex": "sentarLevantar",
+   "top": "1. SEM APOIAR A MÃO",
+   "nota": "levanta fácil",
+   "em": "levanta"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: a escada que cansava, agora cansa menos.",
+   "ex": "joelhoAlto",
+   "top": "2. A ESCADA",
+   "nota": "cansa menos",
+   "em": "menos"
+  },
+  {
+   "t": "ex",
+   "n": "Três: você faz mais repetições do que no primeiro dia.",
+   "ex": "flexaoSofa",
+   "top": "3. MAIS REPETIÇÕES",
+   "conta": true,
+   "balao": "Está pesada!",
+   "bem": "mais"
+  },
+  {
+   "t": "parte",
+   "n": "Quatro: você sente falta quando não treina. Esse é o meu preferido!",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "top": "4. SENTE FALTA",
+   "balao": "Virou hábito!",
+   "bem": "falta"
+  },
+  {
+   "t": "nina",
+   "n": "No começo, a força costuma aparecer antes de qualquer mudança no espelho. Anote e tenha paciência!",
+   "top": "A FORÇA VEM ANTES",
+   "gesto": "forte"
+  },
+  {
+   "t": "fim",
+   "n": "Qual sinal você já tem? Comente! E anote tudo com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL VOCÊ JÁ TEM?"
+  }
+ ],
+ "legenda": "Você sabia que, no começo, a força costuma aparecer antes da mudança no espelho? 💪\n\n4 sinais de que está funcionando:\n1. Levantar do sofá sem apoiar a mão\n2. A escada cansa menos\n3. Mais repetições do que no dia 1\n4. Sentir falta quando não treina\n\nQual você já tem? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#evolucao #treinoemcasa #motivacao #forca #constancia",
+ "tags": "#evolucao #treinoemcasa #motivacao #forca #constancia",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/27-sinais-que-funciona.mp3",
+ "inicios": [
+  0,
+  134,
+  222,
+  336,
+  444,
+  576,
+  807
+ ],
+ "total": 1068,
+ "palavras": [
+  [
+   "Acha",
+   2,
+   7
+  ],
+  [
+   "que",
+   7,
+   12
+  ],
+  [
+   "o",
+   12,
+   14
+  ],
+  [
+   "treino",
+   14,
+   22
+  ],
+  [
+   "não",
+   22,
+   25
+  ],
+  [
+   "está",
+   25,
+   33
+  ],
+  [
+   "funcionando?",
+   33,
+   55
+  ],
+  [
+   "Procure",
+   69,
+   82
+  ],
+  [
+   "estes",
+   82,
+   94
+  ],
+  [
+   "quatro",
+   94,
+   106
+  ],
+  [
+   "sinais!",
+   106,
+   128
+  ],
+  [
+   "Um:",
+   138,
+   161
+  ],
+  [
+   "você",
+   161,
+   162
+  ],
+  [
+   "levanta",
+   161,
+   173
+  ],
+  [
+   "do",
+   173,
+   176
+  ],
+  [
+   "sofá",
+   176,
+   186
+  ],
+  [
+   "sem",
+   186,
+   191
+  ],
+  [
+   "apoiar",
+   191,
+   203
+  ],
+  [
+   "a",
+   203,
+   205
+  ],
+  [
+   "mão.",
+   205,
+   211
+  ],
+  [
+   "Dois:",
+   226,
+   251
+  ],
+  [
+   "a",
+   251,
+   253
+  ],
+  [
+   "escada",
+   253,
+   265
+  ],
+  [
+   "que",
+   265,
+   270
+  ],
+  [
+   "cansava,",
+   270,
+   286
+  ],
+  [
+   "agora",
+   286,
+   296
+  ],
+  [
+   "cansa",
+   296,
+   309
+  ],
+  [
+   "menos.",
+   309,
+   318
+  ],
+  [
+   "Três:",
+   340,
+   364
+  ],
+  [
+   "você",
+   364,
+   368
+  ],
+  [
+   "faz",
+   368,
+   374
+  ],
+  [
+   "mais",
+   374,
+   379
+  ],
+  [
+   "repetições",
+   379,
+   395
+  ],
+  [
+   "do",
+   395,
+   402
+  ],
+  [
+   "que",
+   402,
+   405
+  ],
+  [
+   "no",
+   405,
+   408
+  ],
+  [
+   "primeiro",
+   408,
+   419
+  ],
+  [
+   "dia.",
+   419,
+   432
+  ],
+  [
+   "Quatro:",
+   448,
+   476
+  ],
+  [
+   "você",
+   476,
+   480
+  ],
+  [
+   "sente",
+   480,
+   486
+  ],
+  [
+   "falta",
+   486,
+   496
+  ],
+  [
+   "quando",
+   496,
+   503
+  ],
+  [
+   "não",
+   503,
+   508
+  ],
+  [
+   "treina.",
+   508,
+   520
+  ],
+  [
+   "Esse",
+   529,
+   539
+  ],
+  [
+   "é",
+   539,
+   542
+  ],
+  [
+   "o",
+   542,
+   544
+  ],
+  [
+   "meu",
+   544,
+   547
+  ],
+  [
+   "preferido!",
+   547,
+   565
+  ],
+  [
+   "No",
+   581,
+   583
+  ],
+  [
+   "começo,",
+   583,
+   598
+  ],
+  [
+   "a",
+   608,
+   610
+  ],
+  [
+   "força",
+   610,
+   619
+  ],
+  [
+   "costuma",
+   619,
+   632
+  ],
+  [
+   "aparecer",
+   632,
+   644
+  ],
+  [
+   "antes",
+   644,
+   658
+  ],
+  [
+   "de",
+   658,
+   662
+  ],
+  [
+   "qualquer",
+   662,
+   670
+  ],
+  [
+   "mudança",
+   670,
+   694
+  ],
+  [
+   "no",
+   694,
+   698
+  ],
+  [
+   "espelho.",
+   698,
+   715
+  ],
+  [
+   "Anote",
+   730,
+   749
+  ],
+  [
+   "e",
+   749,
+   761
+  ],
+  [
+   "tenha",
+   761,
+   767
+  ],
+  [
+   "paciência!",
+   767,
+   796
+  ],
+  [
+   "Qual",
+   812,
+   815
+  ],
+  [
+   "sinal",
+   815,
+   824
+  ],
+  [
+   "você",
+   824,
+   831
+  ],
+  [
+   "já",
+   831,
+   838
+  ],
+  [
+   "tem?",
+   838,
+   843
+  ],
+  [
+   "Comente!",
+   854,
+   869
+  ],
+  [
+   "E",
+   869,
+   871
+  ],
+  [
+   "anote",
+   869,
+   898
+  ],
+  [
+   "tudo",
+   898,
+   913
+  ],
+  [
+   "com",
+   913,
+   922
+  ],
+  [
+   "o",
+   922,
+   926
+  ],
+  [
+   "ebook",
+   926,
+   935
+  ],
+  [
+   "Trinta",
+   935,
+   949
+  ],
+  [
+   "Dias",
+   949,
+   961
+  ],
+  [
+   "Contra",
+   961,
+   970
+  ],
+  [
+   "o",
+   970,
+   973
+  ],
+  [
+   "Sofá,",
+   973,
+   986
+  ],
+  [
+   "no",
+   986,
+   995
+  ],
+  [
+   "link",
+   995,
+   1005
+  ],
+  [
+   "da",
+   1005,
+   1010
+  ],
+  [
+   "bio.",
+   1010,
+   1019
+  ]
+ ]
+}

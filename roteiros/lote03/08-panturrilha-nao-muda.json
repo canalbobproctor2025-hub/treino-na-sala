@@ -1,0 +1,571 @@
+{
+ "nome": "panturrilha-nao-muda",
+ "capa": {
+  "selo": "O ERRO É ESTE",
+  "l1": "PANTURRILHA",
+  "l2": "NÃO MUDA?",
+  "fundo": "azul",
+  "parte": "panturrilha",
+  "humor": "triste"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Faz mil repetições e a panturrilha não muda? Olha o que você está fazendo!",
+   "ex": "panturrilhaCurta",
+   "top": "MIL E NADA?",
+   "marca": "erro",
+   "nota": "quicando",
+   "em": "olha"
+  },
+  {
+   "t": "parte",
+   "n": "Quando você quica, o tendão funciona como um elástico. E eu trabalho bem menos!",
+   "parte": "panturrilha",
+   "humor": "triste",
+   "humor2": "bravo",
+   "em2": "trabalho",
+   "top": "VIROU ELÁSTICO",
+   "balao": "Boing, boing",
+   "bem": "elastico"
+  },
+  {
+   "t": "duo",
+   "n": "Pare de quicar. Suba até o alto, segure um segundo e desça em três.",
+   "a": [
+    "panturrilhaCurta",
+    "QUICANDO"
+   ],
+   "b": [
+    "panturrilha",
+    "COM PAUSA"
+   ],
+   "top": "MUDE ISTO",
+   "em2": "suba"
+  },
+  {
+   "t": "ex",
+   "n": "Faça com um pé de cada vez, com a mão na parede.",
+   "ex": "panturrilhaUni",
+   "top": "UM PÉ POR VEZ",
+   "nota": "mão na parede",
+   "em": "mao"
+  },
+  {
+   "t": "ex",
+   "n": "Comece com três séries de oito em cada perna. Parece pouco? Conte devagar!",
+   "ex": "panturrilhaUni",
+   "top": "CONTE DEVAGAR",
+   "num": "3 x 8 CADA",
+   "ciclo": 100
+  },
+  {
+   "t": "parte",
+   "n": "Agora sim! Amanhã a gente conversa na escada.",
+   "parte": "panturrilha",
+   "humor": "dor",
+   "humor2": "feliz",
+   "em2": "conversa",
+   "top": "AGORA SIM",
+   "sofa": "susto",
+   "balao": "Coitada!",
+   "bem": "escada"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem vive quicando! E treine com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA ELE"
+  }
+ ],
+ "legenda": "Você sabia que quicar na ponta do pé tira trabalho da panturrilha? 🦵\n\nO tendão devolve energia, como um elástico, e o músculo se esforça menos.\n\nComo fazer:\nUm pé por vez, mão na parede.\nSuba, segure 1 segundo e desça em 3.\n3 séries de 8 em cada perna, 3 vezes por semana.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#panturrilha #errosnotreino #treinoemcasa #pernas #vocesabia",
+ "tags": "#panturrilha #errosnotreino #treinoemcasa #pernas #vocesabia",
+ "tema": 2,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/08-panturrilha-nao-muda.mp3",
+ "inicios": [
+  0,
+  148,
+  318,
+  468,
+  571,
+  721,
+  818
+ ],
+ "total": 1069,
+ "palavras": [
+  [
+   "Faz",
+   2,
+   6
+  ],
+  [
+   "mil",
+   6,
+   14
+  ],
+  [
+   "repetições",
+   14,
+   29
+  ],
+  [
+   "e",
+   29,
+   35
+  ],
+  [
+   "a",
+   35,
+   38
+  ],
+  [
+   "panturrilha",
+   38,
+   55
+  ],
+  [
+   "não",
+   55,
+   59
+  ],
+  [
+   "muda?",
+   59,
+   76
+  ],
+  [
+   "Olha",
+   85,
+   94
+  ],
+  [
+   "o",
+   94,
+   98
+  ],
+  [
+   "que",
+   98,
+   104
+  ],
+  [
+   "você",
+   104,
+   113
+  ],
+  [
+   "está",
+   113,
+   120
+  ],
+  [
+   "fazendo!",
+   120,
+   133
+  ],
+  [
+   "Quando",
+   152,
+   157
+  ],
+  [
+   "você",
+   157,
+   165
+  ],
+  [
+   "quica,",
+   165,
+   181
+  ],
+  [
+   "o",
+   186,
+   190
+  ],
+  [
+   "tendão",
+   190,
+   197
+  ],
+  [
+   "funciona",
+   197,
+   208
+  ],
+  [
+   "como",
+   208,
+   218
+  ],
+  [
+   "um",
+   218,
+   222
+  ],
+  [
+   "elástico.",
+   222,
+   239
+  ],
+  [
+   "E",
+   256,
+   259
+  ],
+  [
+   "eu",
+   259,
+   262
+  ],
+  [
+   "trabalho",
+   262,
+   273
+  ],
+  [
+   "bem",
+   273,
+   286
+  ],
+  [
+   "menos!",
+   286,
+   301
+  ],
+  [
+   "Pare",
+   322,
+   326
+  ],
+  [
+   "de",
+   326,
+   331
+  ],
+  [
+   "quicar.",
+   331,
+   340
+  ],
+  [
+   "Suba",
+   358,
+   368
+  ],
+  [
+   "até",
+   368,
+   373
+  ],
+  [
+   "o",
+   373,
+   378
+  ],
+  [
+   "alto,",
+   378,
+   388
+  ],
+  [
+   "segure",
+   394,
+   405
+  ],
+  [
+   "um",
+   405,
+   409
+  ],
+  [
+   "segundo",
+   409,
+   419
+  ],
+  [
+   "e",
+   419,
+   427
+  ],
+  [
+   "desça",
+   427,
+   436
+  ],
+  [
+   "em",
+   436,
+   440
+  ],
+  [
+   "três.",
+   440,
+   449
+  ],
+  [
+   "Faça",
+   472,
+   479
+  ],
+  [
+   "com",
+   479,
+   485
+  ],
+  [
+   "um",
+   485,
+   489
+  ],
+  [
+   "pé",
+   489,
+   494
+  ],
+  [
+   "de",
+   494,
+   498
+  ],
+  [
+   "cada",
+   498,
+   508
+  ],
+  [
+   "vez,",
+   508,
+   520
+  ],
+  [
+   "com",
+   520,
+   529
+  ],
+  [
+   "a",
+   529,
+   532
+  ],
+  [
+   "mão",
+   532,
+   538
+  ],
+  [
+   "na",
+   538,
+   542
+  ],
+  [
+   "parede.",
+   542,
+   558
+  ],
+  [
+   "Comece",
+   575,
+   584
+  ],
+  [
+   "com",
+   584,
+   588
+  ],
+  [
+   "três",
+   588,
+   595
+  ],
+  [
+   "séries",
+   595,
+   605
+  ],
+  [
+   "de",
+   605,
+   610
+  ],
+  [
+   "oito",
+   610,
+   620
+  ],
+  [
+   "em",
+   620,
+   623
+  ],
+  [
+   "cada",
+   623,
+   628
+  ],
+  [
+   "perna.",
+   628,
+   643
+  ],
+  [
+   "Parece",
+   650,
+   659
+  ],
+  [
+   "pouco?",
+   659,
+   671
+  ],
+  [
+   "Conte",
+   686,
+   695
+  ],
+  [
+   "devagar!",
+   695,
+   707
+  ],
+  [
+   "Agora",
+   726,
+   736
+  ],
+  [
+   "sim!",
+   736,
+   749
+  ],
+  [
+   "Amanhã",
+   758,
+   766
+  ],
+  [
+   "a",
+   766,
+   769
+  ],
+  [
+   "gente",
+   769,
+   772
+  ],
+  [
+   "conversa",
+   772,
+   788
+  ],
+  [
+   "na",
+   788,
+   791
+  ],
+  [
+   "escada.",
+   791,
+   806
+  ],
+  [
+   "Mande",
+   822,
+   835
+  ],
+  [
+   "pra",
+   835,
+   841
+  ],
+  [
+   "quem",
+   841,
+   847
+  ],
+  [
+   "vive",
+   847,
+   859
+  ],
+  [
+   "quicando!",
+   859,
+   879
+  ],
+  [
+   "E",
+   879,
+   892
+  ],
+  [
+   "treine",
+   892,
+   907
+  ],
+  [
+   "com",
+   907,
+   913
+  ],
+  [
+   "o",
+   913,
+   917
+  ],
+  [
+   "ebook",
+   917,
+   926
+  ],
+  [
+   "Trinta",
+   926,
+   940
+  ],
+  [
+   "Dias",
+   940,
+   956
+  ],
+  [
+   "Contra",
+   956,
+   968
+  ],
+  [
+   "o",
+   968,
+   973
+  ],
+  [
+   "Sofá,",
+   973,
+   986
+  ],
+  [
+   "no",
+   986,
+   997
+  ],
+  [
+   "link",
+   997,
+   1006
+  ],
+  [
+   "da",
+   1006,
+   1012
+  ],
+  [
+   "bio.",
+   1012,
+   1020
+  ]
+ ]
+}

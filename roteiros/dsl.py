@@ -14,7 +14,10 @@ def D(a, b, n, top, em2, **k): return _c("duo", n, {"a": a, "b": b, "top": top, 
 def NU(n, top, num, txt, fonte, em, **k): return _c("numero", n, {"top": top, "num": num, "txt": txt, "fonte": fonte, "em": em, **k})
 def B(n, top, itens, fonte, ems, **k): return _c("barras", n, {"top": top, "itens": itens, "fonte": fonte, "ems": ems, **k})
 def L(n, top, itens, ems, **k): return _c("lista", n, {"top": top, "itens": itens, "ems": ems, **k})
-def F(n, **k): return _c("fim", n, k)
+def F(n, **k):
+    if "ebook" in n:  # cena final com a capa do ebook e LINK NA BIO na tela
+        k = {"em": "ebook", "bem": "ebook", "ebook": True, "gesto": "forte", **k}
+    return _c("fim", n, k)
 
 
 def R(slug, capa, cenas, legenda, tags, **k):

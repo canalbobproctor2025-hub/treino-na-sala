@@ -1,0 +1,584 @@
+{
+ "nome": "treino-na-cadeira",
+ "capa": {
+  "selo": "PRA MÃE E PRO PAI",
+  "l1": "TREINO",
+  "l2": "SENTADO",
+  "fundo": "azul",
+  "ex": "sentadaMarcha"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Este treino é sentado! Mande agora pro seu pai, pra sua mãe ou pros seus avós.",
+   "ex": "sentadaMarcha",
+   "top": "TREINO SENTADO",
+   "balao": "Gostei!",
+   "bem": "sentado"
+  },
+  {
+   "t": "ex",
+   "n": "Um: marche sentado, com as costas retas. Vinte passos.",
+   "ex": "sentadaMarcha",
+   "top": "1. MARCHA",
+   "num": "20 PASSOS"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: estique uma perna, segure dois segundos e troque. Oito de cada lado.",
+   "ex": "sentadaEstica",
+   "top": "2. ESTIQUE A PERNA",
+   "num": "8 CADA LADO",
+   "nota": "segure 2 segundos",
+   "em": "segure"
+  },
+  {
+   "t": "ex",
+   "n": "Três: levante e sente devagar, usando as mãos se precisar. Cinco vezes.",
+   "ex": "sentarLevantar",
+   "top": "3. LEVANTE E SENTE",
+   "num": "5 x"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: em pé, segurando num apoio firme, suba na ponta do pé. Dez vezes.",
+   "ex": "panturrilha",
+   "top": "4. PONTA DO PÉ",
+   "num": "10 x",
+   "nota": "segure num apoio",
+   "em": "segurando"
+  },
+  {
+   "t": "nina",
+   "n": "Use uma cadeira firme, encostada na parede. Doença ou tontura? Converse com o médico antes.",
+   "top": "CADEIRA FIRME",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem você ama! E o ebook Trinta Dias Contra o Sofá tem versões mais fáceis, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA QUEM AMA"
+  }
+ ],
+ "legenda": "Você sabia que dá pra começar a treinar sem sair da cadeira? 🪑❤️\n\n1. Marcha sentada: 20 passos\n2. Esticar a perna: 8 de cada lado\n3. Levantar e sentar: 5\n4. Ponta do pé, com apoio: 10\n\nCadeira firme, encostada na parede, e alguém por perto se houver risco de queda. Tem alguma doença? Fale com o médico antes.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#terceiraidade #treinosentado #treinoemcasa #idosos #saude",
+ "tags": "#terceiraidade #treinosentado #treinoemcasa #idosos #saude",
+ "tema": 0,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/21-treino-na-cadeira.mp3",
+ "inicios": [
+  0,
+  169,
+  307,
+  495,
+  698,
+  891,
+  1129
+ ],
+ "total": 1383,
+ "palavras": [
+  [
+   "Este",
+   2,
+   8
+  ],
+  [
+   "treino",
+   8,
+   20
+  ],
+  [
+   "é",
+   20,
+   23
+  ],
+  [
+   "sentado!",
+   23,
+   44
+  ],
+  [
+   "Mande",
+   58,
+   68
+  ],
+  [
+   "agora",
+   68,
+   79
+  ],
+  [
+   "pro",
+   79,
+   88
+  ],
+  [
+   "seu",
+   88,
+   91
+  ],
+  [
+   "pai,",
+   91,
+   101
+  ],
+  [
+   "pra",
+   101,
+   107
+  ],
+  [
+   "sua",
+   107,
+   113
+  ],
+  [
+   "mãe",
+   113,
+   122
+  ],
+  [
+   "ou",
+   122,
+   129
+  ],
+  [
+   "pros",
+   129,
+   136
+  ],
+  [
+   "seus",
+   136,
+   140
+  ],
+  [
+   "avós.",
+   140,
+   155
+  ],
+  [
+   "Um:",
+   173,
+   201
+  ],
+  [
+   "marche",
+   201,
+   205
+  ],
+  [
+   "sentado,",
+   205,
+   224
+  ],
+  [
+   "com",
+   224,
+   230
+  ],
+  [
+   "as",
+   230,
+   236
+  ],
+  [
+   "costas",
+   236,
+   245
+  ],
+  [
+   "retas.",
+   245,
+   263
+  ],
+  [
+   "Vinte",
+   263,
+   274
+  ],
+  [
+   "passos.",
+   274,
+   298
+  ],
+  [
+   "Dois:",
+   312,
+   346
+  ],
+  [
+   "estique",
+   346,
+   355
+  ],
+  [
+   "uma",
+   355,
+   361
+  ],
+  [
+   "perna,",
+   361,
+   377
+  ],
+  [
+   "segure",
+   384,
+   394
+  ],
+  [
+   "dois",
+   394,
+   403
+  ],
+  [
+   "segundos",
+   403,
+   419
+  ],
+  [
+   "e",
+   419,
+   425
+  ],
+  [
+   "troque.",
+   425,
+   440
+  ],
+  [
+   "Oito",
+   440,
+   458
+  ],
+  [
+   "de",
+   458,
+   463
+  ],
+  [
+   "cada",
+   463,
+   469
+  ],
+  [
+   "lado.",
+   469,
+   481
+  ],
+  [
+   "Três:",
+   499,
+   527
+  ],
+  [
+   "levante",
+   527,
+   544
+  ],
+  [
+   "e",
+   544,
+   553
+  ],
+  [
+   "sente",
+   553,
+   558
+  ],
+  [
+   "devagar,",
+   558,
+   580
+  ],
+  [
+   "usando",
+   593,
+   601
+  ],
+  [
+   "as",
+   601,
+   608
+  ],
+  [
+   "mãos",
+   608,
+   620
+  ],
+  [
+   "se",
+   620,
+   624
+  ],
+  [
+   "precisar.",
+   624,
+   641
+  ],
+  [
+   "Cinco",
+   641,
+   665
+  ],
+  [
+   "vezes.",
+   665,
+   680
+  ],
+  [
+   "Quatro:",
+   702,
+   728
+  ],
+  [
+   "em",
+   728,
+   733
+  ],
+  [
+   "pé,",
+   733,
+   742
+  ],
+  [
+   "segurando",
+   751,
+   766
+  ],
+  [
+   "num",
+   766,
+   770
+  ],
+  [
+   "apoio",
+   770,
+   783
+  ],
+  [
+   "firme,",
+   783,
+   797
+  ],
+  [
+   "suba",
+   809,
+   820
+  ],
+  [
+   "na",
+   820,
+   823
+  ],
+  [
+   "ponta",
+   823,
+   836
+  ],
+  [
+   "do",
+   836,
+   839
+  ],
+  [
+   "pé.",
+   839,
+   847
+  ],
+  [
+   "Dez",
+   847,
+   860
+  ],
+  [
+   "vezes.",
+   860,
+   875
+  ],
+  [
+   "Use",
+   896,
+   899
+  ],
+  [
+   "uma",
+   899,
+   905
+  ],
+  [
+   "cadeira",
+   905,
+   920
+  ],
+  [
+   "firme,",
+   920,
+   941
+  ],
+  [
+   "encostada",
+   941,
+   961
+  ],
+  [
+   "na",
+   961,
+   964
+  ],
+  [
+   "parede.",
+   964,
+   980
+  ],
+  [
+   "Doença",
+   995,
+   1009
+  ],
+  [
+   "ou",
+   1009,
+   1021
+  ],
+  [
+   "tontura?",
+   1021,
+   1039
+  ],
+  [
+   "Converse",
+   1060,
+   1073
+  ],
+  [
+   "com",
+   1073,
+   1082
+  ],
+  [
+   "o",
+   1082,
+   1085
+  ],
+  [
+   "médico",
+   1085,
+   1095
+  ],
+  [
+   "antes.",
+   1095,
+   1112
+  ],
+  [
+   "Mande",
+   1135,
+   1145
+  ],
+  [
+   "pra",
+   1145,
+   1151
+  ],
+  [
+   "quem",
+   1151,
+   1159
+  ],
+  [
+   "você",
+   1159,
+   1168
+  ],
+  [
+   "ama!",
+   1168,
+   1180
+  ],
+  [
+   "E",
+   1190,
+   1192
+  ],
+  [
+   "o",
+   1192,
+   1195
+  ],
+  [
+   "ebook",
+   1195,
+   1202
+  ],
+  [
+   "Trinta",
+   1202,
+   1212
+  ],
+  [
+   "Dias",
+   1212,
+   1223
+  ],
+  [
+   "Contra",
+   1223,
+   1231
+  ],
+  [
+   "o",
+   1231,
+   1235
+  ],
+  [
+   "Sofá",
+   1235,
+   1250
+  ],
+  [
+   "tem",
+   1250,
+   1259
+  ],
+  [
+   "versões",
+   1259,
+   1271
+  ],
+  [
+   "mais",
+   1271,
+   1278
+  ],
+  [
+   "fáceis,",
+   1278,
+   1299
+  ],
+  [
+   "no",
+   1299,
+   1306
+  ],
+  [
+   "link",
+   1306,
+   1319
+  ],
+  [
+   "da",
+   1319,
+   1325
+  ],
+  [
+   "bio.",
+   1325,
+   1334
+  ]
+ ]
+}

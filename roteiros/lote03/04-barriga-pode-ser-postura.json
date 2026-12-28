@@ -1,0 +1,686 @@
+{
+ "nome": "barriga-pode-ser-postura",
+ "capa": {
+  "selo": "FAÇA O TESTE",
+  "l1": "É BARRIGA",
+  "l2": "OU POSTURA?",
+  "fundo": "coral",
+  "parte": "barriga",
+  "humor": "triste"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "A sua barriga pode parecer maior por causa da postura! Quer testar?",
+   "top": "PODE SER POSTURA",
+   "gesto": "aponta",
+   "sofa": "folgado",
+   "balao": "É rabanada",
+   "bem": "testar"
+  },
+  {
+   "t": "ex",
+   "n": "Encoste na parede: calcanhares, bumbum, costas e cabeça.",
+   "ex": "naParede",
+   "top": "ENCOSTE NA PAREDE",
+   "nota": "bumbum, costas e cabeça",
+   "em": "bumbum"
+  },
+  {
+   "t": "ex",
+   "n": "Coloque a mão atrás da lombar. Sobrou muito espaço? A sua bacia pode estar tombada pra frente.",
+   "ex": "naParede",
+   "top": "SOBROU ESPAÇO?",
+   "nota": "bacia pra frente",
+   "em": "bacia"
+  },
+  {
+   "t": "parte",
+   "n": "Aí eu sou empurrada pra fora, coitada de mim! E todo mundo põe a culpa na comida.",
+   "parte": "barriga",
+   "humor": "triste",
+   "humor2": "bravo",
+   "em2": "todo",
+   "top": "EU VOU PRA FRENTE",
+   "balao": "Injustiça!",
+   "bem": "culpa"
+  },
+  {
+   "t": "ex",
+   "n": "Treine o abdômen com o inseto morto: lombar no chão, seis de cada lado.",
+   "ex": "inseto",
+   "top": "1. INSETO MORTO",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "ex",
+   "n": "E o glúteo, com a ponte: doze vezes, apertando lá em cima.",
+   "ex": "ponte",
+   "top": "2. PONTE",
+   "num": "12 x"
+  },
+  {
+   "t": "nina",
+   "n": "Esse teste é só uma pista, não um diagnóstico. Barriga inchada ou com dor? Procure um médico.",
+   "top": "É SÓ UMA PISTA",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra alguém fazer o teste! O treino completo está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE O TESTE"
+  }
+ ],
+ "legenda": "Você sabia que a postura pode deixar a barriga mais pra frente? 🤔\n\nEncoste na parede e veja o espaço atrás da lombar. Se sobra muito, a bacia pode estar tombada. É só uma pista: não mede gordura e não é diagnóstico.\n\nComo treinar:\nInseto morto: 6 de cada lado\nPonte: 12\n3 séries, dia sim, dia não.\n\nInchaço ou dor que não passa? Procure um médico.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#postura #abdomen #treinoemcasa #core #vocesabia",
+ "tags": "#postura #abdomen #treinoemcasa #core #vocesabia",
+ "tema": 3,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/04-barriga-pode-ser-postura.mp3",
+ "inicios": [
+  0,
+  128,
+  280,
+  492,
+  644,
+  809,
+  947,
+  1165
+ ],
+ "total": 1404,
+ "palavras": [
+  [
+   "A",
+   2,
+   4
+  ],
+  [
+   "sua",
+   4,
+   9
+  ],
+  [
+   "barriga",
+   9,
+   28
+  ],
+  [
+   "pode",
+   28,
+   34
+  ],
+  [
+   "parecer",
+   34,
+   43
+  ],
+  [
+   "maior",
+   43,
+   56
+  ],
+  [
+   "por",
+   56,
+   62
+  ],
+  [
+   "causa",
+   62,
+   68
+  ],
+  [
+   "da",
+   68,
+   74
+  ],
+  [
+   "postura!",
+   74,
+   88
+  ],
+  [
+   "Quer",
+   95,
+   100
+  ],
+  [
+   "testar?",
+   100,
+   115
+  ],
+  [
+   "Encoste",
+   132,
+   145
+  ],
+  [
+   "na",
+   145,
+   149
+  ],
+  [
+   "parede:",
+   149,
+   166
+  ],
+  [
+   "calcanhares,",
+   175,
+   200
+  ],
+  [
+   "bumbum,",
+   200,
+   232
+  ],
+  [
+   "costas",
+   232,
+   247
+  ],
+  [
+   "e",
+   247,
+   250
+  ],
+  [
+   "cabeça.",
+   250,
+   265
+  ],
+  [
+   "Coloque",
+   284,
+   293
+  ],
+  [
+   "a",
+   293,
+   295
+  ],
+  [
+   "mão",
+   295,
+   300
+  ],
+  [
+   "atrás",
+   300,
+   314
+  ],
+  [
+   "da",
+   314,
+   320
+  ],
+  [
+   "lombar.",
+   320,
+   331
+  ],
+  [
+   "Sobrou",
+   349,
+   361
+  ],
+  [
+   "muito",
+   361,
+   372
+  ],
+  [
+   "espaço?",
+   372,
+   384
+  ],
+  [
+   "A",
+   403,
+   407
+  ],
+  [
+   "sua",
+   407,
+   411
+  ],
+  [
+   "bacia",
+   411,
+   424
+  ],
+  [
+   "pode",
+   424,
+   430
+  ],
+  [
+   "estar",
+   430,
+   441
+  ],
+  [
+   "tombada",
+   441,
+   461
+  ],
+  [
+   "pra",
+   461,
+   466
+  ],
+  [
+   "frente.",
+   466,
+   477
+  ],
+  [
+   "Aí",
+   497,
+   504
+  ],
+  [
+   "eu",
+   504,
+   508
+  ],
+  [
+   "sou",
+   508,
+   512
+  ],
+  [
+   "empurrada",
+   512,
+   523
+  ],
+  [
+   "pra",
+   523,
+   530
+  ],
+  [
+   "fora,",
+   530,
+   541
+  ],
+  [
+   "coitada",
+   547,
+   564
+  ],
+  [
+   "de",
+   564,
+   571
+  ],
+  [
+   "mim!",
+   571,
+   575
+  ],
+  [
+   "E",
+   584,
+   586
+  ],
+  [
+   "todo",
+   586,
+   594
+  ],
+  [
+   "mundo",
+   594,
+   601
+  ],
+  [
+   "põe",
+   601,
+   607
+  ],
+  [
+   "a",
+   607,
+   611
+  ],
+  [
+   "culpa",
+   611,
+   615
+  ],
+  [
+   "na",
+   615,
+   620
+  ],
+  [
+   "comida.",
+   620,
+   628
+  ],
+  [
+   "Treine",
+   648,
+   656
+  ],
+  [
+   "o",
+   656,
+   658
+  ],
+  [
+   "abdômen",
+   658,
+   672
+  ],
+  [
+   "com",
+   672,
+   676
+  ],
+  [
+   "o",
+   676,
+   681
+  ],
+  [
+   "inseto",
+   681,
+   691
+  ],
+  [
+   "morto:",
+   691,
+   712
+  ],
+  [
+   "lombar",
+   720,
+   731
+  ],
+  [
+   "no",
+   731,
+   736
+  ],
+  [
+   "chão,",
+   736,
+   746
+  ],
+  [
+   "seis",
+   757,
+   769
+  ],
+  [
+   "de",
+   769,
+   776
+  ],
+  [
+   "cada",
+   776,
+   782
+  ],
+  [
+   "lado.",
+   782,
+   797
+  ],
+  [
+   "E",
+   813,
+   816
+  ],
+  [
+   "o",
+   816,
+   820
+  ],
+  [
+   "glúteo,",
+   820,
+   838
+  ],
+  [
+   "com",
+   838,
+   847
+  ],
+  [
+   "a",
+   847,
+   852
+  ],
+  [
+   "ponte:",
+   852,
+   866
+  ],
+  [
+   "doze",
+   866,
+   880
+  ],
+  [
+   "vezes,",
+   880,
+   896
+  ],
+  [
+   "apertando",
+   896,
+   916
+  ],
+  [
+   "lá",
+   916,
+   921
+  ],
+  [
+   "em",
+   921,
+   925
+  ],
+  [
+   "cima.",
+   925,
+   936
+  ],
+  [
+   "Esse",
+   951,
+   954
+  ],
+  [
+   "teste",
+   954,
+   962
+  ],
+  [
+   "é",
+   962,
+   967
+  ],
+  [
+   "só",
+   967,
+   973
+  ],
+  [
+   "uma",
+   973,
+   978
+  ],
+  [
+   "pista,",
+   978,
+   994
+  ],
+  [
+   "não",
+   1000,
+   1004
+  ],
+  [
+   "um",
+   1004,
+   1009
+  ],
+  [
+   "diagnóstico.",
+   1009,
+   1033
+  ],
+  [
+   "Barriga",
+   1041,
+   1056
+  ],
+  [
+   "inchada",
+   1056,
+   1072
+  ],
+  [
+   "ou",
+   1072,
+   1084
+  ],
+  [
+   "com",
+   1084,
+   1090
+  ],
+  [
+   "dor?",
+   1090,
+   1096
+  ],
+  [
+   "Procure",
+   1121,
+   1135
+  ],
+  [
+   "um",
+   1135,
+   1138
+  ],
+  [
+   "médico.",
+   1138,
+   1150
+  ],
+  [
+   "Mande",
+   1171,
+   1179
+  ],
+  [
+   "pra",
+   1179,
+   1184
+  ],
+  [
+   "alguém",
+   1184,
+   1190
+  ],
+  [
+   "fazer",
+   1190,
+   1197
+  ],
+  [
+   "o",
+   1197,
+   1202
+  ],
+  [
+   "teste!",
+   1202,
+   1212
+  ],
+  [
+   "O",
+   1221,
+   1223
+  ],
+  [
+   "treino",
+   1223,
+   1231
+  ],
+  [
+   "completo",
+   1231,
+   1244
+  ],
+  [
+   "está",
+   1244,
+   1255
+  ],
+  [
+   "no",
+   1255,
+   1258
+  ],
+  [
+   "ebook",
+   1258,
+   1267
+  ],
+  [
+   "Trinta",
+   1267,
+   1280
+  ],
+  [
+   "Dias",
+   1280,
+   1295
+  ],
+  [
+   "Contra",
+   1295,
+   1304
+  ],
+  [
+   "o",
+   1304,
+   1310
+  ],
+  [
+   "Sofá,",
+   1310,
+   1322
+  ],
+  [
+   "no",
+   1330,
+   1332
+  ],
+  [
+   "link",
+   1332,
+   1342
+  ],
+  [
+   "da",
+   1342,
+   1348
+  ],
+  [
+   "bio.",
+   1348,
+   1357
+  ]
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "nome": "desafio-de-janeiro",
+ "capa": {
+  "selo": "SALVE ISTO",
+  "l1": "DESAFIO",
+  "l2": "DE JANEIRO",
+  "fundo": "azul",
+  "ex": "agachamento"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Desafio de janeiro! Quatro semanas, três dias por semana. Salve antes de esquecer!",
+   "top": "DESAFIO DE JANEIRO",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Janeiro inteiro?",
+   "bem": "semanas"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: sentar e levantar, flexão na parede e ponte. Oito de cada, duas voltas.",
+   "ex": "sentarLevantar",
+   "semana": [
+    1,
+    "8 DE CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: agachamento, flexão no sofá e ponte. Dez de cada, duas voltas.",
+   "ex": "agachamento",
+   "semana": [
+    2,
+    "10 DE CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: some o afundo pra trás e faça três voltas.",
+   "ex": "afundoTras",
+   "semana": [
+    3,
+    "3 VOLTAS"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: some a prancha, vinte segundos. Olha você, treinando o corpo todo!",
+   "ex": "prancha",
+   "semana": [
+    4,
+    "+ PRANCHA"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "Segunda, quarta e sexta. Nos outros dias, caminhe ou descanse.",
+   "top": "SEG, QUA E SEX",
+   "gesto": "forte",
+   "sofa": "folgado",
+   "balao": "Descanso é comigo",
+   "bem": "descanse"
+  },
+  {
+   "t": "fim",
+   "n": "Marque quem vai com você! E o dia a dia completo é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MARQUE A DUPLA"
+  }
+ ],
+ "legenda": "Você sabia que 3 treinos por semana já são um ótimo começo? 📆\n\nSemana 1: sentar e levantar, flexão na parede e ponte, 8 de cada, 2 voltas\nSemana 2: agachamento, flexão no sofá e ponte, 10 de cada, 2 voltas\nSemana 3: some o afundo pra trás, 3 voltas\nSemana 4: some prancha de 20 segundos, 3 voltas\n\nMarca quem vai com você 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#desafio30dias #janeiro #treinoemcasa #iniciante #planodetreino",
+ "tags": "#desafio30dias #janeiro #treinoemcasa #iniciante #planodetreino",
+ "tema": 2,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/18-desafio-de-janeiro.mp3",
+ "inicios": [
+  0,
+  180,
+  376,
+  553,
+  676,
+  869,
+  1010
+ ],
+ "total": 1281,
+ "palavras": [
+  [
+   "Desafio",
+   2,
+   15
+  ],
+  [
+   "de",
+   15,
+   18
+  ],
+  [
+   "janeiro!",
+   18,
+   34
+  ],
+  [
+   "Quatro",
+   41,
+   50
+  ],
+  [
+   "semanas,",
+   50,
+   69
+  ],
+  [
+   "três",
+   76,
+   83
+  ],
+  [
+   "dias",
+   83,
+   92
+  ],
+  [
+   "por",
+   92,
+   98
+  ],
+  [
+   "semana.",
+   98,
+   111
+  ],
+  [
+   "Salve",
+   121,
+   135
+  ],
+  [
+   "antes",
+   135,
+   148
+  ],
+  [
+   "de",
+   148,
+   155
+  ],
+  [
+   "esquecer!",
+   155,
+   170
+  ],
+  [
+   "Semana",
+   190,
+   194
+  ],
+  [
+   "um:",
+   194,
+   208
+  ],
+  [
+   "sentar",
+   208,
+   221
+  ],
+  [
+   "e",
+   221,
+   225
+  ],
+  [
+   "levantar,",
+   225,
+   241
+  ],
+  [
+   "flexão",
+   250,
+   260
+  ],
+  [
+   "na",
+   260,
+   264
+  ],
+  [
+   "parede",
+   264,
+   276
+  ],
+  [
+   "e",
+   276,
+   281
+  ],
+  [
+   "ponte.",
+   281,
+   293
+  ],
+  [
+   "Oito",
+   305,
+   311
+  ],
+  [
+   "de",
+   311,
+   317
+  ],
+  [
+   "cada,",
+   317,
+   325
+  ],
+  [
+   "duas",
+   339,
+   346
+  ],
+  [
+   "voltas.",
+   346,
+   365
+  ],
+  [
+   "Semana",
+   382,
+   389
+  ],
+  [
+   "dois:",
+   389,
+   413
+  ],
+  [
+   "agachamento,",
+   413,
+   430
+  ],
+  [
+   "flexão",
+   437,
+   449
+  ],
+  [
+   "no",
+   449,
+   452
+  ],
+  [
+   "sofá",
+   452,
+   466
+  ],
+  [
+   "e",
+   466,
+   472
+  ],
+  [
+   "ponte.",
+   472,
+   482
+  ],
+  [
+   "Dez",
+   494,
+   499
+  ],
+  [
+   "de",
+   499,
+   502
+  ],
+  [
+   "cada,",
+   502,
+   511
+  ],
+  [
+   "duas",
+   515,
+   521
+  ],
+  [
+   "voltas.",
+   521,
+   541
+  ],
+  [
+   "Semana",
+   558,
+   566
+  ],
+  [
+   "três:",
+   566,
+   590
+  ],
+  [
+   "some",
+   590,
+   595
+  ],
+  [
+   "o",
+   595,
+   598
+  ],
+  [
+   "afundo",
+   598,
+   608
+  ],
+  [
+   "pra",
+   608,
+   614
+  ],
+  [
+   "trás",
+   614,
+   625
+  ],
+  [
+   "e",
+   625,
+   632
+  ],
+  [
+   "faça",
+   632,
+   640
+  ],
+  [
+   "três",
+   640,
+   648
+  ],
+  [
+   "voltas.",
+   648,
+   666
+  ],
+  [
+   "Semana",
+   682,
+   689
+  ],
+  [
+   "quatro:",
+   689,
+   720
+  ],
+  [
+   "some",
+   720,
+   728
+  ],
+  [
+   "a",
+   728,
+   734
+  ],
+  [
+   "prancha,",
+   734,
+   749
+  ],
+  [
+   "vinte",
+   760,
+   765
+  ],
+  [
+   "segundos.",
+   765,
+   780
+  ],
+  [
+   "Olha",
+   804,
+   811
+  ],
+  [
+   "você,",
+   811,
+   820
+  ],
+  [
+   "treinando",
+   826,
+   833
+  ],
+  [
+   "o",
+   833,
+   838
+  ],
+  [
+   "corpo",
+   838,
+   842
+  ],
+  [
+   "todo!",
+   842,
+   854
+  ],
+  [
+   "Segunda,",
+   874,
+   890
+  ],
+  [
+   "quarta",
+   890,
+   902
+  ],
+  [
+   "e",
+   902,
+   910
+  ],
+  [
+   "sexta.",
+   910,
+   925
+  ],
+  [
+   "Nos",
+   935,
+   937
+  ],
+  [
+   "outros",
+   937,
+   945
+  ],
+  [
+   "dias,",
+   945,
+   955
+  ],
+  [
+   "caminhe",
+   962,
+   977
+  ],
+  [
+   "ou",
+   977,
+   980
+  ],
+  [
+   "descanse.",
+   980,
+   1001
+  ],
+  [
+   "Marque",
+   1015,
+   1027
+  ],
+  [
+   "quem",
+   1027,
+   1035
+  ],
+  [
+   "vai",
+   1035,
+   1044
+  ],
+  [
+   "com",
+   1044,
+   1050
+  ],
+  [
+   "você!",
+   1050,
+   1063
+  ],
+  [
+   "E",
+   1077,
+   1083
+  ],
+  [
+   "o",
+   1083,
+   1085
+  ],
+  [
+   "dia",
+   1085,
+   1090
+  ],
+  [
+   "a",
+   1090,
+   1092
+  ],
+  [
+   "dia",
+   1092,
+   1097
+  ],
+  [
+   "completo",
+   1097,
+   1109
+  ],
+  [
+   "é",
+   1109,
+   1126
+  ],
+  [
+   "o",
+   1126,
+   1129
+  ],
+  [
+   "ebook",
+   1129,
+   1137
+  ],
+  [
+   "Trinta",
+   1137,
+   1154
+  ],
+  [
+   "Dias",
+   1154,
+   1169
+  ],
+  [
+   "Contra",
+   1169,
+   1180
+  ],
+  [
+   "o",
+   1180,
+   1185
+  ],
+  [
+   "Sofá,",
+   1185,
+   1198
+  ],
+  [
+   "no",
+   1205,
+   1208
+  ],
+  [
+   "link",
+   1208,
+   1219
+  ],
+  [
+   "da",
+   1219,
+   1225
+  ],
+  [
+   "bio.",
+   1225,
+   1232
+  ]
+ ]
+}

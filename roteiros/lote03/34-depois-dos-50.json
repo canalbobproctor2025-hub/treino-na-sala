@@ -1,0 +1,553 @@
+{
+ "nome": "depois-dos-50",
+ "capa": {
+  "selo": "DEPOIS DOS 50",
+  "l1": "NÃO PARE",
+  "l2": "FAÇA ESTES 4",
+  "fundo": "azul",
+  "ex": "sentarLevantar"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Passou dos cinquenta e mandaram você descansar? Eu mando você ficar forte!",
+   "top": "DEPOIS DOS 50",
+   "gesto": "forte",
+   "sofa": "folgado",
+   "balao": "Eu mandei",
+   "bem": "descansar"
+  },
+  {
+   "t": "ex",
+   "n": "Um: sentar e levantar, pra continuar dono das suas pernas.",
+   "ex": "sentarLevantar",
+   "top": "1. SENTAR E LEVANTAR",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Dois: flexão na parede, pra empurrar porta, carrinho e a preguiça.",
+   "ex": "flexaoParede",
+   "top": "2. FLEXÃO NA PAREDE",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Três: remada com mochila leve, pras costas ficarem firmes.",
+   "ex": "remada",
+   "top": "3. REMADA",
+   "num": "3 x 8"
+  },
+  {
+   "t": "ex",
+   "n": "Quatro: um pé só, perto da parede, vinte segundos de cada lado.",
+   "ex": "equilibrio",
+   "top": "4. EQUILÍBRIO",
+   "num": "20 s CADA",
+   "nota": "perto da parede",
+   "em": "perto"
+  },
+  {
+   "t": "nina",
+   "n": "Duas vezes por semana já é um bom começo. Tem pressão alta ou outra doença? Fale com seu médico antes.",
+   "top": "2x POR SEMANA",
+   "gesto": "cintura"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem passou dos cinquenta! O ebook Trinta Dias Contra o Sofá tem três níveis, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA ELES"
+  }
+ ],
+ "legenda": "Você sabia que o músculo responde ao treino em qualquer idade? 💪\n\n1. Sentar e levantar: 3 x 8\n2. Flexão na parede: 3 x 8\n3. Remada com mochila leve: 3 x 8\n4. Um pé só: 20 segundos cada\n\n2 vezes por semana já é um bom começo. Tem pressão alta ou outra doença? Fale com seu médico antes.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#50mais #forca #treinoemcasa #envelhecerbem #saude",
+ "tags": "#50mais #forca #treinoemcasa #envelhecerbem #saude",
+ "tema": 3,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/34-depois-dos-50.mp3",
+ "inicios": [
+  0,
+  153,
+  280,
+  424,
+  554,
+  706,
+  955
+ ],
+ "total": 1213,
+ "palavras": [
+  [
+   "Passou",
+   2,
+   10
+  ],
+  [
+   "dos",
+   10,
+   19
+  ],
+  [
+   "cinquenta",
+   19,
+   28
+  ],
+  [
+   "e",
+   28,
+   38
+  ],
+  [
+   "mandaram",
+   38,
+   47
+  ],
+  [
+   "você",
+   47,
+   54
+  ],
+  [
+   "descansar?",
+   54,
+   74
+  ],
+  [
+   "Eu",
+   85,
+   89
+  ],
+  [
+   "mando",
+   89,
+   99
+  ],
+  [
+   "você",
+   99,
+   113
+  ],
+  [
+   "ficar",
+   113,
+   123
+  ],
+  [
+   "forte!",
+   123,
+   141
+  ],
+  [
+   "Um:",
+   158,
+   176
+  ],
+  [
+   "sentar",
+   176,
+   186
+  ],
+  [
+   "e",
+   186,
+   190
+  ],
+  [
+   "levantar,",
+   190,
+   208
+  ],
+  [
+   "pra",
+   208,
+   217
+  ],
+  [
+   "continuar",
+   217,
+   228
+  ],
+  [
+   "dono",
+   233,
+   239
+  ],
+  [
+   "das",
+   239,
+   243
+  ],
+  [
+   "suas",
+   243,
+   248
+  ],
+  [
+   "pernas.",
+   248,
+   265
+  ],
+  [
+   "Dois:",
+   284,
+   308
+  ],
+  [
+   "flexão",
+   308,
+   317
+  ],
+  [
+   "na",
+   317,
+   322
+  ],
+  [
+   "parede,",
+   322,
+   335
+  ],
+  [
+   "pra",
+   335,
+   340
+  ],
+  [
+   "empurrar",
+   340,
+   352
+  ],
+  [
+   "porta,",
+   352,
+   365
+  ],
+  [
+   "carrinho",
+   374,
+   389
+  ],
+  [
+   "e",
+   389,
+   394
+  ],
+  [
+   "a",
+   394,
+   396
+  ],
+  [
+   "preguiça.",
+   396,
+   413
+  ],
+  [
+   "Três:",
+   428,
+   454
+  ],
+  [
+   "remada",
+   454,
+   461
+  ],
+  [
+   "com",
+   461,
+   467
+  ],
+  [
+   "mochila",
+   467,
+   477
+  ],
+  [
+   "leve,",
+   477,
+   490
+  ],
+  [
+   "pras",
+   490,
+   503
+  ],
+  [
+   "costas",
+   503,
+   515
+  ],
+  [
+   "ficarem",
+   515,
+   526
+  ],
+  [
+   "firmes.",
+   526,
+   544
+  ],
+  [
+   "Quatro:",
+   559,
+   587
+  ],
+  [
+   "um",
+   587,
+   592
+  ],
+  [
+   "pé",
+   592,
+   596
+  ],
+  [
+   "só,",
+   596,
+   608
+  ],
+  [
+   "perto",
+   608,
+   618
+  ],
+  [
+   "da",
+   618,
+   626
+  ],
+  [
+   "parede,",
+   626,
+   641
+  ],
+  [
+   "vinte",
+   641,
+   653
+  ],
+  [
+   "segundos",
+   653,
+   668
+  ],
+  [
+   "de",
+   668,
+   676
+  ],
+  [
+   "cada",
+   676,
+   682
+  ],
+  [
+   "lado.",
+   682,
+   695
+  ],
+  [
+   "Duas",
+   710,
+   718
+  ],
+  [
+   "vezes",
+   718,
+   725
+  ],
+  [
+   "por",
+   725,
+   732
+  ],
+  [
+   "semana",
+   732,
+   743
+  ],
+  [
+   "já",
+   743,
+   755
+  ],
+  [
+   "é",
+   755,
+   761
+  ],
+  [
+   "um",
+   761,
+   764
+  ],
+  [
+   "bom",
+   764,
+   767
+  ],
+  [
+   "começo.",
+   767,
+   781
+  ],
+  [
+   "Tem",
+   805,
+   812
+  ],
+  [
+   "pressão",
+   812,
+   824
+  ],
+  [
+   "alta",
+   824,
+   837
+  ],
+  [
+   "ou",
+   837,
+   849
+  ],
+  [
+   "outra",
+   849,
+   857
+  ],
+  [
+   "doença?",
+   857,
+   874
+  ],
+  [
+   "Fale",
+   892,
+   902
+  ],
+  [
+   "com",
+   902,
+   907
+  ],
+  [
+   "seu",
+   907,
+   912
+  ],
+  [
+   "médico",
+   912,
+   922
+  ],
+  [
+   "antes.",
+   922,
+   938
+  ],
+  [
+   "Mande",
+   959,
+   968
+  ],
+  [
+   "pra",
+   968,
+   973
+  ],
+  [
+   "quem",
+   973,
+   977
+  ],
+  [
+   "passou",
+   977,
+   988
+  ],
+  [
+   "dos",
+   988,
+   1010
+  ],
+  [
+   "cinquenta!",
+   1010,
+   1031
+  ],
+  [
+   "O",
+   1031,
+   1037
+  ],
+  [
+   "ebook",
+   1037,
+   1045
+  ],
+  [
+   "Trinta",
+   1045,
+   1060
+  ],
+  [
+   "Dias",
+   1060,
+   1073
+  ],
+  [
+   "Contra",
+   1073,
+   1082
+  ],
+  [
+   "o",
+   1082,
+   1087
+  ],
+  [
+   "Sofá",
+   1087,
+   1100
+  ],
+  [
+   "tem",
+   1100,
+   1108
+  ],
+  [
+   "três",
+   1108,
+   1118
+  ],
+  [
+   "níveis,",
+   1118,
+   1133
+  ],
+  [
+   "no",
+   1133,
+   1143
+  ],
+  [
+   "link",
+   1143,
+   1152
+  ],
+  [
+   "da",
+   1152,
+   1157
+  ],
+  [
+   "bio.",
+   1157,
+   1164
+  ]
+ ]
+}

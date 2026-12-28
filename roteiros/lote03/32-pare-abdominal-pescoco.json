@@ -1,0 +1,584 @@
+{
+ "nome": "pare-abdominal-pescoco",
+ "capa": {
+  "selo": "PARE COM ISSO!",
+  "l1": "PESCOÇO DÓI",
+  "l2": "NO ABDOMINAL?",
+  "fundo": "coral",
+  "ex": "abdominalPescoco"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Pare de fazer abdominal assim! O seu pescoço está fazendo o trabalho todo.",
+   "ex": "abdominalPescoco",
+   "top": "PARE AGORA!",
+   "marca": "erro",
+   "nota": "puxando a cabeça",
+   "em": "pescoco"
+  },
+  {
+   "t": "parte",
+   "n": "Era pra ser o meu treino! Mas você puxa a cabeça, e eu fico só assistindo.",
+   "parte": "barriga",
+   "humor": "triste",
+   "top": "E EU ASSISTINDO",
+   "balao": "Cadê a pipoca?",
+   "bem": "assistindo"
+  },
+  {
+   "t": "duo",
+   "n": "Solte a cabeça. Pense em levar a costela na direção do umbigo.",
+   "a": [
+    "abdominalPescoco",
+    "PUXA A CABEÇA"
+   ],
+   "b": [
+    "abdominal",
+    "SOBE A COSTELA"
+   ],
+   "top": "MUDE ISTO",
+   "em2": "pense"
+  },
+  {
+   "t": "ex",
+   "n": "Suba pouco, só até tirar as escápulas do chão. Solte o ar enquanto sobe.",
+   "ex": "abdominal",
+   "top": "SUBA POUCO",
+   "nota": "solte o ar",
+   "em": "solte",
+   "marca": "certo"
+  },
+  {
+   "t": "ex",
+   "n": "Ainda incomoda? Troque pelo inseto morto: a cabeça descansa no chão.",
+   "ex": "inseto",
+   "top": "AINDA DÓI? TROQUE",
+   "nota": "cabeça no chão",
+   "em": "cabeca"
+  },
+  {
+   "t": "ex",
+   "n": "Três séries de dez bem feitas valem mais do que cem puxando.",
+   "ex": "abdominal",
+   "top": "10 BEM FEITAS",
+   "num": "3 x 10"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem reclama do pescoço! Treine certo com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRA ALGUÉM"
+  }
+ ],
+ "legenda": "Você sabia que puxar a cabeça tira o trabalho do abdômen? 😖\n\n1. Mãos leves, sem puxar.\n2. Leve a costela na direção do umbigo.\n3. Suba pouco e solte o ar.\n\n3 séries de 10. Ainda incomoda? Troque pelo inseto morto. Dor no pescoço que não passa pede avaliação.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#abdominal #errosnotreino #treinoemcasa #abdomen #pescoco",
+ "tags": "#abdominal #errosnotreino #treinoemcasa #abdomen #pescoco",
+ "tema": 1,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/32-pare-abdominal-pescoco.mp3",
+ "inicios": [
+  0,
+  128,
+  284,
+  417,
+  574,
+  736,
+  856
+ ],
+ "total": 1086,
+ "palavras": [
+  [
+   "Pare",
+   2,
+   6
+  ],
+  [
+   "de",
+   6,
+   11
+  ],
+  [
+   "fazer",
+   11,
+   16
+  ],
+  [
+   "abdominal",
+   16,
+   26
+  ],
+  [
+   "assim!",
+   26,
+   42
+  ],
+  [
+   "O",
+   51,
+   54
+  ],
+  [
+   "seu",
+   54,
+   56
+  ],
+  [
+   "pescoço",
+   56,
+   70
+  ],
+  [
+   "está",
+   70,
+   76
+  ],
+  [
+   "fazendo",
+   76,
+   85
+  ],
+  [
+   "o",
+   91,
+   95
+  ],
+  [
+   "trabalho",
+   95,
+   102
+  ],
+  [
+   "todo.",
+   102,
+   114
+  ],
+  [
+   "Era",
+   132,
+   136
+  ],
+  [
+   "pra",
+   136,
+   142
+  ],
+  [
+   "ser",
+   142,
+   148
+  ],
+  [
+   "o",
+   148,
+   151
+  ],
+  [
+   "meu",
+   151,
+   154
+  ],
+  [
+   "treino!",
+   154,
+   169
+  ],
+  [
+   "Mas",
+   188,
+   192
+  ],
+  [
+   "você",
+   192,
+   200
+  ],
+  [
+   "puxa",
+   200,
+   208
+  ],
+  [
+   "a",
+   208,
+   211
+  ],
+  [
+   "cabeça,",
+   211,
+   223
+  ],
+  [
+   "e",
+   223,
+   235
+  ],
+  [
+   "eu",
+   235,
+   238
+  ],
+  [
+   "fico",
+   238,
+   244
+  ],
+  [
+   "só",
+   244,
+   254
+  ],
+  [
+   "assistindo.",
+   254,
+   272
+  ],
+  [
+   "Solte",
+   289,
+   296
+  ],
+  [
+   "a",
+   296,
+   299
+  ],
+  [
+   "cabeça.",
+   299,
+   313
+  ],
+  [
+   "Pense",
+   332,
+   338
+  ],
+  [
+   "em",
+   338,
+   343
+  ],
+  [
+   "levar",
+   343,
+   349
+  ],
+  [
+   "a",
+   349,
+   356
+  ],
+  [
+   "costela",
+   356,
+   365
+  ],
+  [
+   "na",
+   365,
+   370
+  ],
+  [
+   "direção",
+   370,
+   385
+  ],
+  [
+   "do",
+   385,
+   391
+  ],
+  [
+   "umbigo.",
+   391,
+   405
+  ],
+  [
+   "Suba",
+   421,
+   429
+  ],
+  [
+   "pouco,",
+   429,
+   441
+  ],
+  [
+   "só",
+   448,
+   452
+  ],
+  [
+   "até",
+   452,
+   460
+  ],
+  [
+   "tirar",
+   460,
+   467
+  ],
+  [
+   "as",
+   467,
+   472
+  ],
+  [
+   "escápulas",
+   472,
+   485
+  ],
+  [
+   "do",
+   485,
+   491
+  ],
+  [
+   "chão.",
+   491,
+   499
+  ],
+  [
+   "Solte",
+   512,
+   527
+  ],
+  [
+   "o",
+   527,
+   531
+  ],
+  [
+   "ar",
+   531,
+   536
+  ],
+  [
+   "enquanto",
+   536,
+   543
+  ],
+  [
+   "sobe.",
+   543,
+   563
+  ],
+  [
+   "Ainda",
+   578,
+   586
+  ],
+  [
+   "incomoda?",
+   586,
+   605
+  ],
+  [
+   "Troque",
+   624,
+   635
+  ],
+  [
+   "pelo",
+   635,
+   641
+  ],
+  [
+   "inseto",
+   641,
+   652
+  ],
+  [
+   "morto:",
+   652,
+   671
+  ],
+  [
+   "a",
+   678,
+   682
+  ],
+  [
+   "cabeça",
+   682,
+   691
+  ],
+  [
+   "descansa",
+   691,
+   709
+  ],
+  [
+   "no",
+   709,
+   715
+  ],
+  [
+   "chão.",
+   715,
+   725
+  ],
+  [
+   "Três",
+   741,
+   747
+  ],
+  [
+   "séries",
+   747,
+   758
+  ],
+  [
+   "de",
+   758,
+   762
+  ],
+  [
+   "dez",
+   762,
+   767
+  ],
+  [
+   "bem",
+   767,
+   773
+  ],
+  [
+   "feitas",
+   773,
+   790
+  ],
+  [
+   "valem",
+   790,
+   801
+  ],
+  [
+   "mais",
+   801,
+   811
+  ],
+  [
+   "do",
+   811,
+   815
+  ],
+  [
+   "que",
+   815,
+   819
+  ],
+  [
+   "cem",
+   819,
+   826
+  ],
+  [
+   "puxando.",
+   826,
+   844
+  ],
+  [
+   "Mande",
+   861,
+   866
+  ],
+  [
+   "pra",
+   866,
+   870
+  ],
+  [
+   "quem",
+   870,
+   874
+  ],
+  [
+   "reclama",
+   874,
+   885
+  ],
+  [
+   "do",
+   885,
+   889
+  ],
+  [
+   "pescoço!",
+   889,
+   908
+  ],
+  [
+   "Treine",
+   920,
+   929
+  ],
+  [
+   "certo",
+   929,
+   938
+  ],
+  [
+   "com",
+   938,
+   945
+  ],
+  [
+   "o",
+   945,
+   948
+  ],
+  [
+   "ebook",
+   948,
+   958
+  ],
+  [
+   "Trinta",
+   958,
+   967
+  ],
+  [
+   "Dias",
+   967,
+   979
+  ],
+  [
+   "Contra",
+   979,
+   988
+  ],
+  [
+   "o",
+   988,
+   992
+  ],
+  [
+   "Sofá,",
+   992,
+   1004
+  ],
+  [
+   "no",
+   1010,
+   1014
+  ],
+  [
+   "link",
+   1014,
+   1024
+  ],
+  [
+   "da",
+   1024,
+   1029
+  ],
+  [
+   "bio.",
+   1029,
+   1037
+  ]
+ ]
+}

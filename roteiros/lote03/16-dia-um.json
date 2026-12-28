@@ -1,0 +1,480 @@
+{
+ "nome": "dia-um",
+ "capa": {
+  "selo": "1º DE JANEIRO",
+  "l1": "DIA 1",
+  "l2": "É HOJE",
+  "fundo": "coral",
+  "ex": "sentarLevantar"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Dia um! O treino de hoje é tão fácil que nem a ressaca serve de desculpa.",
+   "top": "DIA 1",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Hoje é feriado!",
+   "bem": "desculpa"
+  },
+  {
+   "t": "ex",
+   "n": "Sente e levante do sofá cinco vezes. Só cinco!",
+   "ex": "sentarLevantar",
+   "top": "SÓ 5 VEZES",
+   "num": "5 x"
+  },
+  {
+   "t": "ex",
+   "n": "Cinco flexões na parede.",
+   "ex": "flexaoParede",
+   "top": "NA PAREDE",
+   "num": "5 x"
+  },
+  {
+   "t": "ex",
+   "n": "E um minuto de marcha, olhando pra janela.",
+   "ex": "marcha",
+   "top": "E MARCHA",
+   "num": "1 MINUTO"
+  },
+  {
+   "t": "parte",
+   "n": "Acabou? Ué, foi fácil! Amanhã eu deixo você fazer de novo.",
+   "parte": "cerebro",
+   "humor": "feliz",
+   "top": "ENGANAMOS O CÉREBRO",
+   "sofa": "susto",
+   "balao": "Cérebro, não!",
+   "bem": "amanha"
+  },
+  {
+   "t": "nina",
+   "n": "É assim que se começa: pequeno, hoje, e sem esperar segunda-feira.",
+   "top": "PEQUENO E HOJE",
+   "gesto": "forte"
+  },
+  {
+   "t": "fim",
+   "n": "Comente dia um! Os próximos vinte e nove estão no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "COMENTE: DIA 1",
+   "balao": "Vinte e nove?!"
+  }
+ ],
+ "legenda": "Você sabia que começar pequeno ajuda a não desistir? 📅\n\nTreino do dia 1:\n5 vezes sentar e levantar do sofá\n5 flexões na parede\n1 minuto de marcha\n\nSó isso. Amanhã tem mais!\n\nFez? Comenta DIA 1 👇\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#diaum #anonovo #treinoemcasa #comecehoje #iniciante",
+ "tags": "#diaum #anonovo #treinoemcasa #comecehoje #iniciante",
+ "tema": 0,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/16-dia-um.mp3",
+ "inicios": [
+  0,
+  168,
+  299,
+  351,
+  429,
+  569,
+  725
+ ],
+ "total": 976,
+ "palavras": [
+  [
+   "Dia",
+   2,
+   12
+  ],
+  [
+   "um!",
+   12,
+   46
+  ],
+  [
+   "O",
+   46,
+   52
+  ],
+  [
+   "treino",
+   52,
+   59
+  ],
+  [
+   "de",
+   59,
+   64
+  ],
+  [
+   "hoje",
+   64,
+   68
+  ],
+  [
+   "é",
+   68,
+   72
+  ],
+  [
+   "tão",
+   72,
+   82
+  ],
+  [
+   "fácil",
+   82,
+   100
+  ],
+  [
+   "que",
+   100,
+   106
+  ],
+  [
+   "nem",
+   106,
+   112
+  ],
+  [
+   "a",
+   112,
+   115
+  ],
+  [
+   "ressaca",
+   115,
+   125
+  ],
+  [
+   "serve",
+   125,
+   134
+  ],
+  [
+   "de",
+   134,
+   140
+  ],
+  [
+   "desculpa.",
+   140,
+   158
+  ],
+  [
+   "Sente",
+   173,
+   184
+  ],
+  [
+   "e",
+   184,
+   194
+  ],
+  [
+   "levante",
+   194,
+   204
+  ],
+  [
+   "do",
+   204,
+   209
+  ],
+  [
+   "sofá",
+   209,
+   221
+  ],
+  [
+   "cinco",
+   221,
+   234
+  ],
+  [
+   "vezes.",
+   234,
+   250
+  ],
+  [
+   "Só",
+   261,
+   268
+  ],
+  [
+   "cinco!",
+   268,
+   286
+  ],
+  [
+   "Cinco",
+   304,
+   313
+  ],
+  [
+   "flexões",
+   313,
+   323
+  ],
+  [
+   "na",
+   323,
+   328
+  ],
+  [
+   "parede.",
+   328,
+   342
+  ],
+  [
+   "E",
+   356,
+   358
+  ],
+  [
+   "um",
+   358,
+   362
+  ],
+  [
+   "minuto",
+   362,
+   373
+  ],
+  [
+   "de",
+   373,
+   377
+  ],
+  [
+   "marcha,",
+   377,
+   391
+  ],
+  [
+   "olhando",
+   391,
+   400
+  ],
+  [
+   "pra",
+   400,
+   408
+  ],
+  [
+   "janela.",
+   408,
+   419
+  ],
+  [
+   "Acabou?",
+   434,
+   442
+  ],
+  [
+   "Ué,",
+   442,
+   449
+  ],
+  [
+   "foi",
+   449,
+   456
+  ],
+  [
+   "fácil!",
+   456,
+   482
+  ],
+  [
+   "Amanhã",
+   499,
+   509
+  ],
+  [
+   "eu",
+   509,
+   514
+  ],
+  [
+   "deixo",
+   514,
+   523
+  ],
+  [
+   "você",
+   523,
+   531
+  ],
+  [
+   "fazer",
+   531,
+   539
+  ],
+  [
+   "de",
+   539,
+   544
+  ],
+  [
+   "novo.",
+   544,
+   554
+  ],
+  [
+   "É",
+   573,
+   577
+  ],
+  [
+   "assim",
+   577,
+   584
+  ],
+  [
+   "que",
+   584,
+   587
+  ],
+  [
+   "se",
+   587,
+   592
+  ],
+  [
+   "começa:",
+   592,
+   601
+  ],
+  [
+   "pequeno,",
+   601,
+   649
+  ],
+  [
+   "hoje,",
+   649,
+   664
+  ],
+  [
+   "e",
+   664,
+   675
+  ],
+  [
+   "sem",
+   675,
+   680
+  ],
+  [
+   "esperar",
+   680,
+   691
+  ],
+  [
+   "segunda-feira.",
+   691,
+   716
+  ],
+  [
+   "Comente",
+   730,
+   736
+  ],
+  [
+   "dia",
+   736,
+   742
+  ],
+  [
+   "um!",
+   742,
+   751
+  ],
+  [
+   "Os",
+   751,
+   772
+  ],
+  [
+   "próximos",
+   772,
+   788
+  ],
+  [
+   "vinte",
+   788,
+   796
+  ],
+  [
+   "e",
+   796,
+   804
+  ],
+  [
+   "nove",
+   804,
+   812
+  ],
+  [
+   "estão",
+   812,
+   830
+  ],
+  [
+   "no",
+   830,
+   835
+  ],
+  [
+   "ebook",
+   835,
+   845
+  ],
+  [
+   "Trinta",
+   845,
+   856
+  ],
+  [
+   "Dias",
+   856,
+   867
+  ],
+  [
+   "Contra",
+   867,
+   877
+  ],
+  [
+   "o",
+   877,
+   880
+  ],
+  [
+   "Sofá,",
+   880,
+   894
+  ],
+  [
+   "no",
+   902,
+   904
+  ],
+  [
+   "link",
+   904,
+   914
+  ],
+  [
+   "da",
+   914,
+   919
+  ],
+  [
+   "bio.",
+   919,
+   928
+  ]
+ ]
+}

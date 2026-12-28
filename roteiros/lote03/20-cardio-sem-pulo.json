@@ -1,0 +1,490 @@
+{
+ "nome": "cardio-sem-pulo",
+ "capa": {
+  "selo": "SEM IMPACTO",
+  "l1": "CARDIO",
+  "l2": "SEM PULAR",
+  "fundo": "coral",
+  "ex": "burpee"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Cardio forte, sem nenhum pulo. O vizinho de baixo mandou agradecer!",
+   "ex": "burpee",
+   "top": "CARDIO SEM PULO",
+   "sofa": "bravo",
+   "balao": "E o meu cochilo?",
+   "bem": "vizinho"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta segundos de joelho alto, pisando leve.",
+   "ex": "joelhoAlto",
+   "top": "1. JOELHO ALTO",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta de burpee sem pulo: agache, ande até a prancha e volte.",
+   "ex": "burpee",
+   "top": "2. BURPEE SEM PULO",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "Trinta de escalador, mais devagar se precisar.",
+   "ex": "escalador",
+   "top": "3. ESCALADOR",
+   "num": "30 SEGUNDOS"
+  },
+  {
+   "t": "ex",
+   "n": "E trinta de agachamento. Respire! Descanse um minuto e volte.",
+   "ex": "agachamento",
+   "top": "4. AGACHAMENTO",
+   "num": "30 SEGUNDOS",
+   "nota": "descanse 1 minuto",
+   "em": "descanse"
+  },
+  {
+   "t": "parte",
+   "n": "Quatro voltas, e eu fico feliz! O certo é ofegar, mas ainda conseguir falar.",
+   "parte": "coracao",
+   "humor": "feliz",
+   "top": "4 VOLTAS",
+   "balao": "Tum, tum!",
+   "bem": "feliz"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pro próximo treino! E tem um mês inteiro no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte"
+  }
+ ],
+ "legenda": "Você sabia que dá pra acelerar o coração sem pular? ❤️\n\n30 segundos de cada:\n1. Joelho alto, pisando leve\n2. Burpee sem pulo\n3. Escalador\n4. Agachamento\n\nDescanse 1 minuto e faça até 4 voltas. Tem problema no coração ou pressão alta? Fale com seu médico antes.\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#cardio #semimpacto #treinoemcasa #burpee #treinorapido",
+ "tags": "#cardio #semimpacto #treinoemcasa #burpee #treinorapido",
+ "tema": 4,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/20-cardio-sem-pulo.mp3",
+ "inicios": [
+  0,
+  152,
+  247,
+  402,
+  485,
+  625,
+  799
+ ],
+ "total": 1015,
+ "palavras": [
+  [
+   "Cardio",
+   2,
+   10
+  ],
+  [
+   "forte,",
+   10,
+   17
+  ],
+  [
+   "sem",
+   17,
+   29
+  ],
+  [
+   "nenhum",
+   29,
+   43
+  ],
+  [
+   "pulo.",
+   43,
+   69
+  ],
+  [
+   "O",
+   71,
+   77
+  ],
+  [
+   "vizinho",
+   77,
+   90
+  ],
+  [
+   "de",
+   90,
+   94
+  ],
+  [
+   "baixo",
+   94,
+   104
+  ],
+  [
+   "mandou",
+   104,
+   120
+  ],
+  [
+   "agradecer!",
+   120,
+   140
+  ],
+  [
+   "Trinta",
+   156,
+   164
+  ],
+  [
+   "segundos",
+   164,
+   179
+  ],
+  [
+   "de",
+   179,
+   187
+  ],
+  [
+   "joelho",
+   187,
+   196
+  ],
+  [
+   "alto,",
+   196,
+   207
+  ],
+  [
+   "pisando",
+   211,
+   223
+  ],
+  [
+   "leve.",
+   223,
+   235
+  ],
+  [
+   "Trinta",
+   252,
+   259
+  ],
+  [
+   "de",
+   259,
+   265
+  ],
+  [
+   "burpee",
+   265,
+   274
+  ],
+  [
+   "sem",
+   274,
+   280
+  ],
+  [
+   "pulo:",
+   280,
+   299
+  ],
+  [
+   "agache,",
+   312,
+   332
+  ],
+  [
+   "ande",
+   341,
+   349
+  ],
+  [
+   "até",
+   349,
+   354
+  ],
+  [
+   "a",
+   354,
+   359
+  ],
+  [
+   "prancha",
+   359,
+   371
+  ],
+  [
+   "e",
+   371,
+   376
+  ],
+  [
+   "volte.",
+   376,
+   385
+  ],
+  [
+   "Trinta",
+   406,
+   412
+  ],
+  [
+   "de",
+   412,
+   417
+  ],
+  [
+   "escalador,",
+   417,
+   431
+  ],
+  [
+   "mais",
+   438,
+   446
+  ],
+  [
+   "devagar",
+   446,
+   456
+  ],
+  [
+   "se",
+   456,
+   461
+  ],
+  [
+   "precisar.",
+   461,
+   476
+  ],
+  [
+   "E",
+   490,
+   493
+  ],
+  [
+   "trinta",
+   493,
+   506
+  ],
+  [
+   "de",
+   506,
+   512
+  ],
+  [
+   "agachamento.",
+   512,
+   527
+  ],
+  [
+   "Respire!",
+   541,
+   557
+  ],
+  [
+   "Descanse",
+   569,
+   583
+  ],
+  [
+   "um",
+   583,
+   589
+  ],
+  [
+   "minuto",
+   589,
+   598
+  ],
+  [
+   "e",
+   598,
+   602
+  ],
+  [
+   "volte.",
+   602,
+   610
+  ],
+  [
+   "Quatro",
+   630,
+   637
+  ],
+  [
+   "voltas,",
+   637,
+   655
+  ],
+  [
+   "e",
+   655,
+   662
+  ],
+  [
+   "eu",
+   662,
+   666
+  ],
+  [
+   "fico",
+   666,
+   677
+  ],
+  [
+   "feliz!",
+   677,
+   690
+  ],
+  [
+   "O",
+   709,
+   713
+  ],
+  [
+   "certo",
+   713,
+   719
+  ],
+  [
+   "é",
+   719,
+   724
+  ],
+  [
+   "ofegar,",
+   724,
+   742
+  ],
+  [
+   "mas",
+   749,
+   755
+  ],
+  [
+   "ainda",
+   755,
+   763
+  ],
+  [
+   "conseguir",
+   763,
+   775
+  ],
+  [
+   "falar.",
+   775,
+   786
+  ],
+  [
+   "Salve",
+   804,
+   811
+  ],
+  [
+   "pro",
+   811,
+   818
+  ],
+  [
+   "próximo",
+   818,
+   824
+  ],
+  [
+   "treino!",
+   824,
+   840
+  ],
+  [
+   "E",
+   840,
+   850
+  ],
+  [
+   "tem",
+   850,
+   855
+  ],
+  [
+   "um",
+   855,
+   859
+  ],
+  [
+   "mês",
+   859,
+   868
+  ],
+  [
+   "inteiro",
+   868,
+   884
+  ],
+  [
+   "no",
+   884,
+   889
+  ],
+  [
+   "ebook",
+   889,
+   895
+  ],
+  [
+   "Trinta",
+   895,
+   903
+  ],
+  [
+   "Dias",
+   903,
+   911
+  ],
+  [
+   "Contra",
+   911,
+   920
+  ],
+  [
+   "o",
+   920,
+   923
+  ],
+  [
+   "Sofá,",
+   923,
+   937
+  ],
+  [
+   "no",
+   941,
+   944
+  ],
+  [
+   "link",
+   944,
+   953
+  ],
+  [
+   "da",
+   953,
+   959
+  ],
+  [
+   "bio.",
+   959,
+   966
+  ]
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "nome": "cinco-desculpas",
+ "capa": {
+  "selo": "QUAL É A SUA?",
+  "l1": "5 DESCULPAS",
+  "l2": "DO SOFÁ",
+  "fundo": "azul",
+  "ex": "sentada"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "As cinco desculpas preferidas do sofá. A terceira é a sua, confesse!",
+   "top": "5 DESCULPAS",
+   "gesto": "cintura",
+   "sofa": "folgado",
+   "balao": "São todas minhas",
+   "bem": "desculpas"
+  },
+  {
+   "t": "ex",
+   "n": "Não tenho tempo! Cinco minutos de marcha você tem.",
+   "ex": "marcha",
+   "top": "1. SEM TEMPO",
+   "num": "5 MINUTOS"
+  },
+  {
+   "t": "ex",
+   "n": "Não tenho aparelho! Você tem uma mochila.",
+   "ex": "remada",
+   "top": "2. SEM APARELHO",
+   "nota": "tem mochila",
+   "em": "mochila"
+  },
+  {
+   "t": "ex",
+   "n": "Estou cansado! Então faça só cinco. Se quiser parar depois, pode.",
+   "ex": "sentarLevantar",
+   "top": "3. CANSADO",
+   "num": "SÓ 5"
+  },
+  {
+   "t": "ex",
+   "n": "Está calor! Ligue o ventilador e treine deitado.",
+   "ex": "ponte",
+   "top": "4. CALOR",
+   "nota": "ligue o ventilador",
+   "em": "ventilador"
+  },
+  {
+   "t": "ex",
+   "n": "Segunda eu começo! Que tal agora? São dez agachamentos.",
+   "ex": "agachamento",
+   "top": "5. SEGUNDA...",
+   "num": "10 x",
+   "sofa": "derrotado",
+   "balao": "Sem munição...",
+   "bem": "agora"
+  },
+  {
+   "t": "fim",
+   "n": "Comente a sua desculpa! O ebook Trinta Dias Contra o Sofá responde uma por dia, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "QUAL É A SUA?",
+   "balao": "Todo dia?!"
+  }
+ ],
+ "legenda": "Você sabia que toda desculpa tem uma versão de 5 minutos? 😂\n\n1. Sem tempo: 5 minutos de marcha\n2. Sem aparelho: remada com mochila\n3. Cansado: só 5 vezes sentar e levantar\n4. Calor: ponte com o ventilador ligado\n5. Segunda eu começo: 10 agachamentos agora\n\nCansaço que não passa nem com descanso merece uma consulta.\n\nQual é a sua? 👇\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 O plano completo está no ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#desculpas #motivacao #treinoemcasa #humor #comecehoje",
+ "tags": "#desculpas #motivacao #treinoemcasa #humor #comecehoje",
+ "tema": 2,
+ "musica": "musica/trilha-04.mp3",
+ "audio": "audio/lote03/48-cinco-desculpas.mp3",
+ "falas": [
+  [
+   0.07999999999992724,
+   4.678639000000203
+  ],
+  [
+   5.128639000000021,
+   7.820748000000094
+  ],
+  [
+   8.270748000000367,
+   10.47866200000044
+  ],
+  [
+   10.928662000000259,
+   15.386304000000564
+  ],
+  [
+   15.836304000000837,
+   18.963265000000774
+  ],
+  [
+   19.413265000000592,
+   23.0520860000006
+  ],
+  [
+   23.502086000000872,
+   31.40936500000089
+  ]
+ ],
+ "inicios": [
+  0,
+  149,
+  244,
+  323,
+  471,
+  578,
+  701
+ ],
+ "total": 987,
+ "palavras": [
+  [
+   "As",
+   2,
+   5
+  ],
+  [
+   "cinco",
+   5,
+   17
+  ],
+  [
+   "desculpas",
+   17,
+   34
+  ],
+  [
+   "preferidas",
+   34,
+   52
+  ],
+  [
+   "do",
+   52,
+   57
+  ],
+  [
+   "sofá.",
+   57,
+   70
+  ],
+  [
+   "A",
+   78,
+   83
+  ],
+  [
+   "terceira",
+   83,
+   95
+  ],
+  [
+   "é",
+   95,
+   98
+  ],
+  [
+   "a",
+   98,
+   101
+  ],
+  [
+   "sua,",
+   101,
+   113
+  ],
+  [
+   "confesse!",
+   118,
+   137
+  ],
+  [
+   "Não",
+   154,
+   157
+  ],
+  [
+   "tenho",
+   157,
+   166
+  ],
+  [
+   "tempo!",
+   166,
+   177
+  ],
+  [
+   "Cinco",
+   189,
+   195
+  ],
+  [
+   "minutos",
+   195,
+   202
+  ],
+  [
+   "de",
+   202,
+   208
+  ],
+  [
+   "marcha",
+   208,
+   217
+  ],
+  [
+   "você",
+   217,
+   223
+  ],
+  [
+   "tem.",
+   223,
+   233
+  ],
+  [
+   "Não",
+   248,
+   251
+  ],
+  [
+   "tenho",
+   251,
+   261
+  ],
+  [
+   "aparelho!",
+   261,
+   276
+  ],
+  [
+   "Você",
+   280,
+   284
+  ],
+  [
+   "tem",
+   284,
+   290
+  ],
+  [
+   "uma",
+   290,
+   295
+  ],
+  [
+   "mochila.",
+   295,
+   311
+  ],
+  [
+   "Estou",
+   328,
+   331
+  ],
+  [
+   "cansado!",
+   331,
+   356
+  ],
+  [
+   "Então",
+   368,
+   373
+  ],
+  [
+   "faça",
+   373,
+   380
+  ],
+  [
+   "só",
+   380,
+   386
+  ],
+  [
+   "cinco.",
+   386,
+   400
+  ],
+  [
+   "Se",
+   409,
+   413
+  ],
+  [
+   "quiser",
+   413,
+   422
+  ],
+  [
+   "parar",
+   422,
+   430
+  ],
+  [
+   "depois,",
+   430,
+   439
+  ],
+  [
+   "pode.",
+   439,
+   457
+  ],
+  [
+   "Está",
+   475,
+   479
+  ],
+  [
+   "calor!",
+   479,
+   492
+  ],
+  [
+   "Ligue",
+   507,
+   512
+  ],
+  [
+   "o",
+   512,
+   515
+  ],
+  [
+   "ventilador",
+   515,
+   531
+  ],
+  [
+   "e",
+   531,
+   537
+  ],
+  [
+   "treine",
+   537,
+   548
+  ],
+  [
+   "deitado.",
+   548,
+   566
+  ],
+  [
+   "Segunda",
+   582,
+   597
+  ],
+  [
+   "eu",
+   597,
+   601
+  ],
+  [
+   "começo!",
+   601,
+   610
+  ],
+  [
+   "Que",
+   624,
+   626
+  ],
+  [
+   "tal",
+   626,
+   631
+  ],
+  [
+   "agora?",
+   631,
+   641
+  ],
+  [
+   "São",
+   648,
+   651
+  ],
+  [
+   "dez",
+   651,
+   663
+  ],
+  [
+   "agachamentos.",
+   663,
+   684
+  ],
+  [
+   "Comente",
+   706,
+   723
+  ],
+  [
+   "a",
+   723,
+   728
+  ],
+  [
+   "sua",
+   728,
+   732
+  ],
+  [
+   "desculpa!",
+   732,
+   754
+  ],
+  [
+   "O",
+   766,
+   778
+  ],
+  [
+   "ebook",
+   778,
+   790
+  ],
+  [
+   "Trinta",
+   790,
+   807
+  ],
+  [
+   "Dias",
+   807,
+   823
+  ],
+  [
+   "Contra",
+   823,
+   832
+  ],
+  [
+   "o",
+   832,
+   836
+  ],
+  [
+   "Sofá",
+   836,
+   851
+  ],
+  [
+   "responde",
+   851,
+   874
+  ],
+  [
+   "uma",
+   874,
+   880
+  ],
+  [
+   "por",
+   880,
+   887
+  ],
+  [
+   "dia,",
+   887,
+   898
+  ],
+  [
+   "no",
+   898,
+   912
+  ],
+  [
+   "link",
+   912,
+   923
+  ],
+  [
+   "da",
+   923,
+   929
+  ],
+  [
+   "bio.",
+   929,
+   938
+  ]
+ ]
+}

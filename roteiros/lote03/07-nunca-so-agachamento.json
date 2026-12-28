@@ -1,0 +1,614 @@
+{
+ "nome": "nunca-so-agachamento",
+ "capa": {
+  "selo": "NUNCA FAÇA SÓ",
+  "l1": "AGACHAMENTO",
+  "l2": "FALTA ISTO",
+  "fundo": "coral",
+  "ex": "aviao"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Nunca faça só agachamento! Metade da sua perna está sobrando.",
+   "ex": "agachamento",
+   "top": "SÓ AGACHAMENTO?",
+   "marca": "erro",
+   "nota": "falta metade",
+   "em": "metade"
+  },
+  {
+   "t": "parte",
+   "n": "Eu sou o músculo de trás da coxa. No agachamento, eu trabalho bem menos que a turma da frente.",
+   "parte": "musculo",
+   "humor": "triste",
+   "top": "E EU AQUI ATRÁS?",
+   "balao": "Me esqueceram",
+   "bem": "menos"
+  },
+  {
+   "t": "ex",
+   "n": "Pra me treinar, dobre o quadril: bumbum pra trás e costas retas, com uma mochila.",
+   "ex": "dobradica",
+   "top": "1. TERRA COM MOCHILA",
+   "num": "10 x",
+   "nota": "costas retas",
+   "em": "costas"
+  },
+  {
+   "t": "ex",
+   "n": "Depois, a ponte, com o calcanhar um pouco mais longe do corpo.",
+   "ex": "ponte",
+   "top": "2. PONTE",
+   "num": "12 x",
+   "nota": "calcanhar mais longe",
+   "em": "calcanhar"
+  },
+  {
+   "t": "ex",
+   "n": "E o avião: uma perna sobe atrás enquanto o tronco desce. Seis de cada lado.",
+   "ex": "aviao",
+   "top": "3. AVIÃO",
+   "num": "6 CADA LADO",
+   "sofa": "susto",
+   "balao": "Vai cair!",
+   "bem": "tronco"
+  },
+  {
+   "t": "nina",
+   "n": "Perna completa é frente e trás. Três séries de cada, duas vezes por semana.",
+   "top": "FRENTE E TRÁS",
+   "gesto": "forte"
+  },
+  {
+   "t": "fim",
+   "n": "Salve pro treino de perna! O plano pronto está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte"
+  }
+ ],
+ "legenda": "Você sabia que o agachamento trabalha bem mais a frente do que a parte de trás da coxa? 🦵\n\nComplete a sua perna:\n1. Terra com mochila: 10\n2. Ponte com o calcanhar mais longe: 12\n3. Avião: 6 de cada lado\n\n3 séries, 2 vezes por semana. Perdeu o equilíbrio no avião? Apoie a mão na parede.\n\n📲 Manda pra alguém que vive no sofá e salva pra não perder.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#pernas #posterior #agachamento #treinoemcasa #gluteos",
+ "tags": "#pernas #posterior #agachamento #treinoemcasa #gluteos",
+ "tema": 1,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/07-nunca-so-agachamento.mp3",
+ "inicios": [
+  0,
+  126,
+  305,
+  470,
+  599,
+  784,
+  960
+ ],
+ "total": 1197,
+ "palavras": [
+  [
+   "Nunca",
+   2,
+   14
+  ],
+  [
+   "faça",
+   14,
+   26
+  ],
+  [
+   "só",
+   26,
+   35
+  ],
+  [
+   "agachamento!",
+   35,
+   53
+  ],
+  [
+   "Metade",
+   59,
+   73
+  ],
+  [
+   "da",
+   73,
+   78
+  ],
+  [
+   "sua",
+   78,
+   83
+  ],
+  [
+   "perna",
+   83,
+   94
+  ],
+  [
+   "está",
+   94,
+   100
+  ],
+  [
+   "sobrando.",
+   100,
+   115
+  ],
+  [
+   "Eu",
+   131,
+   134
+  ],
+  [
+   "sou",
+   134,
+   140
+  ],
+  [
+   "o",
+   140,
+   146
+  ],
+  [
+   "músculo",
+   146,
+   157
+  ],
+  [
+   "de",
+   157,
+   163
+  ],
+  [
+   "trás",
+   163,
+   169
+  ],
+  [
+   "da",
+   169,
+   174
+  ],
+  [
+   "coxa.",
+   174,
+   188
+  ],
+  [
+   "No",
+   197,
+   202
+  ],
+  [
+   "agachamento,",
+   202,
+   222
+  ],
+  [
+   "eu",
+   224,
+   227
+  ],
+  [
+   "trabalho",
+   227,
+   237
+  ],
+  [
+   "bem",
+   237,
+   248
+  ],
+  [
+   "menos",
+   248,
+   262
+  ],
+  [
+   "que",
+   262,
+   266
+  ],
+  [
+   "a",
+   266,
+   269
+  ],
+  [
+   "turma",
+   269,
+   275
+  ],
+  [
+   "da",
+   275,
+   279
+  ],
+  [
+   "frente.",
+   279,
+   289
+  ],
+  [
+   "Pra",
+   310,
+   313
+  ],
+  [
+   "me",
+   313,
+   317
+  ],
+  [
+   "treinar,",
+   317,
+   328
+  ],
+  [
+   "dobre",
+   342,
+   348
+  ],
+  [
+   "o",
+   348,
+   352
+  ],
+  [
+   "quadril:",
+   352,
+   364
+  ],
+  [
+   "bumbum",
+   376,
+   386
+  ],
+  [
+   "pra",
+   386,
+   391
+  ],
+  [
+   "trás",
+   391,
+   402
+  ],
+  [
+   "e",
+   402,
+   407
+  ],
+  [
+   "costas",
+   407,
+   416
+  ],
+  [
+   "retas,",
+   416,
+   431
+  ],
+  [
+   "com",
+   431,
+   437
+  ],
+  [
+   "uma",
+   437,
+   443
+  ],
+  [
+   "mochila.",
+   443,
+   457
+  ],
+  [
+   "Depois,",
+   474,
+   488
+  ],
+  [
+   "a",
+   488,
+   500
+  ],
+  [
+   "ponte,",
+   500,
+   512
+  ],
+  [
+   "com",
+   512,
+   523
+  ],
+  [
+   "o",
+   523,
+   526
+  ],
+  [
+   "calcanhar",
+   526,
+   539
+  ],
+  [
+   "um",
+   539,
+   545
+  ],
+  [
+   "pouco",
+   545,
+   550
+  ],
+  [
+   "mais",
+   550,
+   559
+  ],
+  [
+   "longe",
+   559,
+   569
+  ],
+  [
+   "do",
+   569,
+   574
+  ],
+  [
+   "corpo.",
+   574,
+   586
+  ],
+  [
+   "E",
+   604,
+   607
+  ],
+  [
+   "o",
+   607,
+   610
+  ],
+  [
+   "avião:",
+   610,
+   619
+  ],
+  [
+   "uma",
+   639,
+   644
+  ],
+  [
+   "perna",
+   644,
+   657
+  ],
+  [
+   "sobe",
+   657,
+   668
+  ],
+  [
+   "atrás",
+   668,
+   677
+  ],
+  [
+   "enquanto",
+   677,
+   689
+  ],
+  [
+   "o",
+   689,
+   697
+  ],
+  [
+   "tronco",
+   697,
+   705
+  ],
+  [
+   "desce.",
+   705,
+   722
+  ],
+  [
+   "Seis",
+   732,
+   745
+  ],
+  [
+   "de",
+   745,
+   749
+  ],
+  [
+   "cada",
+   749,
+   757
+  ],
+  [
+   "lado.",
+   757,
+   770
+  ],
+  [
+   "Perna",
+   788,
+   793
+  ],
+  [
+   "completa",
+   793,
+   809
+  ],
+  [
+   "é",
+   809,
+   820
+  ],
+  [
+   "frente",
+   820,
+   834
+  ],
+  [
+   "e",
+   834,
+   840
+  ],
+  [
+   "trás.",
+   840,
+   847
+  ],
+  [
+   "Três",
+   864,
+   873
+  ],
+  [
+   "séries",
+   873,
+   884
+  ],
+  [
+   "de",
+   884,
+   887
+  ],
+  [
+   "cada,",
+   887,
+   898
+  ],
+  [
+   "duas",
+   898,
+   913
+  ],
+  [
+   "vezes",
+   913,
+   927
+  ],
+  [
+   "por",
+   927,
+   934
+  ],
+  [
+   "semana.",
+   934,
+   947
+  ],
+  [
+   "Salve",
+   964,
+   976
+  ],
+  [
+   "pro",
+   976,
+   980
+  ],
+  [
+   "treino",
+   980,
+   989
+  ],
+  [
+   "de",
+   989,
+   992
+  ],
+  [
+   "perna!",
+   992,
+   1009
+  ],
+  [
+   "O",
+   1017,
+   1019
+  ],
+  [
+   "plano",
+   1019,
+   1025
+  ],
+  [
+   "pronto",
+   1025,
+   1039
+  ],
+  [
+   "está",
+   1039,
+   1053
+  ],
+  [
+   "no",
+   1053,
+   1058
+  ],
+  [
+   "ebook",
+   1058,
+   1067
+  ],
+  [
+   "Trinta",
+   1067,
+   1078
+  ],
+  [
+   "Dias",
+   1078,
+   1089
+  ],
+  [
+   "Contra",
+   1089,
+   1097
+  ],
+  [
+   "o",
+   1097,
+   1100
+  ],
+  [
+   "Sofá,",
+   1100,
+   1114
+  ],
+  [
+   "no",
+   1121,
+   1125
+  ],
+  [
+   "link",
+   1125,
+   1134
+  ],
+  [
+   "da",
+   1134,
+   1140
+  ],
+  [
+   "bio.",
+   1140,
+   1148
+  ]
+ ]
+}

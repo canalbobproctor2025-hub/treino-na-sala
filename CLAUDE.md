@@ -5,6 +5,10 @@ narração do Dark Planner (skill `darkplanner`), postagem automática na nuvem 
 Objetivo: crescer e vender infoprodutos (ebook).
 
 - **Não produzir reels nem gerar áudio antes da autorização do usuário.**
+- **Regra do usuário (26/12/2026): todo vídeo novo cita o ebook "30 Dias Contra o Sofá" e manda clicar no link da bio.** Vale do lote03 em diante, sem exceção:
+  - na narração, na cena final (`F`), curto e ligado ao tema do vídeo (ex.: "Quer o plano completo? O ebook 30 Dias Contra o Sofá está no link da bio!"), variando a frase entre os reels;
+  - na tela, a mesma chamada na cena final ("LINK NA BIO"); e também na legenda, que termina com a chamada para o link da bio.
+  - Nunca citar preço nem prometer resultado ou emagrecimento. Conferir reel por reel antes de gerar o áudio.
 - Referência principal: @prof.amarelo. Modelar estrutura, gancho e ritmo; nunca copiar personagem, texto, nome ou visual.
 - Pesquisa e formatos: `pesquisa/PESQUISA-VIRAIS.md`.
 - Técnica prevista: Remotion com boneco articulado em SVG. Projetos irmãos para reaproveitar: `../Cão Explicado` (`historias.py`,
@@ -32,10 +36,19 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - Roteiros em `roteiros/<lote>a.py`, `<lote>b.py` na linguagem de `roteiros/dsl.py`; motor em `src/Reel.tsx` (composições Reel e CapaReel),
   exercícios em `src/biblioteca.ts`, partes do corpo falantes em `src/Corpinho.tsx`.
 - `python scripts/lote.py roteiros|narrar|cortar|ouvir|render <lote>` nesta ordem (explicação no topo do arquivo). `render <lote> 03,14` refaz só esses.
+- `ouvir <lote> k/n` divide a conferência do Whisper em n processos; não rodar `roteiros` ao mesmo tempo (apaga marcações). `capas <lote>` refaz só as capas.
+- Desde o lote 03 a cena final (`F`) com "ebook" na fala mostra o cartão do ebook + LINK NA BIO, e `roteiros` recusa reel sem essa chamada na fala, na tela e na legenda.
 - `scripts/folha.py` monta a folha de conferência (1 quadro por cena). Conferir todos antes de subir.
 - Subir: `python scripts/postar_ig.py nuvem`, commit, push. A fila segue a ordem `<lote>/NN`; não há data por reel, só a ordem (5 por dia).
   Temas com data (Natal, segunda-feira) dependem da posição certa na fila.
 - O robô manda o vídeo por link público do Release (`video_url`); o envio direto (rupload) falha muito com ProcessingFailedError e ficou de reserva.
+
+## Ebook "30 Dias Contra o Sofá"
+- `python ebook/montar.py` gera `ebook/30-dias-contra-o-sofa.pdf` e `ebook/capa.png`; textos em `ebook/fonte/` (dias.ts, exercicios.ts, frente.tsx, depois.tsx).
+- A pasta `ebook/` fica fora do git: o repositório é público e o ebook é produto pago. Nunca commitar nem subir em Release.
+- Página de vendas: `python ebook/venda.py` gera as artes em `ebook/venda/` (`cel-1..3` celular, `comp-1..2` e `07-final` computador), textos em `ebook/fonte/Venda.tsx`.
+  Montada no Checkout A da Kiwify (19/12/2026): https://pay.kiwify.com.br/apZ7kCi . Ao salvar no editor, esperar "Tudo certo!" antes de sair (o envio das imagens demora).
+- Regras do usuário: nunca citar preço dentro do ebook; no máximo 70 páginas.
 
 ## Status
 - [x] 17/12/2026: pasta criada e pesquisa de virais feita
@@ -53,5 +66,8 @@ Objetivo: crescer e vender infoprodutos (ebook).
 - [x] Reel piloto (`out/piloto-flexao.mp4`) aprovado pelo usuário em 17/12/2026: é o padrão de qualidade e entra no lote 1
 - [x] Piloto publicado pela nuvem em 17/12/2026 (lote01), primeiro post real
 - [x] Lote 02: 50 reels (18/12/2026 8h a 27/12/2026 21h), 1 áudio só; relógio ligado com INICIO no `relogio.yml`
-- [ ] Próximo lote (lote03) na fila até 27/12/2026, começando pelo dia 28/12
-- [ ] Ebook e página de venda
+- [x] Lote 03: 50 reels (29/12/2026 8h a 07/01/2027 21h), 1 áudio só, todos com o ebook; 28/12 ficou sem posts
+- [ ] Próximo lote (lote04) na fila até 07/01/2027, começando pelo dia 08/01
+- [x] 19/12/2026: ebook "30 Dias Contra o Sofá" pronto (69 páginas) e aprovado pelo usuário
+- [ ] Revisão dos treinos por profissional com CREF (recomendada)
+- [x] 19/12/2026: página de venda no ar na Kiwify

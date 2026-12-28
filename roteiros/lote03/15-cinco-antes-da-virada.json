@@ -1,0 +1,544 @@
+{
+ "nome": "cinco-antes-da-virada",
+ "capa": {
+  "selo": "ANTES DA VIRADA",
+  "l1": "5 MINUTOS",
+  "l2": "SEM SUAR MUITO",
+  "fundo": "petroleo",
+  "ex": "marcha"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Vai passar horas em pé na festa? Prepare as pernas em cinco minutos!",
+   "top": "HOJE TEM FESTA",
+   "gesto": "oi",
+   "sofa": "folgado",
+   "balao": "Eu espero aqui",
+   "bem": "festa",
+   "festa": true
+  },
+  {
+   "t": "ex",
+   "n": "Primeiro, marche por um minuto, pra acordar o corpo.",
+   "ex": "marcha",
+   "top": "1. MARCHE",
+   "num": "1 MINUTO"
+  },
+  {
+   "t": "ex",
+   "n": "Suba na ponta do pé quinze vezes. Quem usa salto vai agradecer!",
+   "ex": "panturrilha",
+   "top": "2. PONTA DO PÉ",
+   "num": "15 x"
+  },
+  {
+   "t": "ex",
+   "n": "Alongue a frente do quadril, vinte segundos de cada lado.",
+   "ex": "flexorQuadril",
+   "top": "3. QUADRIL",
+   "num": "20 s CADA"
+  },
+  {
+   "t": "ex",
+   "n": "E fique num pé só, vinte segundos em cada perna, perto da parede.",
+   "ex": "equilibrio",
+   "top": "4. EQUILÍBRIO",
+   "num": "20 s CADA",
+   "nota": "perto da parede",
+   "em": "parede"
+  },
+  {
+   "t": "nina",
+   "n": "Na festa, beba água, sente um pouco e dance bastante. Dançar também é movimento!",
+   "top": "DANCE BASTANTE",
+   "gesto": "vibra",
+   "sofa": "derrotado",
+   "balao": "Me trocaram...",
+   "bem": "dance",
+   "festa": true
+  },
+  {
+   "t": "fim",
+   "n": "Boa virada! E o seu plano de janeiro é o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "BOA VIRADA!",
+   "festa": true
+  }
+ ],
+ "legenda": "Você sabia que dançar também conta como atividade física? 💃\n\nAntes da festa, em 5 minutos:\n1. Marcha: 1 minuto\n2. Ponta do pé: 15\n3. Alongar o quadril: 20 segundos de cada lado\n4. Um pé só: 20 segundos cada\n\nBoa virada! 🥂\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#reveillon #anonovo #treinoemcasa #mobilidade #festa",
+ "tags": "#reveillon #anonovo #treinoemcasa #mobilidade #festa",
+ "tema": 4,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/15-cinco-antes-da-virada.mp3",
+ "inicios": [
+  0,
+  150,
+  262,
+  402,
+  516,
+  663,
+  852
+ ],
+ "total": 1083,
+ "palavras": [
+  [
+   "Vai",
+   2,
+   7
+  ],
+  [
+   "passar",
+   7,
+   15
+  ],
+  [
+   "horas",
+   15,
+   26
+  ],
+  [
+   "em",
+   26,
+   32
+  ],
+  [
+   "pé",
+   32,
+   36
+  ],
+  [
+   "na",
+   36,
+   38
+  ],
+  [
+   "festa?",
+   38,
+   49
+  ],
+  [
+   "Prepare",
+   69,
+   79
+  ],
+  [
+   "as",
+   79,
+   88
+  ],
+  [
+   "pernas",
+   88,
+   97
+  ],
+  [
+   "em",
+   97,
+   103
+  ],
+  [
+   "cinco",
+   103,
+   116
+  ],
+  [
+   "minutos!",
+   116,
+   132
+  ],
+  [
+   "Primeiro,",
+   154,
+   171
+  ],
+  [
+   "marche",
+   181,
+   190
+  ],
+  [
+   "por",
+   190,
+   199
+  ],
+  [
+   "um",
+   199,
+   205
+  ],
+  [
+   "minuto,",
+   205,
+   217
+  ],
+  [
+   "pra",
+   217,
+   222
+  ],
+  [
+   "acordar",
+   222,
+   233
+  ],
+  [
+   "o",
+   233,
+   236
+  ],
+  [
+   "corpo.",
+   236,
+   250
+  ],
+  [
+   "Suba",
+   266,
+   274
+  ],
+  [
+   "na",
+   274,
+   276
+  ],
+  [
+   "ponta",
+   276,
+   284
+  ],
+  [
+   "do",
+   284,
+   287
+  ],
+  [
+   "pé",
+   287,
+   292
+  ],
+  [
+   "quinze",
+   292,
+   303
+  ],
+  [
+   "vezes.",
+   303,
+   319
+  ],
+  [
+   "Quem",
+   335,
+   338
+  ],
+  [
+   "usa",
+   338,
+   345
+  ],
+  [
+   "salto",
+   345,
+   361
+  ],
+  [
+   "vai",
+   361,
+   371
+  ],
+  [
+   "agradecer!",
+   371,
+   391
+  ],
+  [
+   "Alongue",
+   406,
+   417
+  ],
+  [
+   "a",
+   417,
+   419
+  ],
+  [
+   "frente",
+   419,
+   427
+  ],
+  [
+   "do",
+   427,
+   433
+  ],
+  [
+   "quadril,",
+   433,
+   446
+  ],
+  [
+   "vinte",
+   446,
+   464
+  ],
+  [
+   "segundos",
+   464,
+   478
+  ],
+  [
+   "de",
+   478,
+   485
+  ],
+  [
+   "cada",
+   485,
+   491
+  ],
+  [
+   "lado.",
+   491,
+   504
+  ],
+  [
+   "E",
+   520,
+   523
+  ],
+  [
+   "fique",
+   523,
+   527
+  ],
+  [
+   "num",
+   527,
+   532
+  ],
+  [
+   "pé",
+   532,
+   538
+  ],
+  [
+   "só,",
+   538,
+   550
+  ],
+  [
+   "vinte",
+   550,
+   566
+  ],
+  [
+   "segundos",
+   566,
+   581
+  ],
+  [
+   "em",
+   581,
+   589
+  ],
+  [
+   "cada",
+   589,
+   600
+  ],
+  [
+   "perna,",
+   600,
+   618
+  ],
+  [
+   "perto",
+   618,
+   628
+  ],
+  [
+   "da",
+   628,
+   636
+  ],
+  [
+   "parede.",
+   636,
+   652
+  ],
+  [
+   "Na",
+   668,
+   671
+  ],
+  [
+   "festa,",
+   671,
+   685
+  ],
+  [
+   "beba",
+   696,
+   701
+  ],
+  [
+   "água,",
+   701,
+   716
+  ],
+  [
+   "sente",
+   724,
+   731
+  ],
+  [
+   "um",
+   731,
+   736
+  ],
+  [
+   "pouco",
+   736,
+   746
+  ],
+  [
+   "e",
+   746,
+   756
+  ],
+  [
+   "dance",
+   756,
+   765
+  ],
+  [
+   "bastante.",
+   765,
+   781
+  ],
+  [
+   "Dançar",
+   794,
+   803
+  ],
+  [
+   "também",
+   803,
+   815
+  ],
+  [
+   "é",
+   815,
+   820
+  ],
+  [
+   "movimento!",
+   820,
+   829
+  ],
+  [
+   "Boa",
+   856,
+   863
+  ],
+  [
+   "virada!",
+   863,
+   878
+  ],
+  [
+   "E",
+   887,
+   889
+  ],
+  [
+   "o",
+   889,
+   892
+  ],
+  [
+   "seu",
+   892,
+   895
+  ],
+  [
+   "plano",
+   895,
+   905
+  ],
+  [
+   "de",
+   905,
+   910
+  ],
+  [
+   "janeiro",
+   910,
+   927
+  ],
+  [
+   "é",
+   927,
+   930
+  ],
+  [
+   "o",
+   930,
+   932
+  ],
+  [
+   "ebook",
+   932,
+   944
+  ],
+  [
+   "Trinta",
+   944,
+   955
+  ],
+  [
+   "Dias",
+   955,
+   970
+  ],
+  [
+   "Contra",
+   970,
+   983
+  ],
+  [
+   "o",
+   983,
+   986
+  ],
+  [
+   "Sofá,",
+   986,
+   1000
+  ],
+  [
+   "no",
+   1007,
+   1012
+  ],
+  [
+   "link",
+   1012,
+   1021
+  ],
+  [
+   "da",
+   1021,
+   1027
+  ],
+  [
+   "bio.",
+   1027,
+   1034
+  ]
+ ]
+}

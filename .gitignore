@@ -8,3 +8,7 @@ public/audio/
 __pycache__/
 *.mp3
 *.wav
+
+# produto pago: o repositório é público
+ebook/
+public/ebook-capa.jpg

@@ -1,0 +1,629 @@
+{
+ "nome": "forca-da-mao",
+ "capa": {
+  "selo": "FATO COM ESTUDO",
+  "l1": "SUA MÃO",
+  "l2": "DIZ MUITO",
+  "fundo": "petroleo",
+  "ex": "remada"
+ },
+ "cenas": [
+  {
+   "t": "nina",
+   "n": "Abrir um pote de azeitona diz mais sobre a sua saúde do que você imagina!",
+   "top": "ABRE O POTE?",
+   "gesto": "forte",
+   "sofa": "susto",
+   "balao": "Era só pedir",
+   "bem": "azeitona"
+  },
+  {
+   "t": "numero",
+   "n": "Um estudo mediu a força da mão de quase cento e quarenta mil pessoas, em dezessete países.",
+   "top": "Mediram a força da mão de",
+   "num": "139.691",
+   "txt": "pessoas em 17 países",
+   "fonte": "Leong e colegas, The Lancet, 2015 (estudo PURE)",
+   "em": "quase",
+   "parte": "musculo"
+  },
+  {
+   "t": "numero",
+   "n": "Mão mais fraca foi ligada a mais mortes no período. É uma ligação, não uma causa!",
+   "top": "Mão mais fraca foi ligada a",
+   "num": "MAIS RISCO",
+   "txt": "é um sinal, não uma causa",
+   "fonte": "Leong e colegas, 2015",
+   "em": "fraca",
+   "parte": "coracao"
+  },
+  {
+   "t": "parte",
+   "n": "A mão é só o termômetro. O que conta mesmo é ter o corpo todo forte!",
+   "parte": "osso",
+   "humor": "feliz",
+   "top": "É UM TERMÔMETRO",
+   "balao": "O corpo todo!",
+   "bem": "todo"
+  },
+  {
+   "t": "ex",
+   "n": "Treine puxando uma mochila pesada, dez vezes, apertando bem a alça.",
+   "ex": "remada",
+   "top": "1. REMADA",
+   "num": "10 x",
+   "nota": "aperte a alça",
+   "em": "apertando"
+  },
+  {
+   "t": "ex",
+   "n": "E levantando ela do chão, com as costas retas. Dez vezes.",
+   "ex": "dobradica",
+   "top": "2. TERRA",
+   "num": "10 x",
+   "nota": "costas retas",
+   "em": "costas"
+  },
+  {
+   "t": "fim",
+   "n": "Comente se você abre o pote sozinho! Fique forte com o ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "VOCÊ ABRE O POTE?"
+  }
+ ],
+ "legenda": "Você sabia que a força da mão é usada em pesquisas sobre saúde? ✊\n\nNum estudo com 139.691 pessoas de 17 países, mãos mais fracas foram ligadas a mais mortes no período. É um sinal do corpo todo, não uma causa.\n\nComo treinar com mochila:\nRemada: 10, apertando a alça\nTerra: 10, costas retas\n3 séries, 2 vezes por semana.\n\nVocê abre o pote sozinho? 👇\n\n💚 Segue a @treinonasala_ pra treinar em casa todo dia.\n\n📗 Quer um treino pronto para cada dia? Ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#forca #vocesabia #treinoemcasa #longevidade #curiosidades",
+ "tags": "#forca #vocesabia #treinoemcasa #longevidade #curiosidades",
+ "tema": 3,
+ "musica": "musica/trilha-01.mp3",
+ "audio": "audio/lote03/29-forca-da-mao.mp3",
+ "inicios": [
+  0,
+  142,
+  329,
+  509,
+  668,
+  824,
+  955
+ ],
+ "total": 1192,
+ "palavras": [
+  [
+   "Abrir",
+   2,
+   9
+  ],
+  [
+   "um",
+   9,
+   13
+  ],
+  [
+   "pote",
+   13,
+   20
+  ],
+  [
+   "de",
+   20,
+   26
+  ],
+  [
+   "azeitona",
+   26,
+   42
+  ],
+  [
+   "diz",
+   42,
+   53
+  ],
+  [
+   "mais",
+   53,
+   66
+  ],
+  [
+   "sobre",
+   66,
+   75
+  ],
+  [
+   "a",
+   75,
+   79
+  ],
+  [
+   "sua",
+   79,
+   83
+  ],
+  [
+   "saúde",
+   83,
+   98
+  ],
+  [
+   "do",
+   98,
+   102
+  ],
+  [
+   "que",
+   102,
+   106
+  ],
+  [
+   "você",
+   106,
+   113
+  ],
+  [
+   "imagina!",
+   113,
+   131
+  ],
+  [
+   "Um",
+   147,
+   149
+  ],
+  [
+   "estudo",
+   149,
+   158
+  ],
+  [
+   "mediu",
+   158,
+   179
+  ],
+  [
+   "a",
+   179,
+   188
+  ],
+  [
+   "força",
+   188,
+   195
+  ],
+  [
+   "da",
+   195,
+   201
+  ],
+  [
+   "mão",
+   201,
+   205
+  ],
+  [
+   "de",
+   205,
+   210
+  ],
+  [
+   "quase",
+   210,
+   218
+  ],
+  [
+   "cento",
+   218,
+   226
+  ],
+  [
+   "e",
+   226,
+   233
+  ],
+  [
+   "quarenta",
+   233,
+   241
+  ],
+  [
+   "mil",
+   241,
+   257
+  ],
+  [
+   "pessoas,",
+   257,
+   272
+  ],
+  [
+   "em",
+   272,
+   287
+  ],
+  [
+   "dezessete",
+   287,
+   300
+  ],
+  [
+   "países.",
+   300,
+   313
+  ],
+  [
+   "Mão",
+   334,
+   337
+  ],
+  [
+   "mais",
+   337,
+   344
+  ],
+  [
+   "fraca",
+   344,
+   355
+  ],
+  [
+   "foi",
+   355,
+   362
+  ],
+  [
+   "ligada",
+   362,
+   373
+  ],
+  [
+   "a",
+   373,
+   377
+  ],
+  [
+   "mais",
+   377,
+   390
+  ],
+  [
+   "mortes",
+   390,
+   406
+  ],
+  [
+   "no",
+   406,
+   410
+  ],
+  [
+   "período.",
+   410,
+   424
+  ],
+  [
+   "É",
+   436,
+   442
+  ],
+  [
+   "uma",
+   442,
+   446
+  ],
+  [
+   "ligação,",
+   446,
+   463
+  ],
+  [
+   "não",
+   469,
+   471
+  ],
+  [
+   "uma",
+   471,
+   478
+  ],
+  [
+   "causa!",
+   478,
+   495
+  ],
+  [
+   "A",
+   513,
+   516
+  ],
+  [
+   "mão",
+   516,
+   521
+  ],
+  [
+   "é",
+   521,
+   527
+  ],
+  [
+   "só",
+   527,
+   537
+  ],
+  [
+   "o",
+   537,
+   542
+  ],
+  [
+   "termômetro.",
+   542,
+   562
+  ],
+  [
+   "O",
+   571,
+   575
+  ],
+  [
+   "que",
+   575,
+   578
+  ],
+  [
+   "conta",
+   578,
+   586
+  ],
+  [
+   "mesmo",
+   586,
+   604
+  ],
+  [
+   "é",
+   604,
+   612
+  ],
+  [
+   "ter",
+   612,
+   616
+  ],
+  [
+   "o",
+   616,
+   619
+  ],
+  [
+   "corpo",
+   619,
+   624
+  ],
+  [
+   "todo",
+   624,
+   635
+  ],
+  [
+   "forte!",
+   635,
+   653
+  ],
+  [
+   "Treine",
+   672,
+   680
+  ],
+  [
+   "puxando",
+   680,
+   691
+  ],
+  [
+   "uma",
+   691,
+   698
+  ],
+  [
+   "mochila",
+   698,
+   708
+  ],
+  [
+   "pesada,",
+   708,
+   730
+  ],
+  [
+   "dez",
+   730,
+   744
+  ],
+  [
+   "vezes,",
+   744,
+   761
+  ],
+  [
+   "apertando",
+   770,
+   783
+  ],
+  [
+   "bem",
+   783,
+   794
+  ],
+  [
+   "a",
+   794,
+   800
+  ],
+  [
+   "alça.",
+   800,
+   814
+  ],
+  [
+   "E",
+   829,
+   830
+  ],
+  [
+   "levantando",
+   829,
+   845
+  ],
+  [
+   "ela",
+   845,
+   853
+  ],
+  [
+   "do",
+   853,
+   857
+  ],
+  [
+   "chão,",
+   857,
+   867
+  ],
+  [
+   "com",
+   867,
+   872
+  ],
+  [
+   "as",
+   872,
+   877
+  ],
+  [
+   "costas",
+   877,
+   887
+  ],
+  [
+   "retas.",
+   887,
+   908
+  ],
+  [
+   "Dez",
+   908,
+   924
+  ],
+  [
+   "vezes.",
+   924,
+   940
+  ],
+  [
+   "Comente",
+   960,
+   968
+  ],
+  [
+   "se",
+   968,
+   973
+  ],
+  [
+   "você",
+   973,
+   979
+  ],
+  [
+   "abre",
+   979,
+   984
+  ],
+  [
+   "o",
+   984,
+   988
+  ],
+  [
+   "pote",
+   988,
+   996
+  ],
+  [
+   "sozinho!",
+   996,
+   1012
+  ],
+  [
+   "Fique",
+   1024,
+   1033
+  ],
+  [
+   "forte",
+   1033,
+   1043
+  ],
+  [
+   "com",
+   1043,
+   1049
+  ],
+  [
+   "o",
+   1049,
+   1053
+  ],
+  [
+   "ebook",
+   1053,
+   1061
+  ],
+  [
+   "Trinta",
+   1061,
+   1073
+  ],
+  [
+   "Dias",
+   1073,
+   1085
+  ],
+  [
+   "Contra",
+   1085,
+   1093
+  ],
+  [
+   "o",
+   1093,
+   1098
+  ],
+  [
+   "Sofá,",
+   1098,
+   1111
+  ],
+  [
+   "no",
+   1118,
+   1120
+  ],
+  [
+   "link",
+   1120,
+   1129
+  ],
+  [
+   "da",
+   1129,
+   1135
+  ],
+  [
+   "bio.",
+   1135,
+   1143
+  ]
+ ]
+}

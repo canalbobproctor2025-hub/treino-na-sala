@@ -1,0 +1,577 @@
+{
+ "nome": "afundo-30-dias",
+ "capa": {
+  "selo": "DESAFIO 30 DIAS",
+  "l1": "PERNA FORTE",
+  "l2": "COM O SOFÁ",
+  "fundo": "coral",
+  "ex": "afundoSofa"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "O sofá te enfraqueceu? Então use ele pra ficar forte. Desafio de trinta dias!",
+   "ex": "afundoSofa",
+   "top": "A VINGANÇA",
+   "balao": "Socorro!",
+   "bem": "forte"
+  },
+  {
+   "t": "ex",
+   "n": "Semana um: passo pra trás, sem o sofá. Três séries de seis em cada perna.",
+   "ex": "afundoTras",
+   "semana": [
+    1,
+    "3 x 6 CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana dois: três de dez em cada perna.",
+   "ex": "afundoTras",
+   "semana": [
+    2,
+    "3 x 10 CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana três: pé de trás no sofá. Desça pouco, três de cinco.",
+   "ex": "afundoSofa",
+   "semana": [
+    3,
+    "3 x 5 CADA"
+   ]
+  },
+  {
+   "t": "ex",
+   "n": "Semana quatro: três de oito. O peso fica no pé da frente!",
+   "ex": "afundoSofa",
+   "semana": [
+    4,
+    "3 x 8 CADA"
+   ]
+  },
+  {
+   "t": "nina",
+   "n": "Encoste o sofá na parede e fique perto de um apoio. Doeu o joelho? Volte uma semana.",
+   "top": "SOFÁ NA PAREDE",
+   "gesto": "aponta",
+   "sofa": "bravo",
+   "balao": "Me respeita!",
+   "bem": "parede"
+  },
+  {
+   "t": "fim",
+   "n": "Salve o desafio! E o mês completo está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "SALVE O DESAFIO",
+   "balao": "Trinta?!"
+  }
+ ],
+ "legenda": "Você sabia que o sofá serve pra um dos exercícios de perna mais difíceis? 🛋️\n\nSemana 1: afundo pra trás, 3 x 6 cada\nSemana 2: 3 x 10 cada\nSemana 3: pé de trás no sofá, 3 x 5 cada\nSemana 4: 3 x 8 cada\n\nDia sim, dia não, com o sofá encostado na parede e um apoio por perto. Doeu o joelho? Volte uma semana.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Comece hoje com o ebook 30 Dias Contra o Sofá: clique no link da bio!\n\n#desafio30dias #afundo #pernas #treinoemcasa #gluteos",
+ "tags": "#desafio30dias #afundo #pernas #treinoemcasa #gluteos",
+ "tema": 4,
+ "musica": "musica/trilha-02.mp3",
+ "audio": "audio/lote03/30-afundo-30-dias.mp3",
+ "inicios": [
+  0,
+  170,
+  342,
+  432,
+  566,
+  702,
+  888
+ ],
+ "total": 1138,
+ "palavras": [
+  [
+   "O",
+   2,
+   4
+  ],
+  [
+   "sofá",
+   4,
+   10
+  ],
+  [
+   "te",
+   10,
+   13
+  ],
+  [
+   "enfraqueceu?",
+   13,
+   31
+  ],
+  [
+   "Então",
+   49,
+   60
+  ],
+  [
+   "use",
+   60,
+   70
+  ],
+  [
+   "ele",
+   70,
+   77
+  ],
+  [
+   "pra",
+   77,
+   80
+  ],
+  [
+   "ficar",
+   80,
+   86
+  ],
+  [
+   "forte.",
+   86,
+   103
+  ],
+  [
+   "Desafio",
+   113,
+   125
+  ],
+  [
+   "de",
+   125,
+   129
+  ],
+  [
+   "trinta",
+   129,
+   142
+  ],
+  [
+   "dias!",
+   142,
+   154
+  ],
+  [
+   "Semana",
+   175,
+   186
+  ],
+  [
+   "um:",
+   186,
+   199
+  ],
+  [
+   "passo",
+   199,
+   210
+  ],
+  [
+   "pra",
+   210,
+   217
+  ],
+  [
+   "trás,",
+   217,
+   228
+  ],
+  [
+   "sem",
+   228,
+   239
+  ],
+  [
+   "o",
+   239,
+   244
+  ],
+  [
+   "sofá.",
+   244,
+   257
+  ],
+  [
+   "Três",
+   257,
+   272
+  ],
+  [
+   "séries",
+   272,
+   285
+  ],
+  [
+   "de",
+   285,
+   289
+  ],
+  [
+   "seis",
+   289,
+   299
+  ],
+  [
+   "em",
+   299,
+   306
+  ],
+  [
+   "cada",
+   306,
+   314
+  ],
+  [
+   "perna.",
+   314,
+   331
+  ],
+  [
+   "Semana",
+   349,
+   355
+  ],
+  [
+   "dois:",
+   355,
+   368
+  ],
+  [
+   "três",
+   368,
+   381
+  ],
+  [
+   "de",
+   381,
+   386
+  ],
+  [
+   "dez",
+   386,
+   395
+  ],
+  [
+   "em",
+   395,
+   401
+  ],
+  [
+   "cada",
+   401,
+   406
+  ],
+  [
+   "perna.",
+   406,
+   421
+  ],
+  [
+   "Semana",
+   436,
+   445
+  ],
+  [
+   "três:",
+   445,
+   454
+  ],
+  [
+   "pé",
+   454,
+   462
+  ],
+  [
+   "de",
+   462,
+   470
+  ],
+  [
+   "trás",
+   470,
+   477
+  ],
+  [
+   "no",
+   477,
+   482
+  ],
+  [
+   "sofá.",
+   482,
+   493
+  ],
+  [
+   "Desça",
+   493,
+   511
+  ],
+  [
+   "pouco,",
+   511,
+   523
+  ],
+  [
+   "três",
+   523,
+   535
+  ],
+  [
+   "de",
+   535,
+   539
+  ],
+  [
+   "cinco.",
+   539,
+   557
+  ],
+  [
+   "Semana",
+   570,
+   578
+  ],
+  [
+   "quatro:",
+   578,
+   596
+  ],
+  [
+   "três",
+   596,
+   614
+  ],
+  [
+   "de",
+   614,
+   622
+  ],
+  [
+   "oito.",
+   622,
+   650
+  ],
+  [
+   "O",
+   650,
+   654
+  ],
+  [
+   "peso",
+   654,
+   660
+  ],
+  [
+   "fica",
+   660,
+   665
+  ],
+  [
+   "no",
+   665,
+   670
+  ],
+  [
+   "pé",
+   670,
+   673
+  ],
+  [
+   "da",
+   673,
+   676
+  ],
+  [
+   "frente!",
+   676,
+   686
+  ],
+  [
+   "Encoste",
+   706,
+   715
+  ],
+  [
+   "o",
+   715,
+   718
+  ],
+  [
+   "sofá",
+   718,
+   727
+  ],
+  [
+   "na",
+   727,
+   729
+  ],
+  [
+   "parede",
+   729,
+   745
+  ],
+  [
+   "e",
+   745,
+   752
+  ],
+  [
+   "fique",
+   752,
+   757
+  ],
+  [
+   "perto",
+   757,
+   767
+  ],
+  [
+   "de",
+   767,
+   772
+  ],
+  [
+   "um",
+   772,
+   775
+  ],
+  [
+   "apoio.",
+   775,
+   790
+  ],
+  [
+   "Doeu",
+   800,
+   812
+  ],
+  [
+   "o",
+   812,
+   818
+  ],
+  [
+   "joelho?",
+   818,
+   832
+  ],
+  [
+   "Volte",
+   844,
+   851
+  ],
+  [
+   "uma",
+   851,
+   859
+  ],
+  [
+   "semana.",
+   859,
+   872
+  ],
+  [
+   "Salve",
+   893,
+   902
+  ],
+  [
+   "o",
+   902,
+   904
+  ],
+  [
+   "desafio!",
+   904,
+   922
+  ],
+  [
+   "E",
+   929,
+   932
+  ],
+  [
+   "o",
+   932,
+   934
+  ],
+  [
+   "mês",
+   934,
+   939
+  ],
+  [
+   "completo",
+   939,
+   954
+  ],
+  [
+   "está",
+   954,
+   965
+  ],
+  [
+   "no",
+   965,
+   970
+  ],
+  [
+   "ebook",
+   970,
+   980
+  ],
+  [
+   "Trinta",
+   980,
+   995
+  ],
+  [
+   "Dias",
+   995,
+   1007
+  ],
+  [
+   "Contra",
+   1007,
+   1016
+  ],
+  [
+   "o",
+   1016,
+   1022
+  ],
+  [
+   "Sofá,",
+   1047,
+   1059
+  ],
+  [
+   "no",
+   1060,
+   1063
+  ],
+  [
+   "link",
+   1063,
+   1074
+  ],
+  [
+   "da",
+   1074,
+   1079
+  ],
+  [
+   "bio.",
+   1079,
+   1088
+  ]
+ ]
+}

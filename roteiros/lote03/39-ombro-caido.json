@@ -1,0 +1,535 @@
+{
+ "nome": "ombro-caido",
+ "capa": {
+  "selo": "OLHA A POSTURA",
+  "l1": "VIVE NO",
+  "l2": "CELULAR?",
+  "fundo": "petroleo",
+  "ex": "sentada"
+ },
+ "cenas": [
+  {
+   "t": "ex",
+   "n": "Você está torto agora, olhando este vídeo. Eu sei! Ajeite aí.",
+   "ex": "sentada",
+   "top": "AJEITE AÍ!",
+   "balao": "Deixa assim",
+   "bem": "torto"
+  },
+  {
+   "t": "parte",
+   "n": "Obrigada! Eu não quebro por causa do celular. Mas odeio ficar horas do mesmo jeito.",
+   "parte": "coluna",
+   "humor": "feliz",
+   "top": "OBRIGADA!",
+   "balao": "Mude, por favor",
+   "bem": "horas"
+  },
+  {
+   "t": "nina",
+   "n": "Não existe postura perfeita. A melhor é a próxima: mude de posição toda hora!",
+   "top": "MUDE TODA HORA",
+   "gesto": "aponta",
+   "sofa": "susto",
+   "balao": "Não me largue!",
+   "bem": "mude"
+  },
+  {
+   "t": "ex",
+   "n": "E fortaleça as costas. Remada com mochila, dez vezes.",
+   "ex": "remada",
+   "top": "1. REMADA",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "Super-herói, dez vezes, subindo só um pouco.",
+   "ex": "superman",
+   "top": "2. SUPER-HERÓI",
+   "num": "10 x"
+  },
+  {
+   "t": "ex",
+   "n": "E quatro apoios, seis de cada lado. Três voltas, e está feito!",
+   "ex": "passaro",
+   "top": "3. QUATRO APOIOS",
+   "num": "6 CADA LADO"
+  },
+  {
+   "t": "fim",
+   "n": "Mande pra quem vive no celular! O treino das costas está no ebook Trinta Dias Contra o Sofá, no link da bio.",
+   "em": "ebook",
+   "bem": "ebook",
+   "ebook": true,
+   "gesto": "forte",
+   "top": "MANDE PRO VICIADO"
+  }
+ ],
+ "legenda": "Você sabia que a melhor postura é a próxima? 📱\n\nFicar horas na mesma posição incomoda mais do que não estar \"perfeito\". Mude toda hora e fortaleça as costas:\n1. Remada com mochila: 10\n2. Super-herói: 10\n3. Quatro apoios: 6 de cada lado\n3 voltas, 2 ou 3 vezes por semana.\n\nDor que não passa ou formigamento? Procure um profissional.\n\n💾 Salva pra treinar depois e manda pra quem precisa ver isto.\n\n📗 Uns 15 minutos por dia, sem aparelho: ebook 30 Dias Contra o Sofá. Clique no link da bio!\n\n#postura #costas #celular #treinoemcasa #coluna",
+ "tags": "#postura #costas #celular #treinoemcasa #coluna",
+ "tema": 3,
+ "musica": "musica/trilha-03.mp3",
+ "audio": "audio/lote03/39-ombro-caido.mp3",
+ "inicios": [
+  0,
+  132,
+  293,
+  468,
+  585,
+  683,
+  850
+ ],
+ "total": 1095,
+ "palavras": [
+  [
+   "Você",
+   2,
+   5
+  ],
+  [
+   "está",
+   5,
+   13
+  ],
+  [
+   "torto",
+   13,
+   25
+  ],
+  [
+   "agora,",
+   25,
+   38
+  ],
+  [
+   "olhando",
+   41,
+   47
+  ],
+  [
+   "este",
+   47,
+   54
+  ],
+  [
+   "vídeo.",
+   54,
+   64
+  ],
+  [
+   "Eu",
+   77,
+   81
+  ],
+  [
+   "sei!",
+   81,
+   89
+  ],
+  [
+   "Ajeite",
+   102,
+   113
+  ],
+  [
+   "aí.",
+   113,
+   122
+  ],
+  [
+   "Obrigada!",
+   137,
+   152
+  ],
+  [
+   "Eu",
+   162,
+   165
+  ],
+  [
+   "não",
+   165,
+   169
+  ],
+  [
+   "quebro",
+   169,
+   178
+  ],
+  [
+   "por",
+   178,
+   183
+  ],
+  [
+   "causa",
+   183,
+   187
+  ],
+  [
+   "do",
+   187,
+   193
+  ],
+  [
+   "celular.",
+   193,
+   206
+  ],
+  [
+   "Mas",
+   216,
+   223
+  ],
+  [
+   "odeio",
+   223,
+   238
+  ],
+  [
+   "ficar",
+   238,
+   245
+  ],
+  [
+   "horas",
+   245,
+   256
+  ],
+  [
+   "do",
+   256,
+   260
+  ],
+  [
+   "mesmo",
+   260,
+   266
+  ],
+  [
+   "jeito.",
+   266,
+   278
+  ],
+  [
+   "Não",
+   302,
+   308
+  ],
+  [
+   "existe",
+   308,
+   318
+  ],
+  [
+   "postura",
+   318,
+   331
+  ],
+  [
+   "perfeita.",
+   331,
+   347
+  ],
+  [
+   "A",
+   356,
+   358
+  ],
+  [
+   "melhor",
+   358,
+   367
+  ],
+  [
+   "é",
+   367,
+   370
+  ],
+  [
+   "a",
+   370,
+   373
+  ],
+  [
+   "próxima:",
+   373,
+   385
+  ],
+  [
+   "mude",
+   403,
+   416
+  ],
+  [
+   "de",
+   416,
+   421
+  ],
+  [
+   "posição",
+   421,
+   434
+  ],
+  [
+   "toda",
+   434,
+   442
+  ],
+  [
+   "hora!",
+   442,
+   457
+  ],
+  [
+   "E",
+   473,
+   475
+  ],
+  [
+   "fortaleça",
+   475,
+   493
+  ],
+  [
+   "as",
+   493,
+   500
+  ],
+  [
+   "costas.",
+   500,
+   517
+  ],
+  [
+   "Remada",
+   521,
+   532
+  ],
+  [
+   "com",
+   532,
+   537
+  ],
+  [
+   "mochila,",
+   537,
+   547
+  ],
+  [
+   "dez",
+   547,
+   555
+  ],
+  [
+   "vezes.",
+   555,
+   570
+  ],
+  [
+   "Super-herói,",
+   589,
+   611
+  ],
+  [
+   "dez",
+   611,
+   618
+  ],
+  [
+   "vezes,",
+   618,
+   638
+  ],
+  [
+   "subindo",
+   643,
+   655
+  ],
+  [
+   "só",
+   655,
+   661
+  ],
+  [
+   "um",
+   661,
+   664
+  ],
+  [
+   "pouco.",
+   664,
+   673
+  ],
+  [
+   "E",
+   688,
+   691
+  ],
+  [
+   "quatro",
+   691,
+   703
+  ],
+  [
+   "apoios,",
+   703,
+   724
+  ],
+  [
+   "seis",
+   731,
+   745
+  ],
+  [
+   "de",
+   745,
+   750
+  ],
+  [
+   "cada",
+   750,
+   755
+  ],
+  [
+   "lado.",
+   755,
+   769
+  ],
+  [
+   "Três",
+   781,
+   791
+  ],
+  [
+   "voltas,",
+   791,
+   811
+  ],
+  [
+   "e",
+   811,
+   821
+  ],
+  [
+   "está",
+   821,
+   827
+  ],
+  [
+   "feito!",
+   827,
+   837
+  ],
+  [
+   "Mande",
+   855,
+   860
+  ],
+  [
+   "pra",
+   860,
+   865
+  ],
+  [
+   "quem",
+   865,
+   869
+  ],
+  [
+   "vive",
+   869,
+   876
+  ],
+  [
+   "no",
+   876,
+   881
+  ],
+  [
+   "celular!",
+   881,
+   895
+  ],
+  [
+   "O",
+   912,
+   916
+  ],
+  [
+   "treino",
+   916,
+   923
+  ],
+  [
+   "das",
+   923,
+   928
+  ],
+  [
+   "costas",
+   928,
+   941
+  ],
+  [
+   "está",
+   941,
+   949
+  ],
+  [
+   "no",
+   949,
+   953
+  ],
+  [
+   "ebook",
+   953,
+   964
+  ],
+  [
+   "Trinta",
+   964,
+   976
+  ],
+  [
+   "Dias",
+   976,
+   988
+  ],
+  [
+   "Contra",
+   988,
+   998
+  ],
+  [
+   "o",
+   998,
+   1002
+  ],
+  [
+   "Sofá,",
+   1002,
+   1015
+  ],
+  [
+   "no",
+   1021,
+   1026
+  ],
+  [
+   "link",
+   1026,
+   1034
+  ],
+  [
+   "da",
+   1034,
+   1040
+  ],
+  [
+   "bio.",
+   1040,
+   1046
+  ]
+ ]
+}
